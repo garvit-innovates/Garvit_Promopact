@@ -62,7 +62,7 @@ export function CapabilitiesStrip() {
                     strokeWidth={1.5}
                     aria-hidden="true"
                   />
-                  <h3 className="min-h-[2.4rem] font-display text-sm font-bold uppercase leading-tight tracking-[0.06em] text-[#F5F7F9] lg:min-h-0 lg:whitespace-nowrap lg:text-[13px]">
+                  <h3 className="min-h-[2.4rem] font-display text-[15px] font-bold leading-tight text-[#F5F7F9] lg:min-h-0 lg:whitespace-nowrap">
                     {cap.title}
                   </h3>
                   <p className="text-xs leading-relaxed text-[#9AA3AE]">

@@ -3,17 +3,17 @@
 import { useReducedMotion } from "framer-motion";
 
 const ITEMS = [
-  "INJECTION MOLDING",
-  "DEDICATED PU PAINT SHOP",
-  "HEADLIGHT VISORS",
-  "FRONT & REAR MUDGUARDS",
-  "SIDE BODY PANELS",
-  "REAR TAIL PANELS",
-  "HEADLIGHT ASSEMBLIES",
-  "TURN INDICATORS",
-  "ESTABLISHED 1988",
-  "NEW DELHI, INDIA",
-  "DOMESTIC & EXPORT SUPPLY",
+  "Injection Molding",
+  "Dedicated PU Paint Shop",
+  "Headlight Visors",
+  "Front & Rear Mudguards",
+  "Side Body Panels",
+  "Rear Tail Panels",
+  "Headlight Assemblies",
+  "Turn Indicators",
+  "Established 1988",
+  "New Delhi, India",
+  "Domestic & Export Supply",
 ];
 
 export function MarqueeStrip() {
@@ -35,7 +35,7 @@ export function MarqueeStrip() {
           (label, index) => (
             <span
               key={`${label}-${index}`}
-              className="inline-flex shrink-0 items-center gap-10 whitespace-nowrap font-display text-lg font-extrabold uppercase tracking-[0.18em] text-[#C8CFD8]/85"
+              className="inline-flex shrink-0 items-center gap-10 whitespace-nowrap font-display text-base font-semibold tracking-[0.04em] text-[#C8CFD8]/85"
             >
               <span>{label}</span>
               <span

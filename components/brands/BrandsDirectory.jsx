@@ -45,7 +45,7 @@ export function BrandsDirectory({ initialBrand = "all" }) {
             type="button"
             onClick={() => setActiveBrand("all")}
             className={cn(
-              "px-4 py-2 font-display text-xs font-bold uppercase tracking-[0.12em] transition-colors",
+              "px-4 py-2 text-xs font-semibold transition-colors",
               activeBrand === "all"
                 ? "bg-[#B2DC24] text-[#0F1215]"
                 : "border border-white/15 bg-[#0F1215] text-[#9AA3AE] hover:border-[#B2DC24]/50 hover:text-[#F5F7F9]"
@@ -59,7 +59,7 @@ export function BrandsDirectory({ initialBrand = "all" }) {
               type="button"
               onClick={() => setActiveBrand(brand.id)}
               className={cn(
-                "px-4 py-2 font-display text-xs font-bold uppercase tracking-[0.12em] transition-colors",
+                "px-4 py-2 text-xs font-semibold transition-colors",
                 activeBrand === brand.id
                   ? "bg-[#B2DC24] text-[#0F1215]"
                   : "border border-white/15 bg-[#0F1215] text-[#9AA3AE] hover:border-[#B2DC24]/50 hover:text-[#F5F7F9]"
@@ -127,7 +127,7 @@ export function BrandsDirectory({ initialBrand = "all" }) {
                     key={model.name}
                     className="flex flex-col gap-2 border border-white/[0.08] bg-[#0F1215] px-4 py-3 sm:flex-row sm:items-center sm:justify-between"
                   >
-                    <span className="font-display text-sm font-bold uppercase tracking-[0.06em] text-[#F5F7F9]">
+                    <span className="font-display text-sm font-bold text-[#F5F7F9]">
                       {model.name}
                     </span>
                     <div className="flex flex-wrap gap-1.5">

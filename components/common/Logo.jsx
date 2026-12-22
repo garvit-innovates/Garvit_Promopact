@@ -34,10 +34,10 @@ export function Logo({ className, showSubtitle = true }) {
         </svg>
       </span>
       <span className="flex flex-col leading-none">
-        <span className="font-display text-lg font-bold uppercase tracking-[0.08em] text-[#F5F7F9] sm:text-xl">
-          POONAM
-          <span className="ml-1.5 font-semibold text-[#B2DC24]">
-            INDUSTRIES
+        <span className="font-display text-lg font-extrabold tracking-[-0.01em] text-[#F5F7F9] sm:text-[19px]">
+          Poonam
+          <span className="ml-1 font-semibold text-[#B2DC24]">
+            Industries
           </span>
         </span>
         {showSubtitle && (

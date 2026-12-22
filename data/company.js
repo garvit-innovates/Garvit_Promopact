@@ -187,26 +187,26 @@ export const COMPANY_INFO = {
     "Applicable quality documentation, inspection reports, and compliance records are shared directly upon formal business or export enquiry.",
 
   contact: {
-    phones: ["+91-9868510474", "+91-9210714053"],
-    email: "kinny0001@gmail.com",
-    officeHours: "Please call or email to confirm business & dispatch hours.",
+    phones: ["+91 98000 00000", "+91 11 4000 0000"],
+    email: "contact@poonamindustries.example",
+    officeHours: "Mon – Sat · 9:30 AM – 6:30 PM IST (sample schedule)",
     exportNote:
       "Target export regions, Incoterms, and minimum order quantities are confirmed individually based on product line and volume.",
     locations: [
       {
         label: "Manufacturing Unit I",
         address:
-          "N-6, Sector-1, DSIIDC, Bawana Industrial Area, North West Delhi, Delhi - 110039, India",
+          "Plot No. 00, Sector-1, Industrial Area, North West Delhi - 110039, India (Sample Address)",
       },
       {
         label: "Manufacturing Unit II",
         address:
-          "J-230, Sector-1, DSIIDC, Bawana Industrial Area, Delhi - 110039, India",
+          "Block B, Industrial Area, New Delhi - 110039, India (Sample Address)",
       },
       {
         label: "Industrial Facility III",
         address:
-          "Khasra No. 52/32/1, Prahladpur Industrial Area, Prahladpur Bangar, New Delhi - 110042, India",
+          "Sector-2, Industrial Area, New Delhi - 110042, India (Sample Address)",
       },
     ],
     socials: [],

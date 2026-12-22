@@ -36,7 +36,7 @@ export function Navbar() {
       {/* Enterprise Top Utility Bar */}
       <div className="hidden border-b border-white/[0.08] bg-[#0B0D10] text-[11px] text-[#9AA3AE] md:block">
         <div className="mx-auto flex h-9 w-full max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
-          <div className="flex items-center gap-4 uppercase tracking-[0.18em]">
+          <div className="flex items-center gap-4">
             <span className="inline-flex items-center gap-2 text-[#C8CFD8]">
               <span className="h-1.5 w-1.5 bg-[#B2DC24]" aria-hidden="true" />
               Est. 1988 · New Delhi, India
@@ -62,7 +62,7 @@ export function Navbar() {
             </a>
             <Link
               href="/export-enquiry"
-              className="inline-flex items-center gap-1 font-semibold uppercase tracking-[0.14em] text-[#B2DC24] transition-colors hover:text-[#F5F7F9]"
+              className="inline-flex items-center gap-1 font-medium text-[#B2DC24] transition-colors hover:text-[#F5F7F9]"
             >
               <Globe2 className="h-3 w-3" aria-hidden="true" />
               <span>Export Desk</span>
@@ -93,7 +93,7 @@ export function Navbar() {
                   key={item.href}
                   href={item.href}
                   className={cn(
-                    "relative px-3 py-2 font-display text-[13px] font-bold uppercase tracking-[0.1em] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B2DC24]",
+                    "relative px-3.5 py-2 font-sans text-[14px] font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B2DC24]",
                     active
                       ? "text-[#F5F7F9]"
                       : "text-[#9AA3AE] hover:text-[#F5F7F9]"

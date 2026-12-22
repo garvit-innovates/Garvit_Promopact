@@ -36,7 +36,7 @@ export function Footer() {
 
           {/* Quick Navigation */}
           <div>
-            <h4 className="font-display text-sm font-extrabold uppercase tracking-[0.2em] text-[#F5F7F9]">
+            <h4 className="font-display text-sm font-bold text-[#F5F7F9]">
               Quick Links
             </h4>
             <ul className="mt-5 space-y-2.5 text-sm text-[#9AA3AE]">
@@ -63,7 +63,7 @@ export function Footer() {
 
           {/* Products */}
           <div>
-            <h4 className="font-display text-sm font-extrabold uppercase tracking-[0.2em] text-[#F5F7F9]">
+            <h4 className="font-display text-sm font-bold text-[#F5F7F9]">
               Products
             </h4>
             <ul className="mt-5 space-y-2.5 text-sm text-[#9AA3AE]">
@@ -82,8 +82,8 @@ export function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 className="font-display text-sm font-extrabold uppercase tracking-[0.2em] text-[#F5F7F9]">
-              Contact
+            <h4 className="font-display text-sm font-bold text-[#F5F7F9]">
+              Contact (Sample Details)
             </h4>
             <ul className="mt-5 space-y-3.5 text-sm text-[#9AA3AE]">
               <li className="flex items-start gap-3">
@@ -125,7 +125,7 @@ export function Footer() {
             </ul>
             <Link
               href="/contact"
-              className="mt-6 inline-flex items-center gap-2 font-display text-sm font-bold uppercase tracking-[0.14em] text-[#B2DC24] transition-colors hover:text-[#F5F7F9]"
+              className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#B2DC24] transition-colors hover:text-[#F5F7F9]"
             >
               <span>Request a Quote</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

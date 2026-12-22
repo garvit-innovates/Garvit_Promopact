@@ -68,7 +68,7 @@ export function WhyChooseUs() {
                   strokeWidth={1.6}
                   aria-hidden="true"
                 />
-                <h3 className="mt-5 font-display text-2xl font-extrabold uppercase tracking-[0.04em] text-[#F5F7F9]">
+                <h3 className="mt-5 font-display text-xl font-bold tracking-[-0.015em] text-[#F5F7F9]">
                   {item.title}
                 </h3>
                 <p className="mt-2.5 text-sm leading-relaxed text-[#9AA3AE]">

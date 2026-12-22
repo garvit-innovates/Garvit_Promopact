@@ -19,7 +19,7 @@ This application presents Poonam Industries' two-wheeler plastic painted body an
 
 - **Framework:** Next.js 15 (App Router)
 - **UI:** React 19
-- **Styling:** Tailwind CSS 3.4 + custom dark charcoal & volt-lime industrial system (`Chakra Petch` geometric display + `Plus Jakarta Sans` body + `JetBrains Mono` technical refs)
+- **Styling:** Tailwind CSS 3.4 + custom dark charcoal & volt-lime industrial system (`Plus Jakarta Sans` headings + `Inter` body + `JetBrains Mono` technical refs)
 - **Motion:** Framer Motion (respects `prefers-reduced-motion`)
 - **Forms & Validation:** React Hook Form + Zod (client & server validation)
 - **Icons:** Lucide React

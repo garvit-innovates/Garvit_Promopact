@@ -31,7 +31,7 @@ export function FeaturedProducts() {
 
             <Link
               href="/products"
-              className="inline-flex shrink-0 items-center gap-2 font-display text-sm font-bold uppercase tracking-[0.14em] text-[#B2DC24] transition-colors hover:text-[#F5F7F9]"
+              className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-[#B2DC24] transition-colors hover:text-[#F5F7F9]"
             >
               <span>View All Products</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -53,7 +53,7 @@ export function FeaturedProducts() {
                   aria-selected={active}
                   onClick={() => setActiveCategory(category)}
                   className={cn(
-                    "relative px-3.5 py-2.5 font-display text-xs font-bold uppercase tracking-[0.12em] transition-colors sm:text-sm",
+                    "relative px-3.5 py-2.5 text-sm font-medium transition-colors",
                     active
                       ? "text-[#B2DC24]"
                       : "text-[#9AA3AE] hover:text-[#F5F7F9]"

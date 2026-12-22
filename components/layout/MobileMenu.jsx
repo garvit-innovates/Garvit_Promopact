@@ -76,7 +76,7 @@ export function MobileMenu({ isOpen, onClose, pathname }) {
                         href={item.href}
                         onClick={onClose}
                         className={cn(
-                          "flex items-center justify-between border px-4 py-3 font-display text-sm font-bold uppercase tracking-[0.14em] transition-colors",
+                          "flex items-center justify-between border px-4 py-3 text-sm font-semibold transition-colors",
                           active
                             ? "border-[#B2DC24] bg-[#B2DC24]/15 text-[#B2DC24]"
                             : "border-transparent text-[#C8CFD8] hover:border-white/10 hover:bg-white/[0.04] hover:text-[#F5F7F9]"
@@ -93,7 +93,7 @@ export function MobileMenu({ isOpen, onClose, pathname }) {
                     href="/export-enquiry"
                     onClick={onClose}
                     className={cn(
-                      "flex items-center justify-between border px-4 py-3 font-display text-sm font-bold uppercase tracking-[0.14em] transition-colors",
+                      "flex items-center justify-between border px-4 py-3 text-sm font-semibold transition-colors",
                       isActive("/export-enquiry")
                         ? "border-[#B2DC24] bg-[#B2DC24]/15 text-[#B2DC24]"
                         : "border-transparent text-[#C8CFD8] hover:border-white/10 hover:bg-white/[0.04] hover:text-[#F5F7F9]"

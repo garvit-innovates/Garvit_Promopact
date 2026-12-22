@@ -93,7 +93,7 @@ export function ManufacturingPreview() {
           </div>
           <Link
             href="/manufacturing"
-            className="inline-flex items-center gap-2 font-display text-sm font-extrabold uppercase tracking-[0.14em] text-[#B2DC24] transition-colors hover:text-[#F5F7F9]"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-[#B2DC24] transition-colors hover:text-[#F5F7F9]"
           >
             <span>Full Manufacturing &amp; QA</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -132,7 +132,7 @@ export function ManufacturingPreview() {
                     <span className="font-display text-3xl font-bold leading-none text-[#B2DC24]">
                       {step.num}
                     </span>
-                    <h3 className="mt-1 font-display text-xl font-bold uppercase tracking-[0.06em] text-[#F5F7F9]">
+                    <h3 className="mt-1 font-display text-lg font-bold text-[#F5F7F9]">
                       {step.title}
                     </h3>
                     <p className="mt-1.5 text-xs leading-relaxed text-[#9AA3AE]">

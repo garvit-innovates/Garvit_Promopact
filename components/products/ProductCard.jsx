@@ -34,7 +34,7 @@ export function ProductCard({ product, onQuickView }) {
           <button
             type="button"
             onClick={() => onQuickView(product)}
-            className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 border border-white/25 bg-[#0F1215]/92 px-3 py-1.5 font-display text-[11px] font-bold uppercase tracking-[0.12em] text-[#F5F7F9] backdrop-blur-sm transition-colors hover:border-[#B2DC24] hover:bg-[#B2DC24] hover:text-[#0F1215]"
+            className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 border border-white/25 bg-[#0F1215]/92 px-3 py-1.5 text-xs font-semibold text-[#F5F7F9] backdrop-blur-sm transition-colors hover:border-[#B2DC24] hover:bg-[#B2DC24] hover:text-[#0F1215]"
             aria-label={`Quick view ${product.name}`}
           >
             <Eye className="h-3.5 w-3.5" aria-hidden="true" />
@@ -44,7 +44,7 @@ export function ProductCard({ product, onQuickView }) {
       </div>
 
       <div className="flex flex-1 flex-col p-6">
-        <h3 className="font-display text-xl font-bold uppercase tracking-[0.03em] text-[#F5F7F9] transition-colors group-hover:text-[#B2DC24]">
+        <h3 className="font-display text-xl font-bold tracking-[-0.015em] text-[#F5F7F9] transition-colors group-hover:text-[#B2DC24]">
           <Link href={`/products/${product.slug}`}>{product.name}</Link>
         </h3>
 
@@ -66,7 +66,7 @@ export function ProductCard({ product, onQuickView }) {
         <div className="mt-6 flex items-center justify-between border-t border-white/[0.08] pt-4">
           <Link
             href={`/products/${product.slug}`}
-            className="inline-flex items-center gap-2 font-display text-sm font-bold uppercase tracking-[0.12em] text-[#B2DC24] transition-colors hover:text-[#F5F7F9]"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-[#B2DC24] transition-colors hover:text-[#F5F7F9]"
           >
             <span>View Product</span>
             <ArrowRight
@@ -76,7 +76,7 @@ export function ProductCard({ product, onQuickView }) {
           </Link>
           <Link
             href={`/contact?product=${encodeURIComponent(product.name)}`}
-            className="font-display text-xs font-bold uppercase tracking-[0.12em] text-[#C8CFD8] transition-colors hover:text-[#F5F7F9]"
+            className="text-xs font-medium text-[#C8CFD8] transition-colors hover:text-[#F5F7F9]"
           >
             Enquire
           </Link>

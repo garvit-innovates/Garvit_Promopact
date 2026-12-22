@@ -22,72 +22,62 @@ export function HeroSection() {
   const containerMotion = prefersReducedMotion
     ? {}
     : {
-        initial: { opacity: 0, y: 20 },
+        initial: { opacity: 0, y: 18 },
         animate: { opacity: 1, y: 0 },
-        transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] },
+        transition: { duration: 0.65, ease: [0.22, 1, 0.36, 1] },
       };
 
   return (
     <section
       onMouseMove={handleMouseMove}
-      className="relative flex min-h-[calc(100vh-114px)] max-h-[860px] items-center overflow-hidden bg-[#0F1215]"
+      className="relative flex min-h-[calc(100vh-114px)] max-h-[840px] items-center overflow-hidden bg-[#151A20]"
     >
-      {/* Full-bleed Industrial Background */}
+      {/* Brighter, Cleaner Industrial Background */}
       <div className="absolute inset-0">
         <Image
           src="/images/hero-manufacturing.jpg"
-          alt="Illustrative dark-lit precision plastic injection molding manufacturing facility"
+          alt="Illustrative precision plastic injection molding manufacturing facility"
           fill
           priority
           sizes="100vw"
-          className="object-cover object-center opacity-82"
+          className="object-cover object-center opacity-90 brightness-125 contrast-105"
         />
+        {/* Soft balanced scrim so photo stays luminous & text stays razor sharp */}
         <div
-          className="absolute inset-0 bg-gradient-to-r from-[#0F1215]/96 via-[#0F1215]/70 to-[#0F1215]/18"
+          className="absolute inset-0 bg-gradient-to-r from-[#0F1318]/92 via-[#0F1318]/65 to-[#0F1318]/20"
           aria-hidden="true"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-t from-[#0F1215] via-transparent to-[#0F1215]/45"
+          className="absolute inset-0 bg-gradient-to-t from-[#0F1215]/90 via-transparent to-[#0F1215]/30"
           aria-hidden="true"
         />
-        {/* Subtle interactive pointer spotlight */}
         {!prefersReducedMotion && (
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 transition-opacity duration-500"
             style={{
-              background: `radial-gradient(520px circle at ${spotlight.x}% ${spotlight.y}%, rgba(178, 220, 36, 0.11), transparent 65%)`,
+              background: `radial-gradient(560px circle at ${spotlight.x}% ${spotlight.y}%, rgba(178, 220, 36, 0.12), transparent 65%)`,
             }}
           />
         )}
       </div>
 
-      {/* Subtle architectural corner markers */}
-      <span
-        aria-hidden="true"
-        className="pointer-events-none absolute left-5 top-5 hidden h-5 w-5 border-l-2 border-t-2 border-[#B2DC24]/50 lg:block"
-      />
-      <span
-        aria-hidden="true"
-        className="pointer-events-none absolute right-5 top-5 hidden h-5 w-5 border-r-2 border-t-2 border-[#B2DC24]/50 lg:block"
-      />
-
-      <Container className="relative z-10 py-16 lg:py-22">
-        <div className="grid items-end gap-12 lg:grid-cols-[1.2fr_0.8fr]">
-          <motion.div {...containerMotion} className="max-w-4xl">
-            <div className="mb-5 inline-flex items-center gap-3 font-display text-sm font-bold uppercase tracking-[0.26em] text-[#B2DC24]">
-              <span className="h-[2px] w-8 bg-[#B2DC24]" aria-hidden="true" />
+      <Container className="relative z-10 py-16 lg:py-24">
+        <div className="grid items-end gap-12 lg:grid-cols-[1.22fr_0.78fr]">
+          <motion.div {...containerMotion} className="max-w-3xl">
+            <div className="mb-5 inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#B2DC24]">
+              <span className="h-[2px] w-7 bg-[#B2DC24]" aria-hidden="true" />
               <span>Poonam Industries · New Delhi · Est. 1988</span>
             </div>
 
-            <h1 className="display-title text-[2.6rem] text-[#F5F7F9] sm:text-[3.75rem] lg:text-[4.5rem]">
-              <span className="block">ENGINEERING</span>
-              <span className="block">EXCELLENCE.</span>
-              <span className="block text-[#B2DC24]">BUILT FOR</span>
-              <span className="block text-[#B2DC24]">THE FUTURE.</span>
+            <h1 className="display-title text-4xl font-extrabold text-white sm:text-5xl lg:text-[4.15rem] lg:leading-[1.06]">
+              <span className="block">Engineering Excellence.</span>
+              <span className="mt-1 block text-[#B2DC24]">
+                Built for the Future.
+              </span>
             </h1>
 
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-[#E2E8F0]/90 sm:text-lg">
+            <p className="mt-6 max-w-xl text-base leading-relaxed text-[#E5E9EF] sm:text-lg">
               Precision injection-molded, PU-painted plastic body components for
               two-wheelers — built for fitment accuracy, surface durability, and
               dependable domestic &amp; export supply.
@@ -104,51 +94,45 @@ export function HeroSection() {
             </div>
           </motion.div>
 
-          {/* Architectural Right Feature Card */}
+          {/* Clean Right Feature Snapshot Card */}
           <motion.div
-            initial={prefersReducedMotion ? false : { opacity: 0, x: 18 }}
+            initial={prefersReducedMotion ? false : { opacity: 0, x: 16 }}
             animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.75, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-            className="hidden lg:justify-self-end lg:block"
+            transition={{ duration: 0.7, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
+            className="hidden lg:block lg:justify-self-end"
           >
-            <div className="w-[300px] border border-white/15 bg-[#0F1215]/85 p-5 backdrop-blur-md">
-              <div className="flex items-center justify-between border-b border-white/[0.1] pb-3">
-                <span className="font-display text-xs font-extrabold uppercase tracking-[0.2em] text-[#B2DC24]">
-                  Live Division Snapshot
+            <div className="w-[310px] border border-white/20 bg-[#0F1215]/78 p-6 backdrop-blur-md">
+              <div className="flex items-center justify-between border-b border-white/15 pb-3.5">
+                <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#B2DC24]">
+                  Division Snapshot
                 </span>
                 <span className="h-2 w-2 bg-[#B2DC24]" aria-hidden="true" />
               </div>
-              <div className="mt-4 space-y-3 text-xs">
+              <div className="mt-4 space-y-3.5 text-sm">
                 <div className="flex items-center justify-between">
-                  <span className="text-[#9AA3AE] uppercase tracking-[0.1em]">
-                    Core Lines
-                  </span>
-                  <span className="font-display text-base font-extrabold text-[#F5F7F9]">
+                  <span className="text-[#C8CFD8]">Core Lines</span>
+                  <span className="font-display font-bold text-white">
                     06 Families
                   </span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="text-[#9AA3AE] uppercase tracking-[0.1em]">
-                    Surface Finish
-                  </span>
-                  <span className="font-display text-base font-extrabold text-[#F5F7F9]">
+                  <span className="text-[#C8CFD8]">Surface Finish</span>
+                  <span className="font-display font-bold text-white">
                     PU Paint Shop
                   </span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="text-[#9AA3AE] uppercase tracking-[0.1em]">
-                    Delhi Units
-                  </span>
-                  <span className="font-display text-base font-extrabold text-[#F5F7F9]">
+                  <span className="text-[#C8CFD8]">Delhi Units</span>
+                  <span className="font-display font-bold text-white">
                     03 Locations
                   </span>
                 </div>
               </div>
               <a
                 href="#company-intro"
-                className="mt-5 flex items-center justify-between border-t border-white/[0.1] pt-3 font-display text-xs font-bold uppercase tracking-[0.18em] text-[#B2DC24] hover:text-[#F5F7F9]"
+                className="mt-5 flex items-center justify-between border-t border-white/15 pt-3.5 text-xs font-semibold text-[#B2DC24] transition-colors hover:text-white"
               >
-                <span>Scroll to Explore</span>
+                <span>Scroll to explore</span>
                 <ChevronDown className="h-4 w-4" aria-hidden="true" />
               </a>
             </div>
