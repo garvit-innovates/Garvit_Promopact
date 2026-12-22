@@ -39,9 +39,9 @@ export function CapabilitiesStrip() {
   return (
     <section className="border-y border-white/[0.1] bg-[#15191E]">
       <Container>
-        <div className="grid items-stretch lg:grid-cols-[210px_1fr]">
+        <div className="grid items-stretch lg:grid-cols-[235px_1fr]">
           <div className="flex items-center border-b border-white/[0.1] py-7 lg:border-b-0 lg:border-r lg:pr-8">
-            <h2 className="display-title text-3xl text-[#F5F7F9] sm:text-[2.15rem]">
+            <h2 className="display-title text-2xl text-[#F5F7F9] sm:text-[1.75rem]">
               Industrial
               <br />
               Capabilities
@@ -62,7 +62,7 @@ export function CapabilitiesStrip() {
                     strokeWidth={1.5}
                     aria-hidden="true"
                   />
-                  <h3 className="font-display text-lg font-extrabold uppercase tracking-[0.04em] text-[#F5F7F9]">
+                  <h3 className="font-display text-sm font-bold uppercase tracking-[0.06em] text-[#F5F7F9]">
                     {cap.title}
                   </h3>
                   <p className="text-xs leading-relaxed text-[#9AA3AE]">

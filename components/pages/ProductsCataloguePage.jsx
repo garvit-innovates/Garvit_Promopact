@@ -10,6 +10,8 @@ export function ProductsCataloguePage() {
         eyebrow="Products Catalogue"
         title="Two-wheeler body & lighting components."
         description="Explore all six core product families manufactured by Poonam Industries. Filter by category, search by compatible vehicle model, inspect individual specifications, or submit a direct enquiry."
+        backgroundImage="/images/bg-brands-contours.jpg"
+        backgroundAlt="Illustrative dark glossy motorcycle body panel contours"
       />
 
       <section className="bg-[#0F1215] py-14 lg:py-20">

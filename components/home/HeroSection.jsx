@@ -80,11 +80,11 @@ export function HeroSection() {
               <span>Poonam Industries · New Delhi · Est. 1988</span>
             </div>
 
-            <h1 className="display-title text-[3.5rem] text-[#F5F7F9] sm:text-[5rem] lg:text-[6.25rem]">
+            <h1 className="display-title text-[2.6rem] text-[#F5F7F9] sm:text-[3.75rem] lg:text-[4.5rem]">
               <span className="block">ENGINEERING</span>
               <span className="block">EXCELLENCE.</span>
-              <span className="block text-[#B2DC24]">BUILT FOR THE</span>
-              <span className="block text-[#B2DC24]">FUTURE.</span>
+              <span className="block text-[#B2DC24]">BUILT FOR</span>
+              <span className="block text-[#B2DC24]">THE FUTURE.</span>
             </h1>
 
             <p className="mt-6 max-w-xl text-base leading-relaxed text-[#E2E8F0]/90 sm:text-lg">

@@ -15,7 +15,7 @@ export function QualityBanner() {
               aria-hidden="true"
             />
             <div className="flex flex-col gap-1 lg:flex-row lg:items-center lg:gap-8">
-              <h2 className="font-display text-3xl font-extrabold uppercase tracking-[0.04em] text-[#0F1215] sm:text-4xl">
+              <h2 className="font-display text-2xl font-bold uppercase tracking-[0.04em] text-[#0F1215] sm:text-3xl whitespace-nowrap">
                 Quality First. Always.
               </h2>
               <p className="max-w-xl text-sm font-medium leading-snug text-[#0F1215]/90">

@@ -93,7 +93,7 @@ export function Navbar() {
                   key={item.href}
                   href={item.href}
                   className={cn(
-                    "relative px-3.5 py-2 font-display text-[15px] font-bold uppercase tracking-[0.12em] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B2DC24]",
+                    "relative px-3 py-2 font-display text-[13px] font-bold uppercase tracking-[0.1em] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B2DC24]",
                     active
                       ? "text-[#F5F7F9]"
                       : "text-[#9AA3AE] hover:text-[#F5F7F9]"

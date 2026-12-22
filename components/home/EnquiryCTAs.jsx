@@ -29,7 +29,7 @@ export function EnquiryCTAs() {
               <span className="h-[2px] w-7 bg-[#B2DC24]" aria-hidden="true" />
               <span>Partner With Us</span>
             </div>
-            <h2 className="display-title text-4xl text-[#F5F7F9] sm:text-5xl lg:text-[3.6rem]">
+            <h2 className="display-title text-3xl text-[#F5F7F9] sm:text-4xl lg:text-[2.95rem]">
               Built for Supply.
               <br />
               <span className="text-[#B2DC24]">Ready to Deliver.</span>

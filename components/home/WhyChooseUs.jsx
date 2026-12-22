@@ -21,8 +21,22 @@ const ICON_MAP = {
 
 export function WhyChooseUs() {
   return (
-    <section className="border-b border-white/[0.1] bg-[#0F1215] py-20 lg:py-24">
-      <Container>
+    <section className="relative overflow-hidden border-b border-white/[0.1] bg-[#0F1215] py-20 lg:py-24">
+      {/* Subtle Reflective Fairing Contour Backdrop */}
+      <div
+        className="pointer-events-none absolute inset-0 opacity-[0.11]"
+        aria-hidden="true"
+        style={{
+          backgroundImage: "url('/images/bg-brands-contours.jpg')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
+      />
+      <div
+        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0F1215] via-transparent to-[#0F1215]"
+        aria-hidden="true"
+      />
+      <Container className="relative z-10">
         <div className="border-b border-white/[0.1] pb-6">
           <SectionHeading
             eyebrow="Why Choose Poonam Industries"

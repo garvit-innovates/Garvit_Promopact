@@ -11,10 +11,21 @@ export function ExportEnquiryPage({ initialProduct = "" }) {
         eyebrow="Global Procurement"
         title="International export enquiry desk."
         description="Submit your destination country, preferred product line, and estimated volume. Our backend validates and records every export submission cleanly with a tracking reference ID."
+        backgroundImage="/images/bg-export-logistics.jpg"
+        backgroundAlt="Illustrative dark industrial dispatch and export logistics bay"
       />
 
-      <section className="bg-[#0F1215] py-14 lg:py-20">
-        <Container>
+      <section className="relative overflow-hidden bg-[#0F1215] py-14 lg:py-20">
+        <div
+          className="pointer-events-none absolute inset-0 opacity-[0.08]"
+          aria-hidden="true"
+          style={{
+            backgroundImage: "url('/images/bg-export-logistics.jpg')",
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+          }}
+        />
+        <Container className="relative z-10">
           <div className="grid gap-10 lg:grid-cols-[0.82fr_1.18fr] lg:items-start">
             <div className="space-y-5">
               {[

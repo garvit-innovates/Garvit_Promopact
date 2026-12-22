@@ -6,7 +6,7 @@
   html {
     scroll-behavior: smooth;
     background-color: #0f1215;
-    color: #f5f7f9;
+    color: #f5f7fa;
   }
 
   body {
@@ -32,24 +32,38 @@
   }
 
   .metallic-heading {
-    color: #f5f7f9;
+    background: linear-gradient(180deg, #ffffff 0%, #f1f4f8 58%, #b9c2ce 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
   }
 
   .display-title {
-    @apply font-display font-extrabold uppercase tracking-[0.02em] leading-[0.94];
+    @apply font-display font-bold uppercase tracking-[0.015em] leading-[1.02];
   }
 
   .industrial-grid {
     background-image: linear-gradient(
-        rgba(255, 255, 255, 0.025) 1px,
+        rgba(255, 255, 255, 0.03) 1px,
         transparent 1px
       ),
-      linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
     background-size: 64px 64px;
   }
 
+  /* Subtle reflective metallic light streak overlay */
+  .metallic-sheen {
+    background: linear-gradient(
+      125deg,
+      rgba(255, 255, 255, 0.05) 0%,
+      transparent 35%,
+      rgba(178, 220, 36, 0.05) 55%,
+      transparent 80%
+    );
+  }
+
   .input-field {
-    @apply w-full border border-white/15 bg-[#0F1215] px-4 py-3.5 text-sm text-[#F5F7F9] placeholder-[#6E7782] transition-colors duration-200 focus:border-[#B2DC24] focus:outline-none focus:ring-2 focus:ring-[#B2DC24]/20;
+    @apply w-full border border-white/15 bg-[#0F1215]/90 px-4 py-3.5 text-sm text-[#F5F7F9] placeholder-[#6E7782] transition-colors duration-200 focus:border-[#B2DC24] focus:outline-none focus:ring-2 focus:ring-[#B2DC24]/20;
   }
 }
 

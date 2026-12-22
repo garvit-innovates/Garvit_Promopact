@@ -21,6 +21,8 @@ export function AboutPage() {
         eyebrow="About Poonam Industries"
         title="Built on decades of focused component craftsmanship."
         description="Originating in 1988 in Delhi as Sagar Scooter Syndicate, Poonam Industries evolved from an automotive parts distribution house into a dedicated manufacturer and exporter of plastic painted body components for motorcycles and scooters."
+        backgroundImage="/images/bg-about-heritage.jpg"
+        backgroundAlt="Illustrative dark architectural manufacturing facility interior"
       >
         <div className="flex flex-wrap gap-3">
           <Button href="/products" variant="primary" size="md">

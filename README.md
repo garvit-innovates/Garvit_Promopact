@@ -19,7 +19,7 @@ This application presents Poonam Industries' two-wheeler plastic painted body an
 
 - **Framework:** Next.js 15 (App Router)
 - **UI:** React 19
-- **Styling:** Tailwind CSS 3.4 + custom luxury obsidian/electric-blue architectural design system (`Barlow Condensed` bold display + `Inter` body)
+- **Styling:** Tailwind CSS 3.4 + custom dark charcoal & volt-lime industrial system (`Chakra Petch` geometric display + `Plus Jakarta Sans` body + `JetBrains Mono` technical refs)
 - **Motion:** Framer Motion (respects `prefers-reduced-motion`)
 - **Forms & Validation:** React Hook Form + Zod (client & server validation)
 - **Icons:** Lucide React
@@ -203,6 +203,9 @@ No official high-resolution Poonam Industries photography was supplied in the wo
 - `about-factory.jpg` — AI-generated CNC tooling / engineering floor visual (illustrative).
 - `manufacturing-paintshop.jpg` — AI-generated automated PU spray booth visual (illustrative).
 - `manufacturing-qc.jpg` — AI-generated quality inspection bench visual (illustrative).
+- `bg-about-heritage.jpg` — AI-generated architectural manufacturing interior backdrop (illustrative).
+- `bg-brands-contours.jpg` — AI-generated glossy fairing contours macro backdrop (illustrative).
+- `bg-export-logistics.jpg` — AI-generated industrial dispatch & export logistics bay backdrop (illustrative).
 - `product-visors.jpg` — AI-generated glossy black headlight visor concept render (illustrative).
 - `product-mudguards.jpg` — AI-generated metallic black front mudguard concept render (illustrative).
 - `product-side-panels.jpg` — AI-generated glossy black side body panels concept render (illustrative).

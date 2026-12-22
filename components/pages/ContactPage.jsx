@@ -12,10 +12,21 @@ export function ContactPage({ initialSubject = "", initialProduct = "" }) {
         eyebrow="Contact & Business Enquiry"
         title="Discuss your component & supply requirements."
         description="Connect directly with our Delhi team via the validated business enquiry form below, or reach any of our referenced industrial facilities."
+        backgroundImage="/images/bg-about-heritage.jpg"
+        backgroundAlt="Illustrative dark industrial facility background"
       />
 
-      <section className="bg-[#0F1215] py-14 lg:py-20">
-        <Container>
+      <section className="relative overflow-hidden bg-[#0F1215] py-14 lg:py-20">
+        <div
+          className="pointer-events-none absolute inset-0 opacity-[0.07]"
+          aria-hidden="true"
+          style={{
+            backgroundImage: "url('/images/bg-brands-contours.jpg')",
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+          }}
+        />
+        <Container className="relative z-10">
           <div className="grid gap-10 lg:grid-cols-[0.88fr_1.12fr] lg:items-start">
             <div className="space-y-6">
               <div className="border border-white/[0.12] bg-[#15191E] p-6 sm:p-7">

@@ -21,6 +21,8 @@ export function ManufacturingPage() {
         eyebrow="Manufacturing & Quality"
         title="Engineered workflow from intake to inspection."
         description="Our manufacturing approach centres on repeatable injection molding, a dedicated PU paint shop for uniform surface finish, and stage-wise quality supervision."
+        backgroundImage="/images/manufacturing-paintshop.jpg"
+        backgroundAlt="Illustrative automated automotive PU spray painting booth"
       />
 
       <section className="bg-[#0F1215] py-16 lg:py-24">

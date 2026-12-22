@@ -9,8 +9,17 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="relative border-t border-white/[0.1] bg-[#0B0D10]">
-      <Container className="py-16 lg:py-20">
+    <footer className="relative overflow-hidden border-t border-white/[0.1] bg-[#0B0D10]">
+      <div
+        className="pointer-events-none absolute inset-0 opacity-[0.06]"
+        aria-hidden="true"
+        style={{
+          backgroundImage: "url('/images/bg-about-heritage.jpg')",
+          backgroundSize: "cover",
+          backgroundPosition: "bottom center",
+        }}
+      />
+      <Container className="relative z-10 py-16 lg:py-20">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-[1.35fr_0.85fr_0.95fr_1.25fr]">
           {/* Brand */}
           <div className="space-y-5">

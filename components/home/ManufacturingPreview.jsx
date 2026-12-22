@@ -129,10 +129,10 @@ export function ManufacturingPreview() {
                     aria-hidden="true"
                   />
                   <div>
-                    <span className="font-display text-4xl font-extrabold leading-none text-[#B2DC24]">
+                    <span className="font-display text-3xl font-bold leading-none text-[#B2DC24]">
                       {step.num}
                     </span>
-                    <h3 className="mt-1 font-display text-2xl font-extrabold uppercase tracking-[0.06em] text-[#F5F7F9]">
+                    <h3 className="mt-1 font-display text-xl font-bold uppercase tracking-[0.06em] text-[#F5F7F9]">
                       {step.title}
                     </h3>
                     <p className="mt-1.5 text-xs leading-relaxed text-[#9AA3AE]">

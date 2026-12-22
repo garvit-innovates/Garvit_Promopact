@@ -34,7 +34,7 @@ export function Logo({ className, showSubtitle = true }) {
         </svg>
       </span>
       <span className="flex flex-col leading-none">
-        <span className="font-display text-2xl font-extrabold uppercase tracking-[0.06em] text-[#F5F7F9]">
+        <span className="font-display text-lg font-bold uppercase tracking-[0.08em] text-[#F5F7F9] sm:text-xl">
           POONAM
           <span className="ml-1.5 font-semibold text-[#B2DC24]">
             INDUSTRIES

@@ -29,13 +29,14 @@ module.exports = {
         },
       },
       fontFamily: {
-        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
+        sans: ["var(--font-jakarta)", "system-ui", "sans-serif"],
         display: [
-          "var(--font-barlow-condensed)",
-          "var(--font-inter)",
+          "var(--font-chakra-petch)",
+          "var(--font-jakarta)",
           "system-ui",
           "sans-serif",
         ],
+        mono: ["var(--font-jetbrains)", "ui-monospace", "monospace"],
       },
       boxShadow: {
         luxury: "0 24px 60px -20px rgba(0, 0, 0, 0.85)",

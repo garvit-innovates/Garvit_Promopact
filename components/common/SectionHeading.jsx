@@ -43,7 +43,7 @@ export function SectionHeading({
           <span>{eyebrow}</span>
         </div>
       )}
-      <h2 className="display-title text-4xl text-[#F5F7F9] sm:text-5xl lg:text-[3.6rem]">
+      <h2 className="display-title text-3xl text-[#F5F7F9] sm:text-4xl lg:text-[2.95rem]">
         <span className="metallic-heading">{title}</span>
       </h2>
       {description && (
