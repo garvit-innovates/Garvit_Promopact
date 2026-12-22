@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #080b12;
+    color: #f5f7fa;
+  }
+
+  body {
+    background-color: #080b12;
+    color: #f5f7fa;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: rgba(50, 133, 255, 0.4);
+    color: #f5f7fa;
+  }
+}
+
+@layer components {
+  .glass-header {
+    background: rgba(8, 11, 18, 0.92);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .metallic-heading {
+    background: linear-gradient(180deg, #ffffff 0%, #e4e9f0 55%, #b2bcc9 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .display-title {
+    @apply font-display font-extrabold uppercase tracking-[0.02em] leading-[0.95];
+  }
+
+  .blue-hairline {
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(50, 133, 255, 0.7) 50%,
+      transparent 100%
+    );
+  }
+
+  .industrial-grid {
+    background-image: linear-gradient(
+        rgba(255, 255, 255, 0.028) 1px,
+        transparent 1px
+      ),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  .input-field {
+    @apply w-full border border-white/15 bg-[#080B12]/90 px-4 py-3.5 text-sm text-[#F5F7FA] placeholder-[#6B7788] transition-colors duration-200 focus:border-[#3285FF] focus:outline-none focus:ring-2 focus:ring-[#3285FF]/25;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

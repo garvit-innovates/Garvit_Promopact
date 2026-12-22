@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#162235"/>
+      <stop offset="55%" stop-color="#0E1420"/>
+      <stop offset="100%" stop-color="#080B12"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#30405A"/>
+      <stop offset="48%" stop-color="#141F30"/>
+      <stop offset="100%" stop-color="#0A101A"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3285FF" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#55B6FF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#C8D0DC" stop-opacity="0.45"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.035)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <ellipse cx="400" cy="428" rx="220" ry="24" fill="rgba(0,0,0,0.55)"/>
+  <line x1="90" y1="295" x2="710" y2="295" stroke="rgba(85,182,255,0.12)" stroke-dasharray="6 8"/>
+  <line x1="400" y1="80" x2="400" y2="495" stroke="rgba(85,182,255,0.12)" stroke-dasharray="6 8"/>
+  <!-- Streamlined Tail Cowl Panel -->
+  <path d="M145 275 L350 200 C465 170, 585 182, 650 218 L660 250 C630 296, 550 326, 445 344 L235 370 C190 366, 154 342, 145 305 Z" fill="url(#metal)" stroke="url(#edge)" stroke-width="2.4"/>
+  <!-- Inner sculpted crease -->
+  <path d="M175 298 C305 268, 455 244, 622 232" fill="none" stroke="#55B6FF" stroke-width="1.6" opacity="0.72"/>
+  <path d="M215 336 C330 315, 462 292, 590 264" fill="none" stroke="#C8D0DC" stroke-width="1" opacity="0.35"/>
+  <!-- Tail lens cutout detail -->
+  <path d="M604 218 L646 226 C648 242, 636 260, 616 268 L586 262 C596 248, 602 232, 604 218 Z" fill="#080B12" stroke="#55B6FF" stroke-width="1.4" opacity="0.8"/>
+  <!-- Mounting points -->
+  <circle cx="235" cy="264" r="4.5" fill="#080B12" stroke="#55B6FF" stroke-width="1.5"/>
+  <circle cx="430" cy="204" r="4.5" fill="#080B12" stroke="#55B6FF" stroke-width="1.5"/>
+  <circle cx="275" cy="348" r="4.5" fill="#080B12" stroke="#55B6FF" stroke-width="1.5"/>
+  <rect x="240" y="486" width="320" height="36" rx="18" fill="rgba(19,28,41,0.85)" stroke="rgba(255,255,255,0.12)"/>
+  <text x="400" y="509" font-family="system-ui, -apple-system, sans-serif" font-size="12" letter-spacing="2.2" fill="#929EAE" text-anchor="middle">ILLUSTRATIVE PLACEHOLDER · TAIL PANELS</text>
+</svg>
