@@ -42,13 +42,17 @@ export function HeroSection() {
           sizes="100vw"
           className="object-cover object-center opacity-90 brightness-125 contrast-105"
         />
-        {/* Soft balanced scrim so photo stays luminous & text stays razor sharp */}
+        {/* Left-focused dark scrim so text pops while right factory stays luminous */}
         <div
-          className="absolute inset-0 bg-gradient-to-r from-[#0F1318]/92 via-[#0F1318]/65 to-[#0F1318]/20"
+          className="absolute inset-0"
+          style={{
+            background:
+              "linear-gradient(95deg, rgba(8,10,14,0.96) 0%, rgba(8,10,14,0.90) 34%, rgba(8,10,14,0.62) 56%, rgba(8,10,14,0.18) 80%, rgba(8,10,14,0.08) 100%)",
+          }}
           aria-hidden="true"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-t from-[#0F1215]/90 via-transparent to-[#0F1215]/30"
+          className="absolute inset-0 bg-gradient-to-t from-[#0F1215]/90 via-transparent to-[#0F1215]/28"
           aria-hidden="true"
         />
         {!prefersReducedMotion && (
@@ -70,14 +74,14 @@ export function HeroSection() {
               <span>Poonam Industries · New Delhi · Est. 1988</span>
             </div>
 
-            <h1 className="display-title text-4xl font-extrabold text-white sm:text-5xl lg:text-[4.15rem] lg:leading-[1.06]">
+            <h1 className="display-title text-4xl font-extrabold text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.6)] sm:text-5xl lg:text-[4.15rem] lg:leading-[1.06]">
               <span className="block">Engineering Excellence.</span>
               <span className="mt-1 block text-[#B2DC24]">
                 Built for the Future.
               </span>
             </h1>
 
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-[#E5E9EF] sm:text-lg">
+            <p className="mt-6 max-w-xl text-base leading-relaxed text-[#EEF2F6] drop-shadow-[0_2px_12px_rgba(0,0,0,0.7)] sm:text-lg">
               Precision injection-molded, PU-painted plastic body components for
               two-wheelers — built for fitment accuracy, surface durability, and
               dependable domestic &amp; export supply.
@@ -88,7 +92,12 @@ export function HeroSection() {
                 <span>Explore Our Products</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Button>
-              <Button href="/about" variant="secondary" size="lg">
+              <Button
+                href="/about"
+                variant="secondary"
+                size="lg"
+                className="bg-[#0F1215]/70 backdrop-blur-sm"
+              >
                 <span>Discover Our Company</span>
               </Button>
             </div>
