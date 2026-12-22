@@ -35,19 +35,19 @@ export function SectionHeading({
       {eyebrow && (
         <div
           className={cn(
-            "mb-3 inline-flex items-center gap-3 font-display text-sm font-bold uppercase tracking-[0.22em] text-[#55B6FF]",
+            "mb-3 inline-flex items-center gap-3 font-display text-sm font-bold uppercase tracking-[0.22em] text-[#B2DC24]",
             isCentered && "justify-center"
           )}
         >
-          <span className="h-[2px] w-7 bg-[#3285FF]" aria-hidden="true" />
+          <span className="h-[2px] w-7 bg-[#B2DC24]" aria-hidden="true" />
           <span>{eyebrow}</span>
         </div>
       )}
-      <h2 className="display-title text-4xl text-[#F5F7FA] sm:text-5xl lg:text-[3.6rem]">
+      <h2 className="display-title text-4xl text-[#F5F7F9] sm:text-5xl lg:text-[3.6rem]">
         <span className="metallic-heading">{title}</span>
       </h2>
       {description && (
-        <p className="mt-4 text-base leading-relaxed text-[#929EAE] sm:text-[17px]">
+        <p className="mt-4 text-base leading-relaxed text-[#9AA3AE] sm:text-[17px]">
           {description}
         </p>
       )}

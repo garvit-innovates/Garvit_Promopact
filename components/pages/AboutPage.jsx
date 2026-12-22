@@ -33,7 +33,7 @@ export function AboutPage() {
         </div>
       </PageHero>
 
-      <section className="bg-[#080B12] py-20 lg:py-24">
+      <section className="bg-[#0F1215] py-20 lg:py-24">
         <Container>
           <div className="grid gap-12 lg:grid-cols-[1.08fr_0.92fr] lg:items-center lg:gap-16">
             <div>
@@ -42,12 +42,12 @@ export function AboutPage() {
                 title="From Sagar Scooter Syndicate (1988) to Poonam Industries."
                 description="Our journey reflects steady specialization in plastic body parts that serve everyday commuter two-wheelers across India and export markets."
               />
-              <div className="mt-6 space-y-4 text-sm leading-relaxed text-[#929EAE] sm:text-base">
+              <div className="mt-6 space-y-4 text-sm leading-relaxed text-[#9AA3AE] sm:text-base">
                 <p>
                   Originally established in{" "}
-                  <strong className="font-semibold text-[#F5F7FA]">1988</strong>{" "}
+                  <strong className="font-semibold text-[#F5F7F9]">1988</strong>{" "}
                   under the name{" "}
-                  <strong className="font-semibold text-[#F5F7FA]">
+                  <strong className="font-semibold text-[#F5F7F9]">
                     Sagar Scooter Syndicate
                   </strong>{" "}
                   in Delhi, the enterprise began as a two-wheeler automotive
@@ -63,9 +63,9 @@ export function AboutPage() {
                 </p>
               </div>
 
-              <div className="mt-6 flex items-start gap-3 border border-white/[0.1] bg-[#0E1420] p-4 text-xs leading-relaxed text-[#929EAE]">
+              <div className="mt-6 flex items-start gap-3 border border-white/[0.1] bg-[#15191E] p-4 text-xs leading-relaxed text-[#9AA3AE]">
                 <Info
-                  className="mt-0.5 h-4 w-4 shrink-0 text-[#55B6FF]"
+                  className="mt-0.5 h-4 w-4 shrink-0 text-[#B2DC24]"
                   aria-hidden="true"
                 />
                 <span>
@@ -81,7 +81,7 @@ export function AboutPage() {
             </div>
 
             <AnimatedSection>
-              <div className="overflow-hidden border border-white/15 bg-[#131C29] shadow-luxury">
+              <div className="overflow-hidden border border-white/15 bg-[#1B2026] shadow-luxury">
                 <div className="relative aspect-[4/3] w-full">
                   <Image
                     src="/images/about-factory.jpg"
@@ -91,7 +91,7 @@ export function AboutPage() {
                     className="object-cover"
                   />
                 </div>
-                <div className="border-t border-white/[0.1] px-5 py-3 text-[11px] text-[#929EAE]">
+                <div className="border-t border-white/[0.1] px-5 py-3 text-[11px] text-[#9AA3AE]">
                   Illustrative facility visual — replace with official Poonam
                   Industries plant photography.
                 </div>
@@ -101,21 +101,21 @@ export function AboutPage() {
         </Container>
       </section>
 
-      <section className="border-t border-white/[0.08] bg-[#0E1420] py-20 lg:py-24">
+      <section className="border-t border-white/[0.08] bg-[#15191E] py-20 lg:py-24">
         <Container>
           <div className="grid gap-6 lg:grid-cols-2">
             <AnimatedSection>
-              <div className="h-full border border-white/[0.12] bg-[#131C29] p-8">
-                <div className="inline-flex h-11 w-11 items-center justify-center border border-[#3285FF]/40 bg-[#3285FF]/10 text-[#55B6FF]">
+              <div className="h-full border border-white/[0.12] bg-[#1B2026] p-8">
+                <div className="inline-flex h-11 w-11 items-center justify-center border border-[#B2DC24]/40 bg-[#B2DC24]/10 text-[#B2DC24]">
                   <Target className="h-5 w-5" aria-hidden="true" />
                 </div>
-                <h2 className="display-title mt-5 text-3xl text-[#F5F7FA]">
+                <h2 className="display-title mt-5 text-3xl text-[#F5F7F9]">
                   Our Mission
                 </h2>
                 <ul className="mt-5 space-y-3 text-sm leading-relaxed text-[#C8D0DC]">
                   {COMPANY_INFO.mission.map((item) => (
                     <li key={item} className="flex items-start gap-3">
-                      <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-[#55B6FF]" />
+                      <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-[#B2DC24]" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -124,17 +124,17 @@ export function AboutPage() {
             </AnimatedSection>
 
             <AnimatedSection delay={0.08}>
-              <div className="h-full border border-white/[0.12] bg-[#131C29] p-8">
-                <div className="inline-flex h-11 w-11 items-center justify-center border border-[#55B6FF]/40 bg-[#55B6FF]/10 text-[#55B6FF]">
+              <div className="h-full border border-white/[0.12] bg-[#1B2026] p-8">
+                <div className="inline-flex h-11 w-11 items-center justify-center border border-[#B2DC24]/40 bg-[#B2DC24]/10 text-[#B2DC24]">
                   <Eye className="h-5 w-5" aria-hidden="true" />
                 </div>
-                <h2 className="display-title mt-5 text-3xl text-[#F5F7FA]">
+                <h2 className="display-title mt-5 text-3xl text-[#F5F7F9]">
                   Our Vision
                 </h2>
                 <ul className="mt-5 space-y-3 text-sm leading-relaxed text-[#C8D0DC]">
                   {COMPANY_INFO.vision.map((item) => (
                     <li key={item} className="flex items-start gap-3">
-                      <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-[#3285FF]" />
+                      <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-[#B2DC24]" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -145,7 +145,7 @@ export function AboutPage() {
         </Container>
       </section>
 
-      <section className="border-t border-white/[0.08] bg-[#080B12] py-20 lg:py-24">
+      <section className="border-t border-white/[0.08] bg-[#0F1215] py-20 lg:py-24">
         <Container>
           <SectionHeading
             eyebrow="Values & Commitment"
@@ -156,15 +156,15 @@ export function AboutPage() {
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {COMPANY_INFO.values.map((value, idx) => (
               <AnimatedSection key={value.title} delay={idx * 0.05}>
-                <div className="h-full border border-white/[0.1] bg-[#0E1420] p-6">
+                <div className="h-full border border-white/[0.1] bg-[#15191E] p-6">
                   <ShieldCheck
-                    className="h-6 w-6 text-[#55B6FF]"
+                    className="h-6 w-6 text-[#B2DC24]"
                     aria-hidden="true"
                   />
-                  <h3 className="mt-4 font-display text-xl font-extrabold uppercase tracking-[0.04em] text-[#F5F7FA]">
+                  <h3 className="mt-4 font-display text-xl font-extrabold uppercase tracking-[0.04em] text-[#F5F7F9]">
                     {value.title}
                   </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-[#929EAE]">
+                  <p className="mt-2 text-xs leading-relaxed text-[#9AA3AE]">
                     {value.description}
                   </p>
                 </div>
@@ -172,17 +172,17 @@ export function AboutPage() {
             ))}
           </div>
 
-          <div className="mt-14 border border-white/[0.1] bg-[#0E1420] p-6 sm:p-8">
-            <h2 className="display-title text-2xl text-[#F5F7FA] sm:text-3xl">
+          <div className="mt-14 border border-white/[0.1] bg-[#15191E] p-6 sm:p-8">
+            <h2 className="display-title text-2xl text-[#F5F7F9] sm:text-3xl">
               Referenced Delhi Industrial Locations
             </h2>
             <div className="mt-6 grid gap-4 md:grid-cols-3">
               {COMPANY_INFO.contact.locations.map((loc) => (
                 <div
                   key={loc.label}
-                  className="border border-white/[0.08] bg-[#131C29] p-5"
+                  className="border border-white/[0.08] bg-[#1B2026] p-5"
                 >
-                  <div className="flex items-center gap-2 font-display text-sm font-bold uppercase tracking-[0.14em] text-[#55B6FF]">
+                  <div className="flex items-center gap-2 font-display text-sm font-bold uppercase tracking-[0.14em] text-[#B2DC24]">
                     <MapPin className="h-4 w-4" aria-hidden="true" />
                     <span>{loc.label}</span>
                   </div>
@@ -194,12 +194,12 @@ export function AboutPage() {
             </div>
           </div>
 
-          <div className="mt-12 flex flex-wrap items-center justify-between gap-6 border border-[#3285FF]/35 bg-[#131C29] p-8">
+          <div className="mt-12 flex flex-wrap items-center justify-between gap-6 border border-[#B2DC24]/35 bg-[#1B2026] p-8">
             <div>
-              <h2 className="display-title text-3xl text-[#F5F7FA]">
+              <h2 className="display-title text-3xl text-[#F5F7F9]">
                 Browse our six core product lines
               </h2>
-              <p className="mt-2 text-sm text-[#929EAE]">
+              <p className="mt-2 text-sm text-[#9AA3AE]">
                 Explore technical details, aftermarket fitment references, and
                 enquiry options for each category.
               </p>

@@ -222,7 +222,7 @@ No official high-resolution Poonam Industries photography was supplied in the wo
 - Category filtering and model/keyword search on `/products` and `/brands`
 - Client + server Zod validation with field-level error states, loading spinners, success reference IDs, and error banners
 - Real Node.js backend route handlers persisting enquiries to `.data/enquiries.jsonl` with optional Resend email and webhook dispatch
-- Responsive luxury dark UI (`#080B12` / `#0E1420` / `#131C29` / `#3285FF` / `#55B6FF` / `#C8D0DC`) and reduced-motion-aware Framer Motion animations
+- Responsive industrial dark UI (`#0F1215` / `#15191E` / `#1B2026` charcoal + `#B2DC24` volt accent + `Barlow Condensed` bold display typography) with scroll progress bar, animated counters, interactive category tabs, expandable process stage selector, and reduced-motion-aware Framer Motion animations
 
 ---
 

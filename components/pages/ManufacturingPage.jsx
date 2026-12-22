@@ -23,7 +23,7 @@ export function ManufacturingPage() {
         description="Our manufacturing approach centres on repeatable injection molding, a dedicated PU paint shop for uniform surface finish, and stage-wise quality supervision."
       />
 
-      <section className="bg-[#080B12] py-16 lg:py-24">
+      <section className="bg-[#0F1215] py-16 lg:py-24">
         <Container>
           <div className="grid gap-6 lg:grid-cols-3">
             {[
@@ -55,7 +55,7 @@ export function ManufacturingPage() {
               const Icon = card.icon;
               return (
                 <AnimatedSection key={card.label} delay={idx * 0.06}>
-                  <div className="group h-full overflow-hidden border border-white/[0.12] bg-[#0E1420]">
+                  <div className="group h-full overflow-hidden border border-white/[0.12] bg-[#15191E]">
                     <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-white/[0.08]">
                       <Image
                         src={card.src}
@@ -66,7 +66,7 @@ export function ManufacturingPage() {
                       />
                     </div>
                     <div className="p-6">
-                      <div className="flex items-center gap-2 font-display text-lg font-extrabold uppercase tracking-[0.06em] text-[#55B6FF]">
+                      <div className="flex items-center gap-2 font-display text-lg font-extrabold uppercase tracking-[0.06em] text-[#B2DC24]">
                         <Icon className="h-5 w-5" aria-hidden="true" />
                         <span>{card.label}</span>
                       </div>
@@ -79,7 +79,7 @@ export function ManufacturingPage() {
               );
             })}
           </div>
-          <p className="mt-4 text-xs text-[#6B7788]">
+          <p className="mt-4 text-xs text-[#6E7782]">
             Images above are illustrative industrial visuals representing core
             process categories; replace with official plant photography once
             supplied.
@@ -87,7 +87,7 @@ export function ManufacturingPage() {
         </Container>
       </section>
 
-      <section className="border-t border-white/[0.08] bg-[#0E1420] py-20 lg:py-28">
+      <section className="border-t border-white/[0.08] bg-[#15191E] py-20 lg:py-28">
         <Container>
           <SectionHeading
             eyebrow="Production & QC Workflow"
@@ -97,26 +97,26 @@ export function ManufacturingPage() {
 
           <div className="relative mt-14">
             <div
-              className="absolute bottom-0 left-[27px] top-0 hidden w-[2px] bg-gradient-to-b from-[#3285FF] via-white/15 to-transparent sm:block"
+              className="absolute bottom-0 left-[27px] top-0 hidden w-[2px] bg-gradient-to-b from-[#B2DC24] via-white/15 to-transparent sm:block"
               aria-hidden="true"
             />
             <div className="space-y-5">
               {COMPANY_INFO.manufacturingStages.map((stage, idx) => (
                 <AnimatedSection key={stage.step} delay={idx * 0.05}>
                   <div className="relative grid gap-4 sm:grid-cols-[56px_1fr] sm:gap-8">
-                    <div className="relative z-10 flex h-14 w-14 items-center justify-center border border-[#55B6FF]/50 bg-[#080B12] font-display text-2xl font-extrabold text-[#55B6FF]">
+                    <div className="relative z-10 flex h-14 w-14 items-center justify-center border border-[#B2DC24]/50 bg-[#0F1215] font-display text-2xl font-extrabold text-[#B2DC24]">
                       {stage.step}
                     </div>
-                    <div className="border border-white/[0.1] bg-[#131C29] p-6 transition-colors hover:border-[#3285FF]">
+                    <div className="border border-white/[0.1] bg-[#1B2026] p-6 transition-colors hover:border-[#B2DC24]">
                       <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-                        <h3 className="font-display text-2xl font-extrabold uppercase tracking-[0.04em] text-[#F5F7FA]">
+                        <h3 className="font-display text-2xl font-extrabold uppercase tracking-[0.04em] text-[#F5F7F9]">
                           {stage.title}
                         </h3>
-                        <span className="inline-flex w-fit items-center border border-white/10 bg-[#080B12] px-3 py-1 text-[11px] text-[#929EAE]">
+                        <span className="inline-flex w-fit items-center border border-white/10 bg-[#0F1215] px-3 py-1 text-[11px] text-[#9AA3AE]">
                           {stage.statusNote}
                         </span>
                       </div>
-                      <p className="mt-3 text-sm leading-relaxed text-[#929EAE]">
+                      <p className="mt-3 text-sm leading-relaxed text-[#9AA3AE]">
                         {stage.description}
                       </p>
                     </div>
@@ -128,36 +128,36 @@ export function ManufacturingPage() {
         </Container>
       </section>
 
-      <section className="border-t border-white/[0.08] bg-[#080B12] py-20 lg:py-24">
+      <section className="border-t border-white/[0.08] bg-[#0F1215] py-20 lg:py-24">
         <Container>
           <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
-            <div className="border border-white/[0.12] bg-[#0E1420] p-8">
-              <div className="inline-flex h-11 w-11 items-center justify-center border border-[#3285FF]/40 bg-[#3285FF]/10 text-[#55B6FF]">
+            <div className="border border-white/[0.12] bg-[#15191E] p-8">
+              <div className="inline-flex h-11 w-11 items-center justify-center border border-[#B2DC24]/40 bg-[#B2DC24]/10 text-[#B2DC24]">
                 <ShieldCheck className="h-5 w-5" aria-hidden="true" />
               </div>
-              <h2 className="display-title mt-5 text-3xl text-[#F5F7FA]">
+              <h2 className="display-title mt-5 text-3xl text-[#F5F7F9]">
                 Quality Policy Philosophy
               </h2>
-              <blockquote className="mt-4 border-l-4 border-[#3285FF] pl-4 font-display text-2xl font-bold uppercase leading-snug text-[#F5F7FA]">
+              <blockquote className="mt-4 border-l-4 border-[#B2DC24] pl-4 font-display text-2xl font-bold uppercase leading-snug text-[#F5F7F9]">
                 &ldquo;{COMPANY_INFO.qualityMotto}&rdquo;
               </blockquote>
-              <p className="mt-4 text-sm leading-relaxed text-[#929EAE]">
+              <p className="mt-4 text-sm leading-relaxed text-[#9AA3AE]">
                 Dedicated quality control personnel supervise production stages
                 spanning raw material intake, molding integrity, polyurethane
                 surface coating, and final dispatch preparation.
               </p>
             </div>
 
-            <div className="flex flex-col justify-between border border-[#3285FF]/30 bg-[#131C29] p-8">
+            <div className="flex flex-col justify-between border border-[#B2DC24]/30 bg-[#1B2026] p-8">
               <div>
-                <div className="flex items-center gap-2 font-display text-sm font-extrabold uppercase tracking-[0.18em] text-[#55B6FF]">
+                <div className="flex items-center gap-2 font-display text-sm font-extrabold uppercase tracking-[0.18em] text-[#B2DC24]">
                   <Info className="h-4 w-4" aria-hidden="true" />
                   <span>Certifications Notice</span>
                 </div>
                 <p className="mt-4 text-sm leading-relaxed text-[#C8D0DC]">
                   {COMPANY_INFO.certificationsNotice}
                 </p>
-                <div className="mt-5 border border-dashed border-white/15 bg-[#080B12]/70 p-4 text-xs text-[#929EAE]">
+                <div className="mt-5 border border-dashed border-white/15 bg-[#0F1215]/70 p-4 text-xs text-[#9AA3AE]">
                   Editable fields pending client input: Machine tonnage range,
                   paint-shop booth specifications, test lab instruments, and
                   verified quality certificates.

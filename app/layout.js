@@ -2,6 +2,7 @@ import { Barlow_Condensed, Inter } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { ScrollProgress } from "@/components/common/ScrollProgress";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -34,7 +35,8 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${inter.variable} ${barlowCondensed.variable} dark`}
     >
-      <body className="flex min-h-screen flex-col bg-[#080B12] font-sans text-[#F5F7FA] antialiased">
+      <body className="flex min-h-screen flex-col bg-[#0F1215] font-sans text-[#F5F7F9] antialiased">
+        <ScrollProgress />
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />

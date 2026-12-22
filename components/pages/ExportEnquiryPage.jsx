@@ -13,7 +13,7 @@ export function ExportEnquiryPage({ initialProduct = "" }) {
         description="Submit your destination country, preferred product line, and estimated volume. Our backend validates and records every export submission cleanly with a tracking reference ID."
       />
 
-      <section className="bg-[#080B12] py-14 lg:py-20">
+      <section className="bg-[#0F1215] py-14 lg:py-20">
         <Container>
           <div className="grid gap-10 lg:grid-cols-[0.82fr_1.18fr] lg:items-start">
             <div className="space-y-5">
@@ -38,24 +38,24 @@ export function ExportEnquiryPage({ initialProduct = "" }) {
                 return (
                   <div
                     key={item.title}
-                    className="border border-white/[0.12] bg-[#0E1420] p-6"
+                    className="border border-white/[0.12] bg-[#15191E] p-6"
                   >
-                    <div className="flex h-10 w-10 items-center justify-center border border-[#3285FF]/35 bg-[#3285FF]/10 text-[#55B6FF]">
+                    <div className="flex h-10 w-10 items-center justify-center border border-[#B2DC24]/35 bg-[#B2DC24]/10 text-[#B2DC24]">
                       <Icon className="h-5 w-5" aria-hidden="true" />
                     </div>
-                    <h2 className="mt-4 font-display text-xl font-extrabold uppercase tracking-[0.04em] text-[#F5F7FA]">
+                    <h2 className="mt-4 font-display text-xl font-extrabold uppercase tracking-[0.04em] text-[#F5F7F9]">
                       {item.title}
                     </h2>
-                    <p className="mt-2 text-sm leading-relaxed text-[#929EAE]">
+                    <p className="mt-2 text-sm leading-relaxed text-[#9AA3AE]">
                       {item.text}
                     </p>
                   </div>
                 );
               })}
 
-              <div className="flex items-start gap-3 border border-white/[0.1] bg-[#131C29] p-4 text-xs leading-relaxed text-[#929EAE]">
+              <div className="flex items-start gap-3 border border-white/[0.1] bg-[#1B2026] p-4 text-xs leading-relaxed text-[#9AA3AE]">
                 <Info
-                  className="mt-0.5 h-4 w-4 shrink-0 text-[#55B6FF]"
+                  className="mt-0.5 h-4 w-4 shrink-0 text-[#B2DC24]"
                   aria-hidden="true"
                 />
                 <span>{COMPANY_INFO.contact.exportNote}</span>

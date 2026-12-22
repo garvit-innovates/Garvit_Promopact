@@ -18,7 +18,7 @@ export function HeroSection() {
       };
 
   return (
-    <section className="relative flex min-h-[calc(100vh-78px)] max-h-[860px] items-center overflow-hidden bg-[#080B12]">
+    <section className="relative flex min-h-[calc(100vh-78px)] max-h-[860px] items-center overflow-hidden bg-[#0F1215]">
       {/* Full-bleed Industrial Background */}
       <div className="absolute inset-0">
         <Image
@@ -30,27 +30,27 @@ export function HeroSection() {
           className="object-cover object-center opacity-78"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-r from-[#080B12]/95 via-[#080B12]/72 to-[#080B12]/20"
+          className="absolute inset-0 bg-gradient-to-r from-[#0F1215]/95 via-[#0F1215]/72 to-[#0F1215]/20"
           aria-hidden="true"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-t from-[#080B12] via-transparent to-[#080B12]/55"
+          className="absolute inset-0 bg-gradient-to-t from-[#0F1215] via-transparent to-[#0F1215]/55"
           aria-hidden="true"
         />
       </div>
 
       <Container className="relative z-10 py-20 lg:py-24">
         <motion.div {...containerMotion} className="max-w-4xl">
-          <div className="mb-5 inline-flex items-center gap-3 font-display text-sm font-bold uppercase tracking-[0.26em] text-[#55B6FF]">
-            <span className="h-[2px] w-8 bg-[#3285FF]" aria-hidden="true" />
+          <div className="mb-5 inline-flex items-center gap-3 font-display text-sm font-bold uppercase tracking-[0.26em] text-[#B2DC24]">
+            <span className="h-[2px] w-8 bg-[#B2DC24]" aria-hidden="true" />
             <span>Poonam Industries · New Delhi · Est. 1988</span>
           </div>
 
-          <h1 className="display-title text-[3.4rem] text-[#F5F7FA] sm:text-[4.9rem] lg:text-[6.1rem]">
+          <h1 className="display-title text-[3.4rem] text-[#F5F7F9] sm:text-[4.9rem] lg:text-[6.1rem]">
             <span className="block">ENGINEERING</span>
             <span className="block">EXCELLENCE.</span>
-            <span className="block text-[#55B6FF]">BUILT FOR THE</span>
-            <span className="block text-[#55B6FF]">FUTURE.</span>
+            <span className="block text-[#B2DC24]">BUILT FOR THE</span>
+            <span className="block text-[#B2DC24]">FUTURE.</span>
           </h1>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-[#E2E8F0]/90 sm:text-lg">

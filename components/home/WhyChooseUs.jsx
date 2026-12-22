@@ -22,7 +22,7 @@ const ICON_MAP = {
 
 export function WhyChooseUs() {
   return (
-    <section className="relative border-t border-white/[0.06] bg-[#080B12] py-20 lg:py-28">
+    <section className="relative border-t border-white/[0.06] bg-[#0F1215] py-20 lg:py-28">
       <Container>
         <SectionHeading
           eyebrow="Why Choose Poonam Industries"
@@ -36,14 +36,14 @@ export function WhyChooseUs() {
             const Icon = ICON_MAP[item.icon] || ShieldCheck;
             return (
               <AnimatedSection key={item.title} delay={idx * 0.05}>
-                <div className="group h-full border border-white/[0.1] bg-[#0E1420] p-7 transition-colors duration-200 hover:border-[#3285FF]">
-                  <div className="inline-flex h-11 w-11 items-center justify-center border border-[#3285FF]/35 bg-[#3285FF]/10 text-[#55B6FF]">
+                <div className="group h-full border border-white/[0.1] bg-[#15191E] p-7 transition-colors duration-200 hover:border-[#B2DC24]">
+                  <div className="inline-flex h-11 w-11 items-center justify-center border border-[#B2DC24]/35 bg-[#B2DC24]/10 text-[#B2DC24]">
                     <Icon className="h-5 w-5" aria-hidden="true" />
                   </div>
-                  <h3 className="mt-5 font-display text-2xl font-extrabold uppercase tracking-[0.04em] text-[#F5F7FA]">
+                  <h3 className="mt-5 font-display text-2xl font-extrabold uppercase tracking-[0.04em] text-[#F5F7F9]">
                     {item.title}
                   </h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#929EAE]">
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#9AA3AE]">
                     {item.description}
                   </p>
                 </div>

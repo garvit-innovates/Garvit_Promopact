@@ -11,7 +11,7 @@ export function BrandsPage({ initialBrand = "all" }) {
         description="Filter by brand or search for specific motorcycle, scooter, or component types to review publicly referenced compatibility listings."
       />
 
-      <section className="bg-[#080B12] py-14 lg:py-20">
+      <section className="bg-[#0F1215] py-14 lg:py-20">
         <Container>
           <BrandsDirectory initialBrand={initialBrand} />
         </Container>

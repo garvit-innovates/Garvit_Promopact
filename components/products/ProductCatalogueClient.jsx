@@ -40,7 +40,7 @@ export function ProductCatalogueClient() {
   return (
     <div>
       {/* Filter & Search Bar */}
-      <div className="flex flex-col gap-4 rounded-2xl border border-white/[0.09] bg-[#0E1420]/90 p-4 sm:p-5 lg:flex-row lg:items-center lg:justify-between">
+      <div className="flex flex-col gap-4 rounded-2xl border border-white/[0.09] bg-[#15191E]/90 p-4 sm:p-5 lg:flex-row lg:items-center lg:justify-between">
         <div
           className="flex flex-wrap gap-2"
           role="tablist"
@@ -58,8 +58,8 @@ export function ProductCatalogueClient() {
                 className={cn(
                   "rounded-lg px-3.5 py-2 text-xs font-medium transition-all duration-200",
                   active
-                    ? "bg-[#3285FF] text-[#F5F7FA] shadow-[0_6px_18px_-6px_rgba(50,133,255,0.6)]"
-                    : "border border-white/10 bg-[#131C29] text-[#929EAE] hover:border-[#3285FF]/40 hover:text-[#F5F7FA]"
+                    ? "bg-[#B2DC24] text-[#0F1215] font-bold"
+                    : "border border-white/10 bg-[#1B2026] text-[#9AA3AE] hover:border-[#B2DC24]/40 hover:text-[#F5F7F9]"
                 )}
               >
                 {category}
@@ -70,7 +70,7 @@ export function ProductCatalogueClient() {
 
         <div className="relative w-full lg:w-72">
           <Search
-            className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#6B7788]"
+            className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#6E7782]"
             aria-hidden="true"
           />
           <input
@@ -79,14 +79,14 @@ export function ProductCatalogueClient() {
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search products or models..."
             aria-label="Search products or compatible models"
-            className="w-full rounded-lg border border-white/10 bg-[#131C29] py-2.5 pl-10 pr-9 text-sm text-[#F5F7FA] placeholder-[#6B7788] focus:border-[#3285FF] focus:outline-none focus:ring-2 focus:ring-[#3285FF]/20"
+            className="w-full rounded-lg border border-white/10 bg-[#1B2026] py-2.5 pl-10 pr-9 text-sm text-[#F5F7F9] placeholder-[#6E7782] focus:border-[#B2DC24] focus:outline-none focus:ring-2 focus:ring-[#B2DC24]/20"
           />
           {searchQuery && (
             <button
               type="button"
               onClick={() => setSearchQuery("")}
               aria-label="Clear search"
-              className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded p-1 text-[#929EAE] hover:text-[#F5F7FA]"
+              className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded p-1 text-[#9AA3AE] hover:text-[#F5F7F9]"
             >
               <X className="h-3.5 w-3.5" aria-hidden="true" />
             </button>
@@ -95,10 +95,10 @@ export function ProductCatalogueClient() {
       </div>
 
       {/* Results count */}
-      <div className="mt-6 flex items-center justify-between text-xs text-[#929EAE]">
+      <div className="mt-6 flex items-center justify-between text-xs text-[#9AA3AE]">
         <p>
           Showing{" "}
-          <span className="font-semibold text-[#F5F7FA]">
+          <span className="font-semibold text-[#F5F7F9]">
             {filteredProducts.length}
           </span>{" "}
           of {PRODUCTS.length} product categories
@@ -107,7 +107,7 @@ export function ProductCatalogueClient() {
           <button
             type="button"
             onClick={resetFilters}
-            className="text-[#55B6FF] hover:underline"
+            className="text-[#B2DC24] hover:underline"
           >
             Reset filters
           </button>
@@ -122,18 +122,18 @@ export function ProductCatalogueClient() {
           ))}
         </div>
       ) : (
-        <div className="mt-8 rounded-2xl border border-dashed border-white/15 bg-[#0E1420]/70 px-6 py-16 text-center">
-          <p className="font-display text-lg font-medium text-[#F5F7FA]">
+        <div className="mt-8 rounded-2xl border border-dashed border-white/15 bg-[#15191E]/70 px-6 py-16 text-center">
+          <p className="font-display text-lg font-medium text-[#F5F7F9]">
             No matching products found
           </p>
-          <p className="mt-2 text-sm text-[#929EAE]">
+          <p className="mt-2 text-sm text-[#9AA3AE]">
             Try searching another model name (e.g., Splendor, Shine, Pulsar) or
             reset the category filter.
           </p>
           <button
             type="button"
             onClick={resetFilters}
-            className="mt-5 rounded-lg border border-[#3285FF]/40 bg-[#3285FF]/15 px-4 py-2 text-xs font-medium text-[#F5F7FA] hover:bg-[#3285FF]/25"
+            className="mt-5 rounded-lg border border-[#B2DC24]/40 bg-[#B2DC24]/15 px-4 py-2 text-xs font-medium text-[#F5F7F9] hover:bg-[#B2DC24]/25"
           >
             Show All Products
           </button>

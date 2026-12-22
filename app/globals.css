@@ -5,63 +5,51 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #080b12;
-    color: #f5f7fa;
+    background-color: #0f1215;
+    color: #f5f7f9;
   }
 
   body {
-    background-color: #080b12;
-    color: #f5f7fa;
+    background-color: #0f1215;
+    color: #f5f7f9;
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
   ::selection {
-    background-color: rgba(50, 133, 255, 0.4);
-    color: #f5f7fa;
+    background-color: rgba(178, 220, 36, 0.35);
+    color: #f5f7f9;
   }
 }
 
 @layer components {
   .glass-header {
-    background: rgba(8, 11, 18, 0.92);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
+    background: rgba(12, 15, 18, 0.94);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   }
 
   .metallic-heading {
-    background: linear-gradient(180deg, #ffffff 0%, #e4e9f0 55%, #b2bcc9 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+    color: #f5f7f9;
   }
 
   .display-title {
-    @apply font-display font-extrabold uppercase tracking-[0.02em] leading-[0.95];
-  }
-
-  .blue-hairline {
-    background: linear-gradient(
-      90deg,
-      transparent 0%,
-      rgba(50, 133, 255, 0.7) 50%,
-      transparent 100%
-    );
+    @apply font-display font-extrabold uppercase tracking-[0.02em] leading-[0.94];
   }
 
   .industrial-grid {
     background-image: linear-gradient(
-        rgba(255, 255, 255, 0.028) 1px,
+        rgba(255, 255, 255, 0.025) 1px,
         transparent 1px
       ),
-      linear-gradient(90deg, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+      linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
     background-size: 64px 64px;
   }
 
   .input-field {
-    @apply w-full border border-white/15 bg-[#080B12]/90 px-4 py-3.5 text-sm text-[#F5F7FA] placeholder-[#6B7788] transition-colors duration-200 focus:border-[#3285FF] focus:outline-none focus:ring-2 focus:ring-[#3285FF]/25;
+    @apply w-full border border-white/15 bg-[#0F1215] px-4 py-3.5 text-sm text-[#F5F7F9] placeholder-[#6E7782] transition-colors duration-200 focus:border-[#B2DC24] focus:outline-none focus:ring-2 focus:ring-[#B2DC24]/20;
   }
 }
 

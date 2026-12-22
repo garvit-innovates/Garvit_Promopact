@@ -5,20 +5,20 @@ import { Button } from "@/components/common/Button";
 
 export function QualityBanner() {
   return (
-    <section className="bg-gradient-to-r from-[#3285FF] via-[#459BFF] to-[#55B6FF] text-[#080B12]">
+    <section className="bg-[#B2DC24] text-[#0F1215]">
       <Container className="py-7">
         <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex items-start gap-4 sm:items-center">
             <ShieldCheck
-              className="h-9 w-9 shrink-0 text-[#080B12]"
+              className="h-9 w-9 shrink-0 text-[#0F1215]"
               strokeWidth={1.9}
               aria-hidden="true"
             />
             <div className="flex flex-col gap-1 lg:flex-row lg:items-center lg:gap-8">
-              <h2 className="font-display text-3xl font-extrabold uppercase tracking-[0.04em] text-[#080B12] sm:text-4xl">
+              <h2 className="font-display text-3xl font-extrabold uppercase tracking-[0.04em] text-[#0F1215] sm:text-4xl">
                 Quality First. Always.
               </h2>
-              <p className="max-w-xl text-sm font-medium leading-snug text-[#080B12]/90">
+              <p className="max-w-xl text-sm font-medium leading-snug text-[#0F1215]/90">
                 &ldquo;{COMPANY_INFO.qualityMotto}&rdquo; — inspected at every
                 stage from raw material intake to final protective packaging.
               </p>

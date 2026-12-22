@@ -38,7 +38,7 @@ export function Navbar() {
           "sticky top-0 z-40 w-full transition-all duration-200",
           isScrolled
             ? "glass-header shadow-[0_14px_38px_-16px_rgba(0,0,0,0.9)]"
-            : "border-b border-white/[0.08] bg-[#080B12]/95 backdrop-blur-md"
+            : "border-b border-white/[0.08] bg-[#0F1215]/95 backdrop-blur-md"
         )}
       >
         <div className="mx-auto flex h-[78px] w-full max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
@@ -55,16 +55,16 @@ export function Navbar() {
                   key={item.href}
                   href={item.href}
                   className={cn(
-                    "relative px-3.5 py-2 font-display text-[15px] font-bold uppercase tracking-[0.12em] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#55B6FF]",
+                    "relative px-3.5 py-2 font-display text-[15px] font-bold uppercase tracking-[0.12em] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B2DC24]",
                     active
-                      ? "text-[#F5F7FA]"
-                      : "text-[#929EAE] hover:text-[#F5F7FA]"
+                      ? "text-[#F5F7F9]"
+                      : "text-[#9AA3AE] hover:text-[#F5F7F9]"
                   )}
                 >
                   {item.label}
                   {active && (
                     <span
-                      className="absolute inset-x-3.5 -bottom-[1px] h-[3px] bg-[#3285FF]"
+                      className="absolute inset-x-3.5 -bottom-[1px] h-[3px] bg-[#B2DC24]"
                       aria-hidden="true"
                     />
                   )}
@@ -76,7 +76,7 @@ export function Navbar() {
           <div className="hidden items-center gap-4 lg:flex">
             <Link
               href="/export-enquiry"
-              className="font-display text-sm font-bold uppercase tracking-[0.14em] text-[#C8D0DC] transition-colors hover:text-[#55B6FF]"
+              className="font-display text-sm font-bold uppercase tracking-[0.14em] text-[#C8D0DC] transition-colors hover:text-[#B2DC24]"
             >
               Export
             </Link>
@@ -89,7 +89,7 @@ export function Navbar() {
           <button
             type="button"
             onClick={() => setMobileOpen(true)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-[2px] border border-white/15 bg-white/[0.04] text-[#F5F7FA] transition-colors hover:border-[#55B6FF] lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-[2px] border border-white/15 bg-white/[0.04] text-[#F5F7F9] transition-colors hover:border-[#B2DC24] lg:hidden"
             aria-label="Open navigation menu"
             aria-expanded={mobileOpen}
           >

@@ -2,18 +2,18 @@
   <defs>
     <radialGradient id="bg" cx="50%" cy="46%" r="65%">
       <stop offset="0%" stop-color="#192840"/>
-      <stop offset="55%" stop-color="#0E1420"/>
-      <stop offset="100%" stop-color="#080B12"/>
+      <stop offset="55%" stop-color="#15191E"/>
+      <stop offset="100%" stop-color="#0F1215"/>
     </radialGradient>
     <radialGradient id="lens" cx="50%" cy="48%" r="52%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
-      <stop offset="45%" stop-color="#55B6FF" stop-opacity="0.18"/>
-      <stop offset="85%" stop-color="#131C29" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#B2DC24" stop-opacity="0.18"/>
+      <stop offset="85%" stop-color="#1B2026" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#0A101A"/>
     </radialGradient>
     <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#C8D0DC"/>
-      <stop offset="45%" stop-color="#55B6FF"/>
+      <stop offset="45%" stop-color="#B2DC24"/>
       <stop offset="100%" stop-color="#1D2A3D"/>
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
@@ -23,23 +23,23 @@
   <rect width="800" height="600" fill="url(#bg)"/>
   <rect width="800" height="600" fill="url(#grid)"/>
   <ellipse cx="400" cy="436" rx="165" ry="20" fill="rgba(0,0,0,0.55)"/>
-  <line x1="120" y1="278" x2="680" y2="278" stroke="rgba(85,182,255,0.12)" stroke-dasharray="6 8"/>
-  <line x1="400" y1="80" x2="400" y2="480" stroke="rgba(85,182,255,0.12)" stroke-dasharray="6 8"/>
+  <line x1="120" y1="278" x2="680" y2="278" stroke="rgba(178,220,36,0.12)" stroke-dasharray="6 8"/>
+  <line x1="400" y1="80" x2="400" y2="480" stroke="rgba(178,220,36,0.12)" stroke-dasharray="6 8"/>
   <!-- Outer Sculpted Housing -->
   <path d="M270 165 L530 165 C572 195, 588 265, 560 335 C526 392, 466 410, 400 410 C334 410, 274 392, 240 335 C212 265, 228 195, 270 165 Z" fill="#111926" stroke="url(#rim)" stroke-width="2.6"/>
   <!-- Inner Reflector Bowl -->
-  <path d="M286 184 L514 184 C548 212, 560 268, 536 322 C508 368, 456 386, 400 386 C344 386, 292 368, 264 322 C240 268, 252 212, 286 184 Z" fill="url(#lens)" stroke="#55B6FF" stroke-width="1.2" opacity="0.95"/>
+  <path d="M286 184 L514 184 C548 212, 560 268, 536 322 C508 368, 456 386, 400 386 C344 386, 292 368, 264 322 C240 268, 252 212, 286 184 Z" fill="url(#lens)" stroke="#B2DC24" stroke-width="1.2" opacity="0.95"/>
   <!-- Reflector Facet Lines -->
   <path d="M268 278 L532 278" stroke="rgba(200,208,220,0.28)" stroke-width="1"/>
   <path d="M300 206 L400 278 L500 206" fill="none" stroke="rgba(200,208,220,0.25)" stroke-width="1"/>
   <path d="M298 346 L400 278 L502 346" fill="none" stroke="rgba(200,208,220,0.25)" stroke-width="1"/>
   <!-- Central Projector / Bulb Shield -->
   <circle cx="400" cy="278" r="46" fill="#0B111B" stroke="#C8D0DC" stroke-width="2" opacity="0.9"/>
-  <circle cx="400" cy="278" r="24" fill="rgba(85,182,255,0.28)" stroke="#55B6FF" stroke-width="1.8"/>
+  <circle cx="400" cy="278" r="24" fill="rgba(178,220,36,0.28)" stroke="#B2DC24" stroke-width="1.8"/>
   <circle cx="400" cy="278" r="8" fill="#F5F7FA" opacity="0.85"/>
   <!-- Accent DRL Wings -->
-  <path d="M288 215 C315 202, 345 200, 368 202" fill="none" stroke="#55B6FF" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
-  <path d="M512 215 C485 202, 455 200, 432 202" fill="none" stroke="#55B6FF" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+  <path d="M288 215 C315 202, 345 200, 368 202" fill="none" stroke="#B2DC24" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+  <path d="M512 215 C485 202, 455 200, 432 202" fill="none" stroke="#B2DC24" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
   <rect x="235" y="486" width="330" height="36" rx="18" fill="rgba(19,28,41,0.85)" stroke="rgba(255,255,255,0.12)"/>
   <text x="400" y="509" font-family="system-ui, -apple-system, sans-serif" font-size="12" letter-spacing="2.2" fill="#929EAE" text-anchor="middle">ILLUSTRATIVE PLACEHOLDER · HEADLIGHTS</text>
 </svg>

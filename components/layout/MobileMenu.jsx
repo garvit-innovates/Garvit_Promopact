@@ -52,14 +52,14 @@ export function MobileMenu({ isOpen, onClose, pathname }) {
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
             transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-            className="absolute right-0 top-0 flex h-full w-full max-w-sm flex-col border-l border-white/10 bg-[#0E1420] shadow-2xl"
+            className="absolute right-0 top-0 flex h-full w-full max-w-sm flex-col border-l border-white/10 bg-[#15191E] shadow-2xl"
           >
             <div className="flex items-center justify-between border-b border-white/[0.08] px-6 py-5">
               <Logo showSubtitle={false} />
               <button
                 type="button"
                 onClick={onClose}
-                className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-[#F5F7FA] hover:border-[#55B6FF]/50"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-[#F5F7F9] hover:border-[#B2DC24]/50"
                 aria-label="Close navigation menu"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
@@ -78,13 +78,13 @@ export function MobileMenu({ isOpen, onClose, pathname }) {
                         className={cn(
                           "flex items-center justify-between rounded-lg px-4 py-3 text-base font-medium transition-colors",
                           active
-                            ? "bg-[#3285FF]/15 text-[#F5F7FA] border border-[#3285FF]/35"
-                            : "text-[#C8D0DC] hover:bg-white/[0.05] hover:text-[#F5F7FA] border border-transparent"
+                            ? "bg-[#B2DC24]/15 text-[#F5F7F9] border border-[#B2DC24]/35"
+                            : "text-[#C8D0DC] hover:bg-white/[0.05] hover:text-[#F5F7F9] border border-transparent"
                         )}
                       >
                         <span>{item.label}</span>
                         {active && (
-                          <span className="h-1.5 w-1.5 rounded-full bg-[#55B6FF]" />
+                          <span className="h-1.5 w-1.5 rounded-full bg-[#B2DC24]" />
                         )}
                       </Link>
                     </li>
@@ -97,12 +97,12 @@ export function MobileMenu({ isOpen, onClose, pathname }) {
                     className={cn(
                       "flex items-center justify-between rounded-lg px-4 py-3 text-base font-medium transition-colors",
                       isActive("/export-enquiry")
-                        ? "bg-[#3285FF]/15 text-[#F5F7FA] border border-[#3285FF]/35"
-                        : "text-[#C8D0DC] hover:bg-white/[0.05] hover:text-[#F5F7FA] border border-transparent"
+                        ? "bg-[#B2DC24]/15 text-[#F5F7F9] border border-[#B2DC24]/35"
+                        : "text-[#C8D0DC] hover:bg-white/[0.05] hover:text-[#F5F7F9] border border-transparent"
                     )}
                   >
                     <span className="inline-flex items-center gap-2">
-                      <Globe2 className="h-4 w-4 text-[#55B6FF]" aria-hidden="true" />
+                      <Globe2 className="h-4 w-4 text-[#B2DC24]" aria-hidden="true" />
                       Export Enquiry
                     </span>
                   </Link>
@@ -110,7 +110,7 @@ export function MobileMenu({ isOpen, onClose, pathname }) {
               </ul>
             </nav>
 
-            <div className="border-t border-white/[0.08] bg-[#080B12]/70 px-6 py-5 space-y-3">
+            <div className="border-t border-white/[0.08] bg-[#0F1215]/70 px-6 py-5 space-y-3">
               <Button
                 href="/contact"
                 variant="primary"
@@ -123,9 +123,9 @@ export function MobileMenu({ isOpen, onClose, pathname }) {
               </Button>
               <a
                 href={`tel:${COMPANY_INFO.contact.phones[0].replace(/[^+\d]/g, "")}`}
-                className="flex items-center justify-center gap-2 py-1 text-xs text-[#929EAE] hover:text-[#F5F7FA]"
+                className="flex items-center justify-center gap-2 py-1 text-xs text-[#9AA3AE] hover:text-[#F5F7F9]"
               >
-                <Phone className="h-3.5 w-3.5 text-[#55B6FF]" aria-hidden="true" />
+                <Phone className="h-3.5 w-3.5 text-[#B2DC24]" aria-hidden="true" />
                 <span>{COMPANY_INFO.contact.phones[0]}</span>
               </a>
             </div>
