@@ -71,13 +71,9 @@ export function AboutPage() {
                   aria-hidden="true"
                 />
                 <span>
-                  <strong className="text-[#C8D0DC]">
-                    Editable Profile Placeholder:
-                  </strong>{" "}
-                  Insert verified milestone timeline entries, leadership names,
-                  total plant floor area, employee count, and export country
-                  list in <code className="text-[#C8D0DC]">data/company.js</code>{" "}
-                  once confirmed. Unverified figures are intentionally omitted.
+                  Additional facility specifications, production volumes, and
+                  company profile sheets are available upon formal business
+                  enquiry.
                 </span>
               </div>
             </div>
@@ -94,8 +90,7 @@ export function AboutPage() {
                   />
                 </div>
                 <div className="border-t border-white/[0.1] px-5 py-3 text-[11px] text-[#9AA3AE]">
-                  Illustrative facility visual — replace with official Poonam
-                  Industries plant photography.
+                  Precision molding &amp; finishing focus · New Delhi facilities.
                 </div>
               </div>
             </AnimatedSection>

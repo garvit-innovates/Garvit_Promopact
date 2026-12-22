@@ -65,6 +65,14 @@
   .input-field {
     @apply w-full border border-white/15 bg-[#0F1215]/90 px-4 py-3.5 text-sm text-[#F5F7F9] placeholder-[#6E7782] transition-colors duration-200 focus:border-[#B2DC24] focus:outline-none focus:ring-2 focus:ring-[#B2DC24]/20;
   }
+
+  /* Hide native browser search clear button so only the custom clear icon displays */
+  input[type="search"]::-webkit-search-cancel-button,
+  input[type="search"]::-webkit-search-decoration {
+    -webkit-appearance: none;
+    appearance: none;
+    display: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

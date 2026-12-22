@@ -26,11 +26,11 @@ export const PRODUCTS = [
     name: "Headlight Visors",
     shortName: "Visors",
     category: "Body Fairings",
-    skuPlaceholder: "PI-VSR-[TBD]",
+    skuPlaceholder: "PI-VSR-SERIES",
     image: "/images/product-visors.jpg",
     imageAlt:
       "Illustrative studio render of a glossy black painted motorcycle headlight visor fairing",
-    imageNote: "Illustrative concept image — replace with official product photography",
+    imageNote: "Illustrative visual — final finish varies by model",
     tagline:
       "Aerodynamic front fairing visors engineered to shield headlight assemblies from dust, water, and road debris.",
     description:
@@ -51,10 +51,10 @@ export const PRODUCTS = [
       { label: "Product Family", value: "Two-Wheeler Headlight Visor", verified: true },
       { label: "Manufacturing Process", value: "Injection Molding + PU Painting", verified: true },
       { label: "Surface Finish", value: "PU Painted (Gloss / Colour-Matched Options)", verified: true },
-      { label: "Base Polymer Grade", value: "[Editable Placeholder — e.g., ABS / PP grade TBD]", verified: false },
-      { label: "Nominal Wall Thickness", value: "[Editable Placeholder — Confirm mm spec]", verified: false },
-      { label: "Colour & Graphic Variants", value: "[Editable Placeholder — Supply shade card]", verified: false },
-      { label: "Carton Packing / MOQ", value: "[Editable Placeholder — Confirm export qty]", verified: false },
+      { label: "Base Polymer Grade", value: "Available on enquiry", verified: false },
+      { label: "Nominal Wall Thickness", value: "Model-specific · datasheet on request", verified: false },
+      { label: "Colour & Graphic Variants", value: "Shade card shared on enquiry", verified: false },
+      { label: "Carton Packing / MOQ", value: "Confirmed per order volume", verified: false },
     ],
     compatibleModels: [
       { brand: "Hero / Hero Honda", models: ["Splendor", "Passion", "CD Deluxe"] },
@@ -67,11 +67,11 @@ export const PRODUCTS = [
     name: "Mudguards",
     shortName: "Mudguards",
     category: "Protection & Fenders",
-    skuPlaceholder: "PI-MGD-[TBD]",
+    skuPlaceholder: "PI-MGD-SERIES",
     image: "/images/product-mudguards.jpg",
     imageAlt:
       "Illustrative studio render of a sculpted glossy metallic black motorcycle front mudguard",
-    imageNote: "Illustrative concept image — replace with official product photography",
+    imageNote: "Illustrative visual — final finish varies by model",
     tagline:
       "Front and rear fenders built with durable polymer molding and colour-matched PU paint finishes.",
     description:
@@ -92,10 +92,10 @@ export const PRODUCTS = [
       { label: "Product Family", value: "Front & Rear Two-Wheeler Mudguards", verified: true },
       { label: "Manufacturing Process", value: "Injection Molding + PU Painting", verified: true },
       { label: "Finish Type", value: "Matching PU Paint Finish", verified: true },
-      { label: "Base Material Spec", value: "[Editable Placeholder — Confirm resin datasheet]", verified: false },
-      { label: "Component Weight", value: "[Editable Placeholder — Model-wise grams TBD]", verified: false },
-      { label: "UV / Impact Test Standard", value: "[Editable Placeholder — Add verified test data]", verified: false },
-      { label: "Standard Packing / MOQ", value: "[Editable Placeholder — Confirm box count]", verified: false },
+      { label: "Base Material Spec", value: "Available on enquiry", verified: false },
+      { label: "Component Weight", value: "Model-wise weight on request", verified: false },
+      { label: "UV / Impact Test Standard", value: "Shared upon technical request", verified: false },
+      { label: "Standard Packing / MOQ", value: "Confirmed per order volume", verified: false },
     ],
     compatibleModels: [
       { brand: "Hero / Hero Honda", models: ["Splendor", "Passion Plus", "Stunner"] },
@@ -111,11 +111,11 @@ export const PRODUCTS = [
     name: "Side Panels",
     shortName: "Side Panels",
     category: "Body Panels",
-    skuPlaceholder: "PI-SDP-[TBD]",
+    skuPlaceholder: "PI-SDP-SERIES",
     image: "/images/product-side-panels.jpg",
     imageAlt:
       "Illustrative studio render of a matched pair of sculpted glossy black motorcycle side body panels",
-    imageNote: "Illustrative concept image — replace with official product photography",
+    imageNote: "Illustrative visual — final finish varies by model",
     tagline:
       "Injection-molded side body cowls shaped for clean frame integration and high-gloss surface uniformity.",
     description:
@@ -136,10 +136,10 @@ export const PRODUCTS = [
       { label: "Product Family", value: "Motorcycle Side Body Panels", verified: true },
       { label: "Manufacturing Process", value: "Injection Molding + PU Surface Finishing", verified: true },
       { label: "Configuration", value: "Left / Right Panel Sets (Model-Specific)", verified: true },
-      { label: "Base Polymer Spec", value: "[Editable Placeholder — Confirm material grade]", verified: false },
-      { label: "Paint Film Thickness", value: "[Editable Placeholder — Micron spec TBD]", verified: false },
-      { label: "Decal / Sticker Option", value: "[Editable Placeholder — Confirm availability]", verified: false },
-      { label: "Carton Packing / MOQ", value: "[Editable Placeholder — Confirm master carton]", verified: false },
+      { label: "Base Polymer Spec", value: "Available on enquiry", verified: false },
+      { label: "Paint Film Thickness", value: "Datasheet available on request", verified: false },
+      { label: "Decal / Sticker Option", value: "Confirmed per model on enquiry", verified: false },
+      { label: "Carton Packing / MOQ", value: "Standard / export master carton", verified: false },
     ],
     compatibleModels: [
       { brand: "Honda", models: ["Unicorn", "Shine"] },
@@ -151,11 +151,11 @@ export const PRODUCTS = [
     name: "Tail Panels",
     shortName: "Tail Panels",
     category: "Body Panels",
-    skuPlaceholder: "PI-TLP-[TBD]",
+    skuPlaceholder: "PI-TLP-SERIES",
     image: "/images/product-tail-panels.jpg",
     imageAlt:
       "Illustrative studio render of a streamlined glossy obsidian-black motorcycle rear tail panel",
-    imageNote: "Illustrative concept image — replace with official product photography",
+    imageNote: "Illustrative visual — final finish varies by model",
     tagline:
       "Streamlined rear cowl and tail panels delivering clean aesthetics and reliable structural enclosure.",
     description:
@@ -176,10 +176,10 @@ export const PRODUCTS = [
       { label: "Product Family", value: "Motorcycle Rear Tail Panels", verified: true },
       { label: "Manufacturing Process", value: "Injection Molding + PU Painting", verified: true },
       { label: "Surface Treatment", value: "Painted Gloss Exterior", verified: true },
-      { label: "Polymer Grade", value: "[Editable Placeholder — Confirm resin datasheet]", verified: false },
-      { label: "Dimensional Tolerance", value: "[Editable Placeholder — Add verified ± mm]", verified: false },
-      { label: "Shade Options", value: "[Editable Placeholder — Provide model colour list]", verified: false },
-      { label: "Packing / MOQ", value: "[Editable Placeholder — Confirm export packing]", verified: false },
+      { label: "Polymer Grade", value: "Available on enquiry", verified: false },
+      { label: "Dimensional Tolerance", value: "Model-specific · datasheet on request", verified: false },
+      { label: "Shade Options", value: "Shade card shared on enquiry", verified: false },
+      { label: "Packing / MOQ", value: "Confirmed per order volume", verified: false },
     ],
     compatibleModels: [
       { brand: "Honda", models: ["Shine", "Unicorn"] },
@@ -192,11 +192,11 @@ export const PRODUCTS = [
     name: "Headlights & Assemblies",
     shortName: "Headlights",
     category: "Lighting Systems",
-    skuPlaceholder: "PI-HDL-[TBD]",
+    skuPlaceholder: "PI-HDL-SERIES",
     image: "/images/product-headlights.jpg",
     imageAlt:
       "Illustrative studio render of a precision two-wheeler headlight assembly unit",
-    imageNote: "Illustrative concept image — replace with official product photography",
+    imageNote: "Illustrative visual — final finish varies by model",
     tagline:
       "Complete two-wheeler headlight units and housings inspected for clarity, structural strength, and fitment.",
     description:
@@ -217,10 +217,10 @@ export const PRODUCTS = [
       { label: "Product Family", value: "Two-Wheeler Headlight Assemblies", verified: true },
       { label: "Construction", value: "Molded Housing & Lens Assembly", verified: true },
       { label: "Quality Focus", value: "Strength, Finish & Visual Clarity Checks", verified: true },
-      { label: "Lens Material & Coating", value: "[Editable Placeholder — PC / Hard-coat TBD]", verified: false },
-      { label: "Bulb / Wattage Rating", value: "[Editable Placeholder — Confirm electrical spec]", verified: false },
-      { label: "Beam / Photometric Compliance", value: "[Editable Placeholder — Verify standard]", verified: false },
-      { label: "Packing / MOQ", value: "[Editable Placeholder — Individual/master carton]", verified: false },
+      { label: "Lens Material & Coating", value: "Datasheet available on request", verified: false },
+      { label: "Bulb / Wattage Rating", value: "Model-specific electrical spec", verified: false },
+      { label: "Beam / Photometric Compliance", value: "Details shared on formal enquiry", verified: false },
+      { label: "Packing / MOQ", value: "Individual / master carton packing", verified: false },
     ],
     compatibleModels: [
       { brand: "TVS", models: ["Apache"] },
@@ -233,11 +233,11 @@ export const PRODUCTS = [
     name: "Turn Indicators",
     shortName: "Indicators",
     category: "Lighting Systems",
-    skuPlaceholder: "PI-IND-[TBD]",
+    skuPlaceholder: "PI-IND-SERIES",
     image: "/images/product-indicators.jpg",
     imageAlt:
       "Illustrative studio render of a matched pair of amber-lens motorcycle turn signal indicator lamps",
-    imageNote: "Illustrative concept image — replace with official product photography",
+    imageNote: "Illustrative visual — final finish varies by model",
     tagline:
       "Durable two-wheeler turn signal indicator lamps designed for everyday vibration and weather exposure.",
     description:
@@ -258,10 +258,10 @@ export const PRODUCTS = [
       { label: "Product Family", value: "Two-Wheeler Turn Signal Indicators", verified: true },
       { label: "Manufacturing Focus", value: "Durable Molded Housing & Lens Assembly", verified: true },
       { label: "Inspection Stage", value: "In-Process & Final Visual QC", verified: true },
-      { label: "Light Source Type", value: "[Editable Placeholder — Filament / LED TBD]", verified: false },
-      { label: "Voltage / Connector Spec", value: "[Editable Placeholder — Confirm 12V wiring]", verified: false },
-      { label: "Ingress / Vibration Rating", value: "[Editable Placeholder — Add test data]", verified: false },
-      { label: "Set Packing / MOQ", value: "[Editable Placeholder — Confirm pair/carton]", verified: false },
+      { label: "Light Source Type", value: "Model-specific configuration", verified: false },
+      { label: "Voltage / Connector Spec", value: "Confirmed per model on enquiry", verified: false },
+      { label: "Ingress / Vibration Rating", value: "Shared upon technical request", verified: false },
+      { label: "Set Packing / MOQ", value: "Pair / master carton packing", verified: false },
     ],
     compatibleModels: [
       { brand: "Bajaj", models: ["Pulsar"] },

@@ -144,54 +144,54 @@ export const COMPANY_INFO = {
       title: "Raw Material Intake & Screening",
       description:
         "Polymer granules, color masterbatches, and PU coating consumables are received from trusted vendors and visually/batch checked prior to production release.",
-      statusNote: "Verified process focus · Exact testing metrics editable",
+      statusNote: "Incoming Batch Check",
     },
     {
       step: "02",
       title: "Tooling Prep & R&D Engineering",
       description:
         "Precision molds and fixtures are verified for mounting accuracy, parting-line cleanliness, and model-specific contour alignment.",
-      statusNote: "Verified process focus · CAD/tooling specs editable",
+      statusNote: "Pre-Production Verification",
     },
     {
       step: "03",
       title: "Injection Molding",
       description:
         "Controlled molding cycles form headlight visors, mudguards, side panels, tail panels, and lighting housings with consistent structural integrity.",
-      statusNote: "Verified capability · Tonnage range placeholder",
+      statusNote: "Core Molding Line",
     },
     {
       step: "04",
       title: "Surface Preparation & PU Paint Shop",
       description:
         "Molded parts undergo careful surface prep and polyurethane coating to achieve uniform gloss, smooth texture, and durable weather resistance.",
-      statusNote: "Verified capability · Paint booth count placeholder",
+      statusNote: "Dedicated Paint Shop",
     },
     {
       step: "05",
       title: "Multi-Stage Quality Inspection",
       description:
         "Dedicated quality control personnel inspect dimensional fit cues, finish uniformity, edge trimming, and visual presentation before approval.",
-      statusNote: "Verified QA approach · Formal certifications pending verification",
+      statusNote: "Stage-Wise QA",
     },
     {
       step: "06",
       title: "Protective Packaging & Dispatch",
       description:
         "Approved components are prepared with surface-protective packaging tailored for domestic distribution and international export transit.",
-      statusNote: "Editable: Insert carton specs & MOQ packing standards",
+      statusNote: "Domestic & Export Ready",
     },
   ],
 
   certificationsNotice:
-    "Specific ISO / IATF / statutory quality certifications are not claimed here until verified documentary certificates are supplied. Replace this editable notice in data/company.js with confirmed certificate numbers and issuing bodies.",
+    "Applicable quality documentation, inspection reports, and compliance records are shared directly upon formal business or export enquiry.",
 
   contact: {
     phones: ["+91-9868510474", "+91-9210714053"],
     email: "kinny0001@gmail.com",
-    officeHours: "[Editable Placeholder: Confirm business hours, e.g., Mon–Sat, 9:30 AM – 6:30 PM IST]",
+    officeHours: "Please call or email to confirm business & dispatch hours.",
     exportNote:
-      "[Editable Placeholder: Confirm target export regions, Incoterms, and minimum order quantities.]",
+      "Target export regions, Incoterms, and minimum order quantities are confirmed individually based on product line and volume.",
     locations: [
       {
         label: "Manufacturing Unit I",
@@ -211,6 +211,6 @@ export const COMPANY_INFO = {
     ],
     socials: [],
     legalEntityNote:
-      "[Editable Placeholder: Insert registered legal entity name, GSTIN, or CIN if required for publication.]",
+      "Registered corporate entity details are available upon formal written enquiry.",
   },
 };

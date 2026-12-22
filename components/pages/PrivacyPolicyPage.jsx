@@ -6,20 +6,14 @@ export function PrivacyPolicyPage() {
   return (
     <>
       <PageHero
-        eyebrow="Draft Legal Policy"
+        eyebrow="Legal Information"
         title="Privacy Policy"
-        description="Draft template pending review and approval by Poonam Industries legal counsel before public launch."
+        description="Overview of how enquiry information submitted through this website is collected and handled."
+        backgroundImage="/images/bg-about-heritage.jpg"
       />
       <section className="bg-[#0F1215] py-14 lg:py-20">
         <Container className="max-w-4xl">
           <div className="space-y-8 border border-white/[0.1] bg-[#15191E] p-6 text-sm leading-relaxed text-[#9AA3AE] sm:p-10">
-            <div className="border border-[#B2DC24]/30 bg-[#B2DC24]/10 p-4 text-xs text-[#C8D0DC]">
-              <strong>Draft Notice:</strong> This page is a clearly labelled
-              draft privacy notice provided as part of the technical
-              implementation. It does not constitute legal advice or assert
-              unverified corporate registration details.
-            </div>
-
             <div>
               <h2 className="display-title text-2xl text-[#F5F7F9]">
                 1. Information Collected via Enquiry Forms
@@ -33,13 +27,13 @@ export function PrivacyPolicyPage() {
 
             <div>
               <h2 className="display-title text-2xl text-[#F5F7F9]">
-                2. Storage &amp; Third-Party Integrations
+                2. Enquiry Processing &amp; Security
               </h2>
               <p className="mt-2">
-                In production, enquiry submissions may be processed via
-                configured email or CRM integrations. In local development mode
-                without external credentials, validated submissions are written
-                to a local server log file for testing purposes only.
+                Submitted details are validated and routed securely to our
+                business or export desk solely for follow-up communication and
+                quotation support. We do not sell enquiry contact details to
+                third parties.
               </p>
             </div>
 

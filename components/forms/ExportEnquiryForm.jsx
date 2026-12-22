@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { CheckCircle2, AlertCircle, Loader2, Globe2 } from "lucide-react";
@@ -112,7 +113,7 @@ export function ExportEnquiryForm({ initialProduct = "" }) {
       {submitState.status === "success" && (
         <div
           role="status"
-          className="mb-6 rounded-xl border border-emerald-500/35 bg-emerald-500/10 p-4 text-sm text-emerald-100"
+          className="mb-6 border border-emerald-500/40 bg-emerald-500/10 p-4 text-sm text-emerald-100"
         >
           <div className="flex items-start gap-3">
             <CheckCircle2
@@ -139,7 +140,7 @@ export function ExportEnquiryForm({ initialProduct = "" }) {
       {submitState.status === "error" && (
         <div
           role="alert"
-          className="mb-6 rounded-xl border border-rose-500/40 bg-rose-500/10 p-4 text-sm text-rose-100"
+          className="mb-6 border border-rose-500/40 bg-rose-500/10 p-4 text-sm text-rose-100"
         >
           <div className="flex items-start gap-3">
             <AlertCircle
@@ -352,7 +353,11 @@ export function ExportEnquiryForm({ initialProduct = "" }) {
 
       <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-[11px] text-[#6E7782]">
-          All fields validated on client &amp; server via Zod.
+          By submitting, you agree to our{" "}
+          <Link href="/privacy-policy" className="text-[#B2DC24] hover:underline">
+            Privacy Policy
+          </Link>
+          .
         </p>
         <Button
           type="submit"

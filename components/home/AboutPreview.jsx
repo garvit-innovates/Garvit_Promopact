@@ -59,10 +59,8 @@ export function AboutPreview() {
               </span>
             </div>
           </div>
-          <p className="mt-5 text-center text-[11px] text-[#6E7782]">
-            Monthly output capacity figures intentionally held as editable
-            placeholders in <code className="text-[#9AA3AE]">data/company.js</code>{" "}
-            until verified.
+          <p className="mt-5 text-center text-[11px] uppercase tracking-[0.12em] text-[#6E7782]">
+            Supply &amp; volume capacity details confirmed on business enquiry.
           </p>
         </Container>
       </section>

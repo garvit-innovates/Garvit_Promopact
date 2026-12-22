@@ -24,11 +24,9 @@ export function ProductsCataloguePage() {
               aria-hidden="true"
             />
             <span>
-              All six product cards draw from a single editable data module (
-              <code className="text-[#C8D0DC]">data/products.js</code>). Product
-              imagery is illustrative concept photography / schematic blueprint
-              placeholder pending verified official photos. Unconfirmed
-              dimensions and polymer grades are flagged as editable placeholders.
+              Product photographs are illustrative references; final colours,
+              graphics, and detailed dimensional datasheets are confirmed upon
+              quotation.
             </span>
           </div>
         </Container>

@@ -82,9 +82,8 @@ export function ManufacturingPage() {
             })}
           </div>
           <p className="mt-4 text-xs text-[#6E7782]">
-            Images above are illustrative industrial visuals representing core
-            process categories; replace with official plant photography once
-            supplied.
+            Visuals represent our core manufacturing stages: injection molding,
+            dedicated PU paint shop finishing, and stage-wise quality review.
           </p>
         </Container>
       </section>
@@ -159,10 +158,10 @@ export function ManufacturingPage() {
                 <p className="mt-4 text-sm leading-relaxed text-[#C8D0DC]">
                   {COMPANY_INFO.certificationsNotice}
                 </p>
-                <div className="mt-5 border border-dashed border-white/15 bg-[#0F1215]/70 p-4 text-xs text-[#9AA3AE]">
-                  Editable fields pending client input: Machine tonnage range,
-                  paint-shop booth specifications, test lab instruments, and
-                  verified quality certificates.
+                <div className="mt-5 border border-white/10 bg-[#0F1215]/70 p-4 text-xs text-[#9AA3AE]">
+                  Detailed equipment specifications, inspection checklists, and
+                  quality documentation are shared directly with prospective
+                  partners during enquiry.
                 </div>
               </div>
               <div className="mt-6">

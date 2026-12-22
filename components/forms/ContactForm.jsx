@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import {
@@ -110,14 +111,14 @@ export function ContactForm({ initialSubject = "", initialProduct = "" }) {
         </h2>
         <p className="mt-1.5 text-sm text-[#9AA3AE]">
           Fields marked with <span className="text-[#B2DC24]">*</span> are
-          required. Validated securely on both client and server.
+          required. Our Delhi team will respond promptly.
         </p>
       </div>
 
       {submitState.status === "success" && (
         <div
           role="status"
-          className="mb-6 rounded-xl border border-emerald-500/35 bg-emerald-500/10 p-4 text-sm text-emerald-100"
+          className="mb-6 border border-emerald-500/40 bg-emerald-500/10 p-4 text-sm text-emerald-100"
         >
           <div className="flex items-start gap-3">
             <CheckCircle2
@@ -144,7 +145,7 @@ export function ContactForm({ initialSubject = "", initialProduct = "" }) {
       {submitState.status === "error" && (
         <div
           role="alert"
-          className="mb-6 rounded-xl border border-rose-500/40 bg-rose-500/10 p-4 text-sm text-rose-100"
+          className="mb-6 border border-rose-500/40 bg-rose-500/10 p-4 text-sm text-rose-100"
         >
           <div className="flex items-start gap-3">
             <AlertCircle
@@ -291,7 +292,11 @@ export function ContactForm({ initialSubject = "", initialProduct = "" }) {
 
       <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-[11px] text-[#6E7782]">
-          By submitting, you agree to our Privacy Policy.
+          By submitting, you agree to our{" "}
+          <Link href="/privacy-policy" className="text-[#B2DC24] hover:underline">
+            Privacy Policy
+          </Link>
+          .
         </p>
         <Button
           type="submit"

@@ -29,8 +29,8 @@ export function Footer() {
               {COMPANY_INFO.formerName}, manufacturing and exporting plastic
               painted body components for motorcycles and scooters.
             </p>
-            <p className="border-l-2 border-[#B2DC24] pl-3 font-display text-sm font-semibold uppercase tracking-[0.08em] text-[#C8D0DC]">
-              &ldquo;{COMPANY_INFO.qualityMotto}&rdquo;
+            <p className="border-l-2 border-[#B2DC24] pl-3 font-display text-xs font-bold uppercase tracking-[0.12em] text-[#C8D0DC]">
+              Injection Molding · PU Paint Shop · Export Supply
             </p>
           </div>
 

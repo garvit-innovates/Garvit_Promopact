@@ -1,5 +1,4 @@
 import { ShieldCheck, ArrowRight } from "lucide-react";
-import { COMPANY_INFO } from "@/data/company";
 import { Container } from "@/components/common/Container";
 import { Button } from "@/components/common/Button";
 
@@ -19,8 +18,9 @@ export function QualityBanner() {
                 Quality First. Always.
               </h2>
               <p className="max-w-xl text-sm font-medium leading-snug text-[#0F1215]/90">
-                &ldquo;{COMPANY_INFO.qualityMotto}&rdquo; — inspected at every
-                stage from raw material intake to final protective packaging.
+                Dedicated quality professionals inspect every stage from
+                incoming polymer resins through PU painting and final
+                protective dispatch.
               </p>
             </div>
           </div>

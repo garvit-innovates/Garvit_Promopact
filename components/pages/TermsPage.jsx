@@ -7,29 +7,23 @@ export function TermsPage() {
   return (
     <>
       <PageHero
-        eyebrow="Draft Legal Policy"
+        eyebrow="Legal Information"
         title="Terms & Conditions"
-        description="Draft website terms pending formal legal review and entity confirmation by Poonam Industries."
+        description="General terms governing use of the Poonam Industries corporate website and product catalogue."
+        backgroundImage="/images/bg-brands-contours.jpg"
       />
       <section className="bg-[#0F1215] py-14 lg:py-20">
         <Container className="max-w-4xl">
           <div className="space-y-8 border border-white/[0.1] bg-[#15191E] p-6 text-sm leading-relaxed text-[#9AA3AE] sm:p-10">
-            <div className="border border-[#B2DC24]/30 bg-[#B2DC24]/10 p-4 text-xs text-[#C8D0DC]">
-              <strong>Draft Notice:</strong> Replace this draft text with
-              counsel-approved Terms &amp; Conditions and confirmed legal entity
-              details before production deployment.
-            </div>
-
             <div>
               <h2 className="display-title text-2xl text-[#F5F7F9]">
                 1. Catalogue &amp; Illustrative Visuals
               </h2>
               <p className="mt-2">
-                Product descriptions, placeholders, and illustrative imagery on
-                this website are intended for general informational and enquiry
-                purposes. Exact dimensions, resin grades, finishes, prices, and
-                availability must be confirmed in writing prior to placing
-                purchase orders.
+                Product descriptions and imagery on this website are intended
+                for general informational and enquiry purposes. Exact
+                dimensions, resin grades, finishes, prices, and availability
+                must be confirmed in writing prior to placing purchase orders.
               </p>
             </div>
 

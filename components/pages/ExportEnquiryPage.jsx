@@ -32,7 +32,7 @@ export function ExportEnquiryPage({ initialProduct = "" }) {
                 {
                   icon: Globe2,
                   title: "Dedicated Export Routing",
-                  text: "Separate export intake endpoint (/api/export-enquiry) tailored for international importers and spare-parts distributors.",
+                  text: "Separate procurement intake channel tailored for international importers and spare-parts distributors.",
                 },
                 {
                   icon: PackageCheck,

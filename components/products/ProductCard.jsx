@@ -2,32 +2,11 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, Eye } from "lucide-react";
 
-export function ProductCard({ product, index = 0, onQuickView }) {
-  const prefersReducedMotion = useReducedMotion();
-
-  const cardMotion = prefersReducedMotion
-    ? {}
-    : {
-        initial: { opacity: 0, y: 18 },
-        whileInView: { opacity: 1, y: 0 },
-        viewport: { once: true, amount: "some" },
-        transition: {
-          duration: 0.45,
-          delay: Math.min(index * 0.05, 0.25),
-          ease: [0.22, 1, 0.36, 1],
-        },
-      };
-
-  const Wrapper = prefersReducedMotion ? "article" : motion.article;
-
+export function ProductCard({ product, onQuickView }) {
   return (
-    <Wrapper
-      {...cardMotion}
-      className="group relative flex h-full flex-col overflow-hidden border border-white/[0.12] bg-[#15191E] transition-all duration-200 hover:-translate-y-1 hover:border-[#B2DC24]"
-    >
+    <article className="group relative flex h-full flex-col overflow-hidden border border-white/[0.12] bg-[#15191E] transition-all duration-200 hover:-translate-y-1 hover:border-[#B2DC24]">
       {/* Animated top accent edge */}
       <span
         aria-hidden="true"
@@ -47,7 +26,7 @@ export function ProductCard({ product, index = 0, onQuickView }) {
             className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
           />
         </Link>
-        <span className="pointer-events-none absolute left-0 top-0 bg-[#0F1215]/92 px-3 py-1.5 font-display text-xs font-extrabold uppercase tracking-[0.16em] text-[#B2DC24]">
+        <span className="pointer-events-none absolute left-0 top-0 bg-[#0F1215]/92 px-3 py-1.5 font-display text-xs font-bold uppercase tracking-[0.14em] text-[#B2DC24]">
           {product.category}
         </span>
 
@@ -55,7 +34,7 @@ export function ProductCard({ product, index = 0, onQuickView }) {
           <button
             type="button"
             onClick={() => onQuickView(product)}
-            className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 border border-white/25 bg-[#0F1215]/90 px-3 py-1.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-[#F5F7F9] opacity-100 backdrop-blur-sm transition-all hover:border-[#B2DC24] hover:bg-[#B2DC24] hover:text-[#0F1215] sm:translate-y-2 sm:opacity-0 sm:group-hover:translate-y-0 sm:group-hover:opacity-100"
+            className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 border border-white/25 bg-[#0F1215]/92 px-3 py-1.5 font-display text-[11px] font-bold uppercase tracking-[0.12em] text-[#F5F7F9] backdrop-blur-sm transition-colors hover:border-[#B2DC24] hover:bg-[#B2DC24] hover:text-[#0F1215]"
             aria-label={`Quick view ${product.name}`}
           >
             <Eye className="h-3.5 w-3.5" aria-hidden="true" />
@@ -65,11 +44,9 @@ export function ProductCard({ product, index = 0, onQuickView }) {
       </div>
 
       <div className="flex flex-1 flex-col p-6">
-        <div className="flex items-start justify-between gap-2">
-          <h3 className="font-display text-2xl font-extrabold uppercase tracking-[0.03em] text-[#F5F7F9] transition-colors group-hover:text-[#B2DC24]">
-            <Link href={`/products/${product.slug}`}>{product.name}</Link>
-          </h3>
-        </div>
+        <h3 className="font-display text-xl font-bold uppercase tracking-[0.03em] text-[#F5F7F9] transition-colors group-hover:text-[#B2DC24]">
+          <Link href={`/products/${product.slug}`}>{product.name}</Link>
+        </h3>
 
         <p className="mt-2.5 flex-1 text-xs leading-relaxed text-[#9AA3AE] sm:text-sm">
           {product.tagline}
@@ -89,7 +66,7 @@ export function ProductCard({ product, index = 0, onQuickView }) {
         <div className="mt-6 flex items-center justify-between border-t border-white/[0.08] pt-4">
           <Link
             href={`/products/${product.slug}`}
-            className="inline-flex items-center gap-2 font-display text-sm font-extrabold uppercase tracking-[0.14em] text-[#B2DC24] transition-colors hover:text-[#F5F7F9]"
+            className="inline-flex items-center gap-2 font-display text-sm font-bold uppercase tracking-[0.12em] text-[#B2DC24] transition-colors hover:text-[#F5F7F9]"
           >
             <span>View Product</span>
             <ArrowRight
@@ -99,12 +76,12 @@ export function ProductCard({ product, index = 0, onQuickView }) {
           </Link>
           <Link
             href={`/contact?product=${encodeURIComponent(product.name)}`}
-            className="font-display text-xs font-bold uppercase tracking-[0.14em] text-[#C8CFD8] transition-colors hover:text-[#F5F7F9]"
+            className="font-display text-xs font-bold uppercase tracking-[0.12em] text-[#C8CFD8] transition-colors hover:text-[#F5F7F9]"
           >
             Enquire
           </Link>
         </div>
       </div>
-    </Wrapper>
+    </article>
   );
 }

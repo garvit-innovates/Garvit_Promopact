@@ -110,7 +110,7 @@ export function BrandsPreview() {
               </div>
             )}
 
-            <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
+            <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3">
               {BRANDS.map((brand) => (
                 <Link
                   key={brand.id}
@@ -121,7 +121,8 @@ export function BrandsPreview() {
                     {brand.name}
                   </span>
                   <span className="mt-1 text-[11px] uppercase tracking-[0.12em] text-[#6E7782] group-hover:text-[#B2DC24]">
-                    {brand.models.length} models
+                    {brand.models.length}{" "}
+                    {brand.models.length === 1 ? "model" : "models"}
                   </span>
                 </Link>
               ))}
