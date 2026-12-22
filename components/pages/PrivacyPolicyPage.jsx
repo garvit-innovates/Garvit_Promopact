@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { PageHero } from "@/components/common/PageHero";
 import { Container } from "@/components/common/Container";
 import { COMPANY_INFO } from "@/data/company";
@@ -11,11 +12,11 @@ export function PrivacyPolicyPage() {
         description="Overview of how enquiry information submitted through this website is collected and handled."
         backgroundImage="/images/bg-about-heritage.jpg"
       />
-      <section className="bg-[#0F1215] py-14 lg:py-20">
+      <section className="bg-[#07090D] py-14 lg:py-20">
         <Container className="max-w-4xl">
-          <div className="space-y-8 border border-white/[0.1] bg-[#15191E] p-6 text-sm leading-relaxed text-[#9AA3AE] sm:p-10">
+          <div className="space-y-8 border border-[#C6CFDA]/12 bg-[#141D29] p-6 text-sm leading-relaxed text-[#A0AAB8] sm:p-10">
             <div>
-              <h2 className="display-title text-2xl text-[#F5F7F9]">
+              <h2 className="display-title text-2xl text-[#F5F7FA]">
                 1. Information Collected via Enquiry Forms
               </h2>
               <p className="mt-2">
@@ -26,7 +27,7 @@ export function PrivacyPolicyPage() {
             </div>
 
             <div>
-              <h2 className="display-title text-2xl text-[#F5F7F9]">
+              <h2 className="display-title text-2xl text-[#F5F7FA]">
                 2. Enquiry Processing &amp; Security
               </h2>
               <p className="mt-2">
@@ -38,18 +39,15 @@ export function PrivacyPolicyPage() {
             </div>
 
             <div>
-              <h2 className="display-title text-2xl text-[#F5F7F9]">
-                3. Legal Entity &amp; Contact
+              <h2 className="display-title text-2xl text-[#F5F7FA]">
+                3. Legal Entity &amp; Privacy Questions
               </h2>
               <p className="mt-2">{COMPANY_INFO.contact.legalEntityNote}</p>
               <p className="mt-2">
-                For privacy-related questions, contact{" "}
-                <a
-                  href={`mailto:${COMPANY_INFO.contact.email}`}
-                  className="text-[#B2DC24] hover:underline"
-                >
-                  {COMPANY_INFO.contact.email}
-                </a>
+                For privacy-related requests, please reach out through our{" "}
+                <Link href="/contact" className="text-[#7DB9FF] hover:underline">
+                  Business Enquiry form
+                </Link>
                 .
               </p>
             </div>

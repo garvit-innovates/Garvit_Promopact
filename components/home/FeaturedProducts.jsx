@@ -21,17 +21,17 @@ export function FeaturedProducts() {
       : PRODUCTS.filter((p) => p.category === activeCategory);
 
   return (
-    <section className="border-b border-white/[0.1] bg-[#0F1215] py-20 lg:py-24">
+    <section className="border-b border-white/[0.1] bg-[#07090D] py-20 lg:py-24">
       <Container>
         <div className="border-b border-white/[0.1]">
           <div className="flex flex-col gap-4 pb-5 sm:flex-row sm:items-end sm:justify-between">
-            <h2 className="display-title text-4xl text-[#F5F7F9] sm:text-5xl">
+            <h2 className="display-title text-4xl text-[#F5F7FA] sm:text-5xl">
               Featured Products
             </h2>
 
             <Link
               href="/products"
-              className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-[#B2DC24] transition-colors hover:text-[#F5F7F9]"
+              className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-[#398BFF] transition-colors hover:text-[#F5F7FA]"
             >
               <span>View All Products</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -55,8 +55,8 @@ export function FeaturedProducts() {
                   className={cn(
                     "relative px-3.5 py-2.5 text-sm font-medium transition-colors",
                     active
-                      ? "text-[#B2DC24]"
-                      : "text-[#9AA3AE] hover:text-[#F5F7F9]"
+                      ? "text-[#398BFF]"
+                      : "text-[#A0AAB8] hover:text-[#F5F7FA]"
                   )}
                 >
                   <span>{category}</span>
@@ -72,7 +72,7 @@ export function FeaturedProducts() {
                         stiffness: 420,
                         damping: 32,
                       }}
-                      className="absolute inset-x-3.5 bottom-0 h-[2px] bg-[#B2DC24]"
+                      className="absolute inset-x-3.5 bottom-0 h-[2px] bg-[#398BFF]"
                     />
                   )}
                 </button>
@@ -92,8 +92,8 @@ export function FeaturedProducts() {
           ))}
         </div>
 
-        <p className="mt-8 text-xs text-[#6E7782]">
-          Click <strong className="text-[#9AA3AE]">Quick View</strong> on any
+        <p className="mt-8 text-xs text-[#6E7B8D]">
+          Click <strong className="text-[#A0AAB8]">Quick View</strong> on any
           card to inspect highlights and compatible models. Final shade and
           finish details are confirmed on enquiry.
         </p>

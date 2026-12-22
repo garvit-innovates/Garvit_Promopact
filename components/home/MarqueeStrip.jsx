@@ -21,7 +21,7 @@ export function MarqueeStrip() {
 
   return (
     <div
-      className="relative overflow-hidden border-y border-white/[0.1] bg-[#0B0D10] py-4 select-none"
+      className="relative overflow-hidden border-y border-white/[0.1] bg-[#07090D] py-4 select-none"
       aria-label="Capabilities and product categories ticker"
     >
       <div
@@ -35,11 +35,11 @@ export function MarqueeStrip() {
           (label, index) => (
             <span
               key={`${label}-${index}`}
-              className="inline-flex shrink-0 items-center gap-10 whitespace-nowrap font-display text-base font-semibold tracking-[0.04em] text-[#C8CFD8]/85"
+              className="inline-flex shrink-0 items-center gap-10 whitespace-nowrap font-display text-base font-semibold tracking-[0.04em] text-[#C6CFDA]/85"
             >
               <span>{label}</span>
               <span
-                className="h-2 w-2 rotate-45 bg-[#B2DC24]"
+                className="h-2 w-2 rotate-45 bg-[#398BFF]"
                 aria-hidden="true"
               />
             </span>

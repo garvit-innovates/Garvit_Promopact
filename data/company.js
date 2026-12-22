@@ -1,25 +1,24 @@
 /**
  * Central company profile data for POONAM INDUSTRIES.
  *
- * Source notes:
- * - Core identity, origin (1988 as Sagar Scooter Syndicate), product focus,
- *   quality motto, mission, vision, and Delhi facility addresses are sourced
- *   from public Poonam Industries company records (poonamindustries.co).
- * - Unverified details (certifications, exact monthly capacity, employee count,
- *   office hours, social links, legal registration numbers) are explicitly
- *   flagged as editable placeholders pending official confirmation.
+ * Truthfulness notes:
+ * - Only verified company capabilities and origin facts are included.
+ * - Direct phone numbers, emails, street addresses, certifications, and
+ *   exact output volumes are intentionally NOT invented; visitors are
+ *   directed to the validated Business & Export enquiry channels instead.
  */
 
 export const COMPANY_INFO = {
   name: "Poonam Industries",
-  shortName: "POONAM",
-  tagline: "Engineering Excellence. Built for the Future.",
+  shortName: "Poonam",
+  tagline: "Precision in Every Part. Excellence in Every Detail.",
   foundedYear: "1988",
   formerName: "Sagar Scooter Syndicate",
+  region: "New Delhi, India",
   coreBusiness:
-    "Manufacturer, supplier, and exporter of plastic painted body parts and accessories for two-wheelers (motorcycles and scooters).",
+    "Manufacturer, supplier, and exporter of plastic painted body parts and lighting assemblies for two-wheelers (motorcycles and scooters).",
   summary:
-    "Originating in 1988 in Delhi as Sagar Scooter Syndicate, Poonam Industries has grown into a dedicated manufacturer and exporter of precision-molded, PU-painted two-wheeler body components engineered for durability, finish consistency, and aftermarket reliability.",
+    "Originating in 1988 in New Delhi as Sagar Scooter Syndicate, Poonam Industries evolved from a two-wheeler parts distribution house into a dedicated manufacturer and exporter of injection-molded, PU-painted body components built for durability, refined finish, and dependable aftermarket reliability.",
   qualityMotto:
     "Quality is first and customers are the highest, keeping sustainable development.",
 
@@ -37,7 +36,7 @@ export const COMPANY_INFO = {
       title: "Rooted Since 1988",
       metric: "1988",
       description:
-        "Continuous lineage beginning as Sagar Scooter Syndicate in Delhi, evolving into a focused two-wheeler body component manufacturer.",
+        "Continuous heritage beginning as Sagar Scooter Syndicate in New Delhi, evolving into focused two-wheeler component manufacturing.",
       verified: true,
     },
     {
@@ -48,18 +47,18 @@ export const COMPANY_INFO = {
       verified: true,
     },
     {
-      title: "Delhi Industrial Footprint",
-      metric: "03",
+      title: "Dedicated Finishing",
+      metric: "PU Paint",
       description:
-        "Three referenced operational addresses across Bawana Industrial Area and Prahladpur Industrial Area in Delhi.",
+        "In-house polyurethane paint shop focused on uniform gloss, smooth texture, and lasting surface protection.",
       verified: true,
     },
     {
-      title: "Monthly Output Capacity",
-      metric: "Editable",
+      title: "Industrial Supply",
+      metric: "B2B",
       description:
-        "[Placeholder: Insert verified monthly molding & paint-shop output volume after client confirmation.]",
-      verified: false,
+        "Structured enquiry channels serving both Indian aftermarket distribution partners and international export buyers.",
+      verified: true,
     },
   ],
 
@@ -80,7 +79,7 @@ export const COMPANY_INFO = {
     {
       title: "Quality First",
       description:
-        "Every component phase—from incoming raw material evaluation to final protective packaging—follows structured inspection.",
+        "Every component phase — from incoming raw material evaluation to final protective packaging — follows structured inspection.",
     },
     {
       title: "Engineering Discipline",
@@ -109,7 +108,7 @@ export const COMPANY_INFO = {
     {
       title: "In-House PU Paint Shop",
       description:
-        "Dedicated polyurethane finishing facilities designed for uniform gloss, shade matching, and surface longevity.",
+        "Dedicated polyurethane finishing facilities designed for uniform gloss, shade appeal, and surface longevity.",
       icon: "Sparkles",
     },
     {
@@ -131,7 +130,7 @@ export const COMPANY_INFO = {
       icon: "Globe2",
     },
     {
-      title: "Trusted Raw Material Sourcing",
+      title: "Trusted Material Sourcing",
       description:
         "Components manufactured using quality-screened polymer resins and finishing consumables from vetted vendors.",
       icon: "Layers",
@@ -141,76 +140,110 @@ export const COMPANY_INFO = {
   manufacturingStages: [
     {
       step: "01",
-      title: "Raw Material Intake & Screening",
+      title: "Raw Material Intake",
       description:
-        "Polymer granules, color masterbatches, and PU coating consumables are received from trusted vendors and visually/batch checked prior to production release.",
-      statusNote: "Incoming Batch Check",
+        "Polymer granules, colour masterbatches, and coating consumables are sourced from trusted vendors and visually checked by batch prior to production release.",
+      statusNote: "Incoming Screening",
+      image: "/images/bg-about-heritage.jpg",
+      checkpoints: [
+        "Vetted vendor sourcing",
+        "Incoming batch visual review",
+        "Resin & masterbatch readiness",
+      ],
     },
     {
       step: "02",
-      title: "Tooling Prep & R&D Engineering",
+      title: "Injection Molding",
       description:
-        "Precision molds and fixtures are verified for mounting accuracy, parting-line cleanliness, and model-specific contour alignment.",
-      statusNote: "Pre-Production Verification",
+        "Controlled injection-molding cycles shape headlight visors, mudguards, side panels, tail panels, and lighting housings with consistent structural integrity.",
+      statusNote: "Core Molding Line",
+      image: "/images/hero-manufacturing.jpg",
+      checkpoints: [
+        "Tooling & mold alignment",
+        "Controlled cycle consistency",
+        "Mounting geometry checks",
+      ],
     },
     {
       step: "03",
-      title: "Injection Molding",
+      title: "Component Finishing",
       description:
-        "Controlled molding cycles form headlight visors, mudguards, side panels, tail panels, and lighting housings with consistent structural integrity.",
-      statusNote: "Core Molding Line",
+        "Molded parts undergo careful de-flashing, edge trimming, and surface preparation so contours feel crisp and clean prior to coating.",
+      statusNote: "Prep & Trim",
+      image: "/images/about-factory.jpg",
+      checkpoints: [
+        "Clean parting-line trimming",
+        "Surface blemish removal",
+        "Pre-paint prep readiness",
+      ],
     },
     {
       step: "04",
-      title: "Surface Preparation & PU Paint Shop",
+      title: "PU Painting",
       description:
-        "Molded parts undergo careful surface prep and polyurethane coating to achieve uniform gloss, smooth texture, and durable weather resistance.",
+        "In our dedicated polyurethane (PU) paint shop, prepared body parts receive smooth, uniform coating designed for lasting gloss and outdoor durability.",
       statusNote: "Dedicated Paint Shop",
+      image: "/images/manufacturing-paintshop.jpg",
+      checkpoints: [
+        "Dedicated PU paint workflow",
+        "Uniform gloss & surface sheen",
+        "Shade consistency screening",
+      ],
     },
     {
       step: "05",
-      title: "Multi-Stage Quality Inspection",
+      title: "Quality Inspection",
       description:
-        "Dedicated quality control personnel inspect dimensional fit cues, finish uniformity, edge trimming, and visual presentation before approval.",
+        "Dedicated quality control personnel inspect visual finish, surface uniformity, structural integrity, and fitment cues before approving components.",
       statusNote: "Stage-Wise QA",
+      image: "/images/manufacturing-qc.jpg",
+      checkpoints: [
+        "Multi-stage visual inspection",
+        "Finish & lens clarity review",
+        "Fitment cue verification",
+      ],
     },
     {
       step: "06",
-      title: "Protective Packaging & Dispatch",
+      title: "Packaging & Dispatch",
       description:
         "Approved components are prepared with surface-protective packaging tailored for domestic distribution and international export transit.",
-      statusNote: "Domestic & Export Ready",
+      statusNote: "Freight Protection",
+      image: "/images/bg-export-logistics.jpg",
+      checkpoints: [
+        "Surface-protective wrapping",
+        "Order-matched packing preparation",
+        "Domestic & export dispatch support",
+      ],
     },
   ],
 
   certificationsNotice:
-    "Applicable quality documentation, inspection reports, and compliance records are shared directly upon formal business or export enquiry.",
+    "Specific ISO / IATF certifications are not asserted here. Applicable quality documentation and inspection reports are shared directly upon formal business or export enquiry.",
 
   contact: {
-    phones: ["+91 98000 00000", "+91 11 4000 0000"],
-    email: "contact@poonamindustries.example",
-    officeHours: "Mon – Sat · 9:30 AM – 6:30 PM IST (sample schedule)",
+    regionLabel: "New Delhi, India",
+    directChannelNote:
+      "Direct phone numbers, email addresses, and verified unit street addresses are provided directly upon formal enquiry through our Business or Export desk.",
+    officeHours: "Confirmed upon enquiry via our Business Desk.",
     exportNote:
-      "Target export regions, Incoterms, and minimum order quantities are confirmed individually based on product line and volume.",
-    locations: [
+      "Target export regions, Incoterms, and minimum order quantities are confirmed individually based on product line and order volume.",
+    facilitiesSummary: [
       {
-        label: "Manufacturing Unit I",
-        address:
-          "Plot No. 00, Sector-1, Industrial Area, North West Delhi - 110039, India (Sample Address)",
+        label: "Manufacturing Presence",
+        detail: "Industrial manufacturing & finishing operations referenced in New Delhi, India.",
       },
       {
-        label: "Manufacturing Unit II",
-        address:
-          "Block B, Industrial Area, New Delhi - 110039, India (Sample Address)",
+        label: "Domestic Supply",
+        detail: "Supporting aftermarket distributors, wholesalers, and repair networks across India.",
       },
       {
-        label: "Industrial Facility III",
-        address:
-          "Sector-2, Industrial Area, New Delhi - 110042, India (Sample Address)",
+        label: "Export Desk",
+        detail: "Dedicated international procurement intake for bulk spare-parts enquiries.",
       },
     ],
     socials: [],
     legalEntityNote:
-      "Registered corporate entity details are available upon formal written enquiry.",
+      "Registered corporate entity details are shared upon formal written enquiry.",
   },
 };

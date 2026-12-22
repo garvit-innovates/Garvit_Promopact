@@ -1,56 +1,79 @@
 import Image from "next/image";
-import { ArrowRight, Globe2 } from "lucide-react";
+import { ArrowRight, Building2, Globe2 } from "lucide-react";
 import { Container } from "@/components/common/Container";
 import { Button } from "@/components/common/Button";
 
 export function EnquiryCTAs() {
   return (
-    <section className="relative overflow-hidden border-t border-white/[0.1] bg-[#0F1215]">
-      <div className="grid lg:grid-cols-[0.95fr_1.05fr]">
-        {/* Left Industrial Photo */}
-        <div className="relative min-h-[280px] lg:min-h-[380px]">
-          <Image
-            src="/images/manufacturing-paintshop.jpg"
-            alt="Illustrative automated PU paint shop finishing booth"
-            fill
-            sizes="(max-width: 1024px) 100vw, 48vw"
-            className="object-cover"
-          />
-          <div
-            className="absolute inset-0 bg-gradient-to-r from-transparent via-[#0F1215]/30 to-[#0F1215]"
-            aria-hidden="true"
-          />
-        </div>
-
-        {/* Right Bold CTA Block */}
-        <div className="flex items-center bg-[#0F1215] py-16 lg:py-20">
-          <Container className="lg:px-14">
-            <div className="mb-3 inline-flex items-center gap-3 font-display text-sm font-bold uppercase tracking-[0.22em] text-[#B2DC24]">
-              <span className="h-[2px] w-7 bg-[#B2DC24]" aria-hidden="true" />
-              <span>Partner With Us</span>
+    <section className="border-b border-[#C6CFDA]/10 bg-[#0D131D] py-20 lg:py-24">
+      <Container>
+        <div className="grid gap-6 lg:grid-cols-2">
+          {/* 9. Business Enquiry */}
+          <div className="group relative flex h-full flex-col justify-between overflow-hidden border border-[#C6CFDA]/15 bg-[#141D29] p-8 sm:p-10">
+            <Image
+              src="/images/bg-about-heritage.jpg"
+              alt="Illustrative dark industrial facility background"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover opacity-[0.16] transition-transform duration-700 group-hover:scale-105"
+            />
+            <div className="relative z-10">
+              <div className="inline-flex h-11 w-11 items-center justify-center border border-[#398BFF]/40 bg-[#398BFF]/10 text-[#7DB9FF]">
+                <Building2 className="h-5 w-5" aria-hidden="true" />
+              </div>
+              <p className="mt-6 text-xs font-semibold uppercase tracking-[0.2em] text-[#7DB9FF]">
+                Domestic Supply
+              </p>
+              <h2 className="display-title mt-2 text-3xl text-[#F5F7FA]">
+                Business Enquiry
+              </h2>
+              <p className="mt-3 max-w-md text-sm leading-relaxed text-[#C6CFDA]">
+                Connect with our team for wholesale distribution, model-specific
+                component availability, and colour-matched supply discussions.
+              </p>
             </div>
-            <h2 className="display-title text-3xl text-[#F5F7F9] sm:text-4xl lg:text-[2.95rem]">
-              Built for Supply.
-              <br />
-              <span className="text-[#B2DC24]">Ready to Deliver.</span>
-            </h2>
-            <p className="mt-4 max-w-lg text-sm leading-relaxed text-[#9AA3AE] sm:text-base">
-              Connect with our Delhi team for domestic wholesale orders,
-              compatibility verification, or international export enquiries.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-4">
-              <Button href="/contact" variant="primary" size="lg">
-                <span>Business Enquiry</span>
+            <div className="relative z-10 mt-8">
+              <Button href="/contact" variant="primary" size="md">
+                <span>Submit Business Enquiry</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Button>
-              <Button href="/export-enquiry" variant="secondary" size="lg">
-                <Globe2 className="h-4 w-4 text-[#B2DC24]" aria-hidden="true" />
-                <span>Export Enquiry</span>
+            </div>
+          </div>
+
+          {/* 10. Export Enquiry */}
+          <div className="group relative flex h-full flex-col justify-between overflow-hidden border border-[#398BFF]/35 bg-[#1A2635] p-8 sm:p-10">
+            <Image
+              src="/images/bg-export-logistics.jpg"
+              alt="Illustrative industrial dispatch and export logistics bay"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover opacity-[0.2] transition-transform duration-700 group-hover:scale-105"
+            />
+            <div className="relative z-10">
+              <div className="inline-flex h-11 w-11 items-center justify-center border border-[#7DB9FF]/45 bg-[#398BFF]/15 text-[#7DB9FF]">
+                <Globe2 className="h-5 w-5" aria-hidden="true" />
+              </div>
+              <p className="mt-6 text-xs font-semibold uppercase tracking-[0.2em] text-[#7DB9FF]">
+                Global Procurement
+              </p>
+              <h2 className="display-title mt-2 text-3xl text-[#F5F7FA]">
+                Export Enquiry
+              </h2>
+              <p className="mt-3 max-w-md text-sm leading-relaxed text-[#C6CFDA]">
+                Sourcing painted two-wheeler body components outside India?
+                Share your destination country, product line, and volume
+                estimate with our export desk.
+              </p>
+            </div>
+            <div className="relative z-10 mt-8">
+              <Button href="/export-enquiry" variant="secondary" size="md">
+                <span>Open Export Enquiry</span>
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Button>
             </div>
-          </Container>
+          </div>
         </div>
-      </div>
+      </Container>
     </section>
   );
 }

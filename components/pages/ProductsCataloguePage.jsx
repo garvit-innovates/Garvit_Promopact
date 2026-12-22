@@ -14,13 +14,13 @@ export function ProductsCataloguePage() {
         backgroundAlt="Illustrative dark glossy motorcycle body panel contours"
       />
 
-      <section className="bg-[#0F1215] py-14 lg:py-20">
+      <section className="bg-[#07090D] py-14 lg:py-20">
         <Container>
           <ProductCatalogueClient />
 
-          <div className="mt-10 flex items-start gap-3 border border-white/[0.1] bg-[#15191E] p-4 text-xs leading-relaxed text-[#9AA3AE]">
+          <div className="mt-10 flex items-start gap-3 border border-white/[0.1] bg-[#0D131D] p-4 text-xs leading-relaxed text-[#A0AAB8]">
             <Info
-              className="mt-0.5 h-4 w-4 shrink-0 text-[#B2DC24]"
+              className="mt-0.5 h-4 w-4 shrink-0 text-[#398BFF]"
               aria-hidden="true"
             />
             <span>

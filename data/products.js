@@ -31,6 +31,12 @@ export const PRODUCTS = [
     imageAlt:
       "Illustrative studio render of a glossy black painted motorcycle headlight visor fairing",
     imageNote: "Illustrative visual — final finish varies by model",
+    gallery: [
+      { src: "/images/product-visors.jpg", alt: "Headlight visor studio view", caption: "Primary Studio View (Illustrative)" },
+      { src: "/images/hero-manufacturing.jpg", alt: "Injection molding workflow", caption: "Injection Molding Process" },
+      { src: "/images/manufacturing-paintshop.jpg", alt: "Dedicated PU paint shop finishing", caption: "PU Surface Finishing" },
+      { src: "/images/manufacturing-qc.jpg", alt: "Quality inspection bench", caption: "Stage-Wise Quality Inspection" },
+    ],
     tagline:
       "Aerodynamic front fairing visors engineered to shield headlight assemblies from dust, water, and road debris.",
     description:
@@ -72,6 +78,12 @@ export const PRODUCTS = [
     imageAlt:
       "Illustrative studio render of a sculpted glossy metallic black motorcycle front mudguard",
     imageNote: "Illustrative visual — final finish varies by model",
+    gallery: [
+      { src: "/images/product-mudguards.jpg", alt: "Mudguard studio view", caption: "Primary Studio View (Illustrative)" },
+      { src: "/images/hero-manufacturing.jpg", alt: "Injection molding line", caption: "Precision Molding Workflow" },
+      { src: "/images/manufacturing-paintshop.jpg", alt: "PU coating booth", caption: "PU Paint Finishing" },
+      { src: "/images/bg-export-logistics.jpg", alt: "Protective packaging and dispatch", caption: "Packaging & Dispatch" },
+    ],
     tagline:
       "Front and rear fenders built with durable polymer molding and colour-matched PU paint finishes.",
     description:
@@ -116,6 +128,12 @@ export const PRODUCTS = [
     imageAlt:
       "Illustrative studio render of a matched pair of sculpted glossy black motorcycle side body panels",
     imageNote: "Illustrative visual — final finish varies by model",
+    gallery: [
+      { src: "/images/product-side-panels.jpg", alt: "Side panels pair studio view", caption: "Primary Studio View (Illustrative)" },
+      { src: "/images/bg-brands-contours.jpg", alt: "Painted fairing contour finish", caption: "Surface Contour Detail" },
+      { src: "/images/manufacturing-paintshop.jpg", alt: "PU paint finishing booth", caption: "Dedicated PU Paint Shop" },
+      { src: "/images/manufacturing-qc.jpg", alt: "Visual finish inspection", caption: "Quality Inspection" },
+    ],
     tagline:
       "Injection-molded side body cowls shaped for clean frame integration and high-gloss surface uniformity.",
     description:
@@ -156,6 +174,12 @@ export const PRODUCTS = [
     imageAlt:
       "Illustrative studio render of a streamlined glossy obsidian-black motorcycle rear tail panel",
     imageNote: "Illustrative visual — final finish varies by model",
+    gallery: [
+      { src: "/images/product-tail-panels.jpg", alt: "Tail panel studio view", caption: "Primary Studio View (Illustrative)" },
+      { src: "/images/bg-brands-contours.jpg", alt: "Glossy painted body contours", caption: "Gloss & Contour Reference" },
+      { src: "/images/about-factory.jpg", alt: "Mold preparation and tooling", caption: "Tooling & Finishing Prep" },
+      { src: "/images/bg-export-logistics.jpg", alt: "Protective freight packaging", caption: "Protective Dispatch Prep" },
+    ],
     tagline:
       "Streamlined rear cowl and tail panels delivering clean aesthetics and reliable structural enclosure.",
     description:
@@ -197,6 +221,12 @@ export const PRODUCTS = [
     imageAlt:
       "Illustrative studio render of a precision two-wheeler headlight assembly unit",
     imageNote: "Illustrative visual — final finish varies by model",
+    gallery: [
+      { src: "/images/product-headlights.jpg", alt: "Headlight assembly studio view", caption: "Primary Studio View (Illustrative)" },
+      { src: "/images/manufacturing-qc.jpg", alt: "Inspection under crisp LED light", caption: "Clarity & Housing QC" },
+      { src: "/images/hero-manufacturing.jpg", alt: "Molding production floor", caption: "Housing Molding Workflow" },
+      { src: "/images/bg-export-logistics.jpg", alt: "Protective packing for transit", caption: "Protective Freight Packing" },
+    ],
     tagline:
       "Complete two-wheeler headlight units and housings inspected for clarity, structural strength, and fitment.",
     description:
@@ -238,6 +268,12 @@ export const PRODUCTS = [
     imageAlt:
       "Illustrative studio render of a matched pair of amber-lens motorcycle turn signal indicator lamps",
     imageNote: "Illustrative visual — final finish varies by model",
+    gallery: [
+      { src: "/images/product-indicators.jpg", alt: "Turn indicators studio view", caption: "Primary Studio View (Illustrative)" },
+      { src: "/images/manufacturing-qc.jpg", alt: "Multi-stage visual inspection", caption: "In-Process & Final QC" },
+      { src: "/images/about-factory.jpg", alt: "Tooling and finishing engineering", caption: "Tooling & Assembly Care" },
+      { src: "/images/bg-export-logistics.jpg", alt: "Dispatch packaging preparation", caption: "Packaging & Dispatch" },
+    ],
     tagline:
       "Durable two-wheeler turn signal indicator lamps designed for everyday vibration and weather exposure.",
     description:

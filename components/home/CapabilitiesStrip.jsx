@@ -37,14 +37,14 @@ const CAPABILITIES = [
 
 export function CapabilitiesStrip() {
   return (
-    <section className="border-y border-white/[0.1] bg-[#15191E]">
+    <section className="border-y border-white/[0.1] bg-[#0D131D]">
       <Container>
         <div className="grid items-stretch lg:grid-cols-[235px_1fr]">
           <div className="flex items-center border-b border-white/[0.1] py-7 lg:border-b-0 lg:border-r lg:pr-8">
-            <h2 className="display-title text-2xl text-[#F5F7F9] sm:text-[1.75rem]">
-              Industrial
+            <h2 className="display-title text-2xl text-[#F5F7FA] sm:text-[1.6rem]">
+              Manufacturing
               <br />
-              Capabilities
+              Expertise
             </h2>
           </div>
 
@@ -58,14 +58,14 @@ export function CapabilitiesStrip() {
                   className="group flex flex-col gap-3 px-0 py-7 transition-colors hover:bg-white/[0.03] sm:px-5"
                 >
                   <Icon
-                    className="h-9 w-9 text-[#B2DC24] transition-transform duration-200 group-hover:-translate-y-0.5"
+                    className="h-9 w-9 text-[#398BFF] transition-transform duration-200 group-hover:-translate-y-0.5"
                     strokeWidth={1.5}
                     aria-hidden="true"
                   />
-                  <h3 className="min-h-[2.4rem] font-display text-[15px] font-bold leading-tight text-[#F5F7F9] lg:min-h-0 lg:whitespace-nowrap">
+                  <h3 className="min-h-[2.4rem] font-display text-[15px] font-bold leading-tight text-[#F5F7FA] lg:min-h-0 lg:whitespace-nowrap">
                     {cap.title}
                   </h3>
-                  <p className="text-xs leading-relaxed text-[#9AA3AE]">
+                  <p className="text-xs leading-relaxed text-[#A0AAB8]">
                     {cap.text}
                   </p>
                 </Link>

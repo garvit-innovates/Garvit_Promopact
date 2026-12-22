@@ -12,11 +12,11 @@ export function TermsPage() {
         description="General terms governing use of the Poonam Industries corporate website and product catalogue."
         backgroundImage="/images/bg-brands-contours.jpg"
       />
-      <section className="bg-[#0F1215] py-14 lg:py-20">
+      <section className="bg-[#07090D] py-14 lg:py-20">
         <Container className="max-w-4xl">
-          <div className="space-y-8 border border-white/[0.1] bg-[#15191E] p-6 text-sm leading-relaxed text-[#9AA3AE] sm:p-10">
+          <div className="space-y-8 border border-white/[0.1] bg-[#0D131D] p-6 text-sm leading-relaxed text-[#A0AAB8] sm:p-10">
             <div>
-              <h2 className="display-title text-2xl text-[#F5F7F9]">
+              <h2 className="display-title text-2xl text-[#F5F7FA]">
                 1. Catalogue &amp; Illustrative Visuals
               </h2>
               <p className="mt-2">
@@ -28,14 +28,14 @@ export function TermsPage() {
             </div>
 
             <div>
-              <h2 className="display-title text-2xl text-[#F5F7F9]">
+              <h2 className="display-title text-2xl text-[#F5F7FA]">
                 2. Third-Party Brand &amp; Model References
               </h2>
               <p className="mt-2">{COMPATIBILITY_DISCLAIMER}</p>
             </div>
 
             <div>
-              <h2 className="display-title text-2xl text-[#F5F7F9]">
+              <h2 className="display-title text-2xl text-[#F5F7FA]">
                 3. Enquiries &amp; Commercial Agreements
               </h2>
               <p className="mt-2">

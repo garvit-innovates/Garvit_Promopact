@@ -9,107 +9,92 @@ import { Button } from "@/components/common/Button";
 
 export function AboutPreview() {
   return (
-    <>
-      {/* Exact Summit-style 5-Column Bold Metrics Bar with Scroll Counters */}
-      <section className="border-b border-white/[0.1] bg-[#0F1215]">
-        <Container className="py-12 lg:py-14">
-          <div className="grid grid-cols-2 gap-y-8 divide-x-0 divide-white/[0.12] sm:grid-cols-3 lg:grid-cols-5 lg:divide-x">
-            <div className="flex flex-col items-center px-4 text-center">
-              <span className="font-display text-5xl font-extrabold leading-none text-[#B2DC24] sm:text-[3.4rem]">
-                <AnimatedCounter target={1988} />
-              </span>
-              <span className="mt-2 font-display text-xs font-bold uppercase tracking-[0.16em] text-[#F5F7F9]">
-                Founded in Delhi
-              </span>
-            </div>
-
-            <div className="flex flex-col items-center px-4 text-center">
-              <span className="font-display text-5xl font-extrabold leading-none text-[#B2DC24] sm:text-[3.4rem]">
-                <AnimatedCounter target={6} pad={2} />
-              </span>
-              <span className="mt-2 font-display text-xs font-bold uppercase tracking-[0.16em] text-[#F5F7F9]">
-                Product Families
-              </span>
-            </div>
-
-            <div className="flex flex-col items-center px-4 text-center">
-              <span className="font-display text-5xl font-extrabold leading-none text-[#B2DC24] sm:text-[3.4rem]">
-                <AnimatedCounter target={3} pad={2} />
-              </span>
-              <span className="mt-2 font-display text-xs font-bold uppercase tracking-[0.16em] text-[#F5F7F9]">
-                Delhi Facilities
-              </span>
-            </div>
-
-            <div className="flex flex-col items-center px-4 text-center">
-              <span className="font-display text-5xl font-extrabold leading-none text-[#B2DC24] sm:text-[3.4rem]">
-                PU
-              </span>
-              <span className="mt-2 font-display text-xs font-bold uppercase tracking-[0.16em] text-[#F5F7F9]">
-                In-House Paint Shop
-              </span>
-            </div>
-
-            <div className="col-span-2 flex flex-col items-center px-4 text-center sm:col-span-1">
-              <span className="font-display text-5xl font-extrabold leading-none text-[#B2DC24] sm:text-[3.4rem]">
-                <AnimatedCounter target={100} suffix="%" />
-              </span>
-              <span className="mt-2 font-display text-xs font-bold uppercase tracking-[0.16em] text-[#F5F7F9]">
-                Quality Commitment
-              </span>
-            </div>
-          </div>
-          <p className="mt-5 text-center text-[11px] uppercase tracking-[0.12em] text-[#6E7782]">
-            Supply &amp; volume capacity details confirmed on business enquiry.
-          </p>
-        </Container>
-      </section>
-
+    <section
+      id="company-intro"
+      className="border-b border-[#C6CFDA]/10 bg-[#0D131D]"
+    >
       {/* Company Introduction Split */}
-      <section
-        id="company-intro"
-        className="border-b border-white/[0.1] bg-[#15191E] py-16 lg:py-20"
-      >
-        <Container>
-          <div className="grid items-center gap-12 lg:grid-cols-[1.08fr_0.92fr] lg:gap-16">
-            <div>
-              <SectionHeading
-                eyebrow="Company Profile"
-                title="Built for aftermarket durability. Engineered in Delhi."
-                description={COMPANY_INFO.summary}
-              />
-              <AnimatedSection delay={0.08} className="mt-6">
-                <Button href="/about" variant="secondary" size="md">
-                  <span>Read Full Company Profile</span>
-                  <ArrowRight className="h-4 w-4 text-[#B2DC24]" aria-hidden="true" />
-                </Button>
-              </AnimatedSection>
-            </div>
-
-            <AnimatedSection delay={0.1}>
-              <div className="group overflow-hidden border border-white/15 bg-[#1B2026] shadow-luxury">
-                <div className="relative aspect-[16/10] w-full overflow-hidden">
-                  <Image
-                    src="/images/about-factory.jpg"
-                    alt="Illustrative engineering floor and precision mold tooling facility"
-                    fill
-                    sizes="(max-width: 1024px) 100vw, 45vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
-                </div>
-                <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/[0.1] bg-[#0F1215] px-5 py-3">
-                  <span className="font-display text-sm font-extrabold uppercase tracking-[0.14em] text-[#B2DC24]">
-                    Bawana &amp; Prahladpur · New Delhi
-                  </span>
-                  <span className="text-[11px] text-[#9AA3AE]">
-                    Illustrative facility visual
-                  </span>
-                </div>
-              </div>
+      <Container className="py-20 lg:py-24">
+        <div className="grid items-center gap-12 lg:grid-cols-[1.08fr_0.92fr] lg:gap-16">
+          <div>
+            <SectionHeading
+              eyebrow="Company Introduction"
+              title="Dedicated Two-Wheeler Component Manufacturing Since 1988"
+              description={COMPANY_INFO.summary}
+            />
+            <AnimatedSection delay={0.08} className="mt-7 flex flex-wrap gap-3">
+              <Button href="/about" variant="primary" size="md">
+                <span>About Poonam Industries</span>
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Button>
+              <Button href="/manufacturing" variant="secondary" size="md">
+                <span>Manufacturing &amp; QA</span>
+              </Button>
             </AnimatedSection>
           </div>
-        </Container>
-      </section>
-    </>
+
+          <AnimatedSection delay={0.1}>
+            <div className="group overflow-hidden border border-[#C6CFDA]/15 bg-[#141D29] shadow-luxury">
+              <div className="relative aspect-[16/10] w-full overflow-hidden">
+                <Image
+                  src="/images/about-factory.jpg"
+                  alt="Illustrative engineering floor and precision mold tooling facility"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 45vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+              </div>
+              <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#C6CFDA]/10 bg-[#07090D] px-5 py-3">
+                <span className="text-xs font-semibold uppercase tracking-[0.14em] text-[#7DB9FF]">
+                  {COMPANY_INFO.region}
+                </span>
+                <span className="text-[11px] text-[#A0AAB8]">
+                  Illustrative facility visual
+                </span>
+              </div>
+            </div>
+          </AnimatedSection>
+        </div>
+
+        {/* Clean Key Facts Strip */}
+        <div className="mt-16 grid grid-cols-2 gap-y-8 divide-x-0 divide-[#C6CFDA]/12 border-t border-[#C6CFDA]/10 pt-12 sm:grid-cols-4 sm:divide-x">
+          <div className="flex flex-col items-center px-4 text-center">
+            <span className="font-display text-4xl font-extrabold leading-none text-[#7DB9FF] sm:text-5xl">
+              <AnimatedCounter target={1988} />
+            </span>
+            <span className="mt-2 text-xs font-medium uppercase tracking-[0.14em] text-[#C6CFDA]">
+              Origin Year
+            </span>
+          </div>
+
+          <div className="flex flex-col items-center px-4 text-center">
+            <span className="font-display text-4xl font-extrabold leading-none text-[#7DB9FF] sm:text-5xl">
+              <AnimatedCounter target={6} pad={2} />
+            </span>
+            <span className="mt-2 text-xs font-medium uppercase tracking-[0.14em] text-[#C6CFDA]">
+              Product Categories
+            </span>
+          </div>
+
+          <div className="flex flex-col items-center px-4 text-center">
+            <span className="font-display text-4xl font-extrabold leading-none text-[#7DB9FF] sm:text-5xl">
+              PU
+            </span>
+            <span className="mt-2 text-xs font-medium uppercase tracking-[0.14em] text-[#C6CFDA]">
+              Dedicated Paint Shop
+            </span>
+          </div>
+
+          <div className="flex flex-col items-center px-4 text-center">
+            <span className="font-display text-4xl font-extrabold leading-none text-[#7DB9FF] sm:text-5xl">
+              B2B
+            </span>
+            <span className="mt-2 text-xs font-medium uppercase tracking-[0.14em] text-[#C6CFDA]">
+              Domestic &amp; Export
+            </span>
+          </div>
+        </div>
+      </Container>
+    </section>
   );
 }

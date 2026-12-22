@@ -13,34 +13,34 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #0f1215;
+    background-color: #07090d;
     color: #f5f7fa;
   }
 
   body {
-    background-color: #0f1215;
-    color: #f5f7f9;
+    background-color: #07090d;
+    color: #f5f7fa;
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
   ::selection {
-    background-color: rgba(178, 220, 36, 0.35);
-    color: #f5f7f9;
+    background-color: rgba(57, 139, 255, 0.35);
+    color: #f5f7fa;
   }
 }
 
 @layer components {
   .glass-header {
-    background: rgba(12, 15, 18, 0.94);
+    background: rgba(7, 9, 13, 0.92);
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(198, 207, 218, 0.12);
   }
 
   .metallic-heading {
-    background: linear-gradient(180deg, #ffffff 0%, #f1f4f8 58%, #b9c2ce 100%);
+    background: linear-gradient(180deg, #f5f7fa 0%, #dce3ec 65%, #a0aab8 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -52,29 +52,27 @@
 
   .industrial-grid {
     background-image: linear-gradient(
-        rgba(255, 255, 255, 0.03) 1px,
+        rgba(198, 207, 218, 0.03) 1px,
         transparent 1px
       ),
-      linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      linear-gradient(90deg, rgba(198, 207, 218, 0.03) 1px, transparent 1px);
     background-size: 64px 64px;
   }
 
-  /* Subtle reflective metallic light streak overlay */
   .metallic-sheen {
     background: linear-gradient(
       125deg,
-      rgba(255, 255, 255, 0.05) 0%,
+      rgba(198, 207, 218, 0.05) 0%,
       transparent 35%,
-      rgba(178, 220, 36, 0.05) 55%,
+      rgba(57, 139, 255, 0.06) 55%,
       transparent 80%
     );
   }
 
   .input-field {
-    @apply w-full border border-white/15 bg-[#0F1215]/90 px-4 py-3.5 text-sm text-[#F5F7F9] placeholder-[#6E7782] transition-colors duration-200 focus:border-[#B2DC24] focus:outline-none focus:ring-2 focus:ring-[#B2DC24]/20;
+    @apply w-full border border-[#C6CFDA]/15 bg-[#07090D]/90 px-4 py-3.5 text-sm text-[#F5F7FA] placeholder-[#6E7B8D] transition-colors duration-200 focus:border-[#398BFF] focus:outline-none focus:ring-2 focus:ring-[#398BFF]/20;
   }
 
-  /* Hide native browser search clear button so only the custom clear icon displays */
   input[type="search"]::-webkit-search-cancel-button,
   input[type="search"]::-webkit-search-decoration {
     -webkit-appearance: none;
@@ -99,5 +97,5 @@
 }
 
 .marquee-track {
-  animation: marqueeScroll 34s linear infinite;
+  animation: marqueeScroll 36s linear infinite;
 }

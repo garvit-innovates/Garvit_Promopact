@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, ArrowRight, Phone, Mail, Globe2 } from "lucide-react";
+import { Menu, ArrowRight, Globe2, MapPin } from "lucide-react";
 import { COMPANY_INFO } from "@/data/company";
 import { Logo } from "@/components/common/Logo";
 import { Button } from "@/components/common/Button";
@@ -33,36 +33,28 @@ export function Navbar() {
 
   return (
     <>
-      {/* Enterprise Top Utility Bar */}
-      <div className="hidden border-b border-white/[0.08] bg-[#0B0D10] text-[11px] text-[#9AA3AE] md:block">
+      {/* Subtle Corporate Utility Bar — No Invented Contact Info */}
+      <div className="hidden border-b border-[#C6CFDA]/[0.09] bg-[#07090D] text-[11px] text-[#A0AAB8] md:block">
         <div className="mx-auto flex h-9 w-full max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
           <div className="flex items-center gap-4">
-            <span className="inline-flex items-center gap-2 text-[#C8CFD8]">
-              <span className="h-1.5 w-1.5 bg-[#B2DC24]" aria-hidden="true" />
-              Est. 1988 · New Delhi, India
+            <span className="inline-flex items-center gap-2 text-[#C6CFDA]">
+              <MapPin className="h-3 w-3 text-[#7DB9FF]" aria-hidden="true" />
+              Est. {COMPANY_INFO.foundedYear} · {COMPANY_INFO.region}
             </span>
-            <span className="text-white/15">|</span>
+            <span className="text-[#C6CFDA]/20">|</span>
             <span>Two-Wheeler Plastic Painted Body Components</span>
           </div>
 
           <div className="flex items-center gap-5">
-            <a
-              href={`tel:${COMPANY_INFO.contact.phones[0].replace(/[^+\d]/g, "")}`}
-              className="inline-flex items-center gap-1.5 transition-colors hover:text-[#B2DC24]"
+            <Link
+              href="/contact"
+              className="transition-colors hover:text-[#F5F7FA]"
             >
-              <Phone className="h-3 w-3 text-[#B2DC24]" aria-hidden="true" />
-              <span>{COMPANY_INFO.contact.phones[0]}</span>
-            </a>
-            <a
-              href={`mailto:${COMPANY_INFO.contact.email}`}
-              className="inline-flex items-center gap-1.5 transition-colors hover:text-[#B2DC24]"
-            >
-              <Mail className="h-3 w-3 text-[#B2DC24]" aria-hidden="true" />
-              <span>{COMPANY_INFO.contact.email}</span>
-            </a>
+              Business Enquiry
+            </Link>
             <Link
               href="/export-enquiry"
-              className="inline-flex items-center gap-1 font-medium text-[#B2DC24] transition-colors hover:text-[#F5F7F9]"
+              className="inline-flex items-center gap-1.5 font-medium text-[#7DB9FF] transition-colors hover:text-[#F5F7FA]"
             >
               <Globe2 className="h-3 w-3" aria-hidden="true" />
               <span>Export Desk</span>
@@ -75,8 +67,8 @@ export function Navbar() {
         className={cn(
           "sticky top-0 z-40 w-full transition-all duration-200",
           isScrolled
-            ? "glass-header shadow-[0_14px_38px_-16px_rgba(0,0,0,0.9)]"
-            : "border-b border-white/[0.08] bg-[#0F1215]/95 backdrop-blur-md"
+            ? "glass-header shadow-[0_14px_40px_-20px_rgba(0,0,0,0.9)]"
+            : "border-b border-[#C6CFDA]/[0.09] bg-[#07090D]/90 backdrop-blur-md"
         )}
       >
         <div className="mx-auto flex h-[78px] w-full max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
@@ -93,16 +85,16 @@ export function Navbar() {
                   key={item.href}
                   href={item.href}
                   className={cn(
-                    "relative px-3.5 py-2 font-sans text-[14px] font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B2DC24]",
+                    "relative px-3.5 py-2 text-[14px] font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7DB9FF]",
                     active
-                      ? "text-[#F5F7F9]"
-                      : "text-[#9AA3AE] hover:text-[#F5F7F9]"
+                      ? "text-[#F5F7FA]"
+                      : "text-[#A0AAB8] hover:text-[#F5F7FA]"
                   )}
                 >
                   {item.label}
                   {active && (
                     <span
-                      className="absolute inset-x-3.5 -bottom-[1px] h-[3px] bg-[#B2DC24]"
+                      className="absolute inset-x-3.5 -bottom-[1px] h-[2px] bg-[#398BFF]"
                       aria-hidden="true"
                     />
                   )}
@@ -111,7 +103,7 @@ export function Navbar() {
             })}
           </nav>
 
-          <div className="hidden items-center gap-4 lg:flex">
+          <div className="hidden items-center gap-3 lg:flex">
             <Button href="/contact" variant="primary" size="sm">
               <span>Get in Touch</span>
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -121,7 +113,7 @@ export function Navbar() {
           <button
             type="button"
             onClick={() => setMobileOpen(true)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-[2px] border border-white/15 bg-white/[0.04] text-[#F5F7F9] transition-colors hover:border-[#B2DC24] lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-[2px] border border-[#C6CFDA]/20 bg-[#141D29]/70 text-[#F5F7FA] transition-colors hover:border-[#7DB9FF] lg:hidden"
             aria-label="Open navigation menu"
             aria-expanded={mobileOpen}
           >

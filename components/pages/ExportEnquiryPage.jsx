@@ -15,7 +15,7 @@ export function ExportEnquiryPage({ initialProduct = "" }) {
         backgroundAlt="Illustrative dark industrial dispatch and export logistics bay"
       />
 
-      <section className="relative overflow-hidden bg-[#0F1215] py-14 lg:py-20">
+      <section className="relative overflow-hidden bg-[#07090D] py-14 lg:py-20">
         <div
           className="pointer-events-none absolute inset-0 opacity-[0.08]"
           aria-hidden="true"
@@ -49,24 +49,24 @@ export function ExportEnquiryPage({ initialProduct = "" }) {
                 return (
                   <div
                     key={item.title}
-                    className="border border-white/[0.12] bg-[#15191E] p-6"
+                    className="border border-white/[0.12] bg-[#0D131D] p-6"
                   >
-                    <div className="flex h-10 w-10 items-center justify-center border border-[#B2DC24]/35 bg-[#B2DC24]/10 text-[#B2DC24]">
+                    <div className="flex h-10 w-10 items-center justify-center border border-[#398BFF]/35 bg-[#398BFF]/10 text-[#398BFF]">
                       <Icon className="h-5 w-5" aria-hidden="true" />
                     </div>
-                    <h2 className="mt-4 font-display text-xl font-extrabold uppercase tracking-[0.04em] text-[#F5F7F9]">
+                    <h2 className="mt-4 font-display text-xl font-extrabold uppercase tracking-[0.04em] text-[#F5F7FA]">
                       {item.title}
                     </h2>
-                    <p className="mt-2 text-sm leading-relaxed text-[#9AA3AE]">
+                    <p className="mt-2 text-sm leading-relaxed text-[#A0AAB8]">
                       {item.text}
                     </p>
                   </div>
                 );
               })}
 
-              <div className="flex items-start gap-3 border border-white/[0.1] bg-[#1B2026] p-4 text-xs leading-relaxed text-[#9AA3AE]">
+              <div className="flex items-start gap-3 border border-white/[0.1] bg-[#141D29] p-4 text-xs leading-relaxed text-[#A0AAB8]">
                 <Info
-                  className="mt-0.5 h-4 w-4 shrink-0 text-[#B2DC24]"
+                  className="mt-0.5 h-4 w-4 shrink-0 text-[#398BFF]"
                   aria-hidden="true"
                 />
                 <span>{COMPANY_INFO.contact.exportNote}</span>

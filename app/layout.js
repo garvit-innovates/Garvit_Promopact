@@ -9,7 +9,7 @@ export const metadata = {
     template: "%s | Poonam Industries",
   },
   description:
-    "Poonam Industries (est. 1988 as Sagar Scooter Syndicate, Delhi) manufactures and exports precision injection-molded, PU-painted plastic body parts for two-wheelers.",
+    "Delivering precision-engineered two-wheeler body components through advanced injection molding, refined PU finishing, and dependable quality commitment. Originating in 1988, New Delhi.",
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"
   ),
@@ -18,7 +18,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className="dark">
-      <body className="flex min-h-screen flex-col bg-[#0F1215] font-sans text-[#F5F7F9] antialiased">
+      <body className="flex min-h-screen flex-col bg-[#07090D] font-sans text-[#F5F7FA] antialiased">
         <ScrollProgress />
         <Navbar />
         <main className="flex-1">{children}</main>

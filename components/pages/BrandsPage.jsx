@@ -13,7 +13,7 @@ export function BrandsPage({ initialBrand = "all" }) {
         backgroundAlt="Illustrative dark macro shot of glossy fairing contours"
       />
 
-      <section className="bg-[#0F1215] py-14 lg:py-20">
+      <section className="bg-[#07090D] py-14 lg:py-20">
         <Container>
           <BrandsDirectory initialBrand={initialBrand} />
         </Container>

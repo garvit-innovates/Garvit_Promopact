@@ -3,15 +3,15 @@ import { cn } from "@/lib/utils";
 
 const VARIANTS = {
   primary:
-    "bg-[#B2DC24] text-[#0F1215] font-extrabold border border-[#B2DC24] hover:bg-[#C4EB38] hover:text-[#0F1215] hover:shadow-[0_10px_28px_-10px_rgba(178,220,36,0.55)]",
+    "bg-[#398BFF] text-[#F5F7FA] font-semibold border border-[#7DB9FF]/40 hover:bg-[#4E98FF] hover:shadow-[0_10px_28px_-10px_rgba(57,139,255,0.55)]",
   dark:
-    "bg-[#0F1215] text-[#F5F7F9] font-bold border border-[#0F1215] hover:bg-[#1B2026] hover:border-white/20",
+    "bg-[#07090D] text-[#F5F7FA] font-semibold border border-[#C6CFDA]/20 hover:bg-[#141D29] hover:border-[#7DB9FF]/50",
   secondary:
-    "bg-transparent text-[#F5F7F9] font-semibold border border-white/25 hover:bg-white/[0.08] hover:border-[#B2DC24]",
+    "bg-[#141D29]/60 text-[#F5F7FA] font-semibold border border-[#C6CFDA]/25 hover:bg-[#1A2635] hover:border-[#7DB9FF]",
   subtle:
-    "bg-[#1B2026] text-[#F5F7F9] font-semibold border border-white/15 hover:border-[#B2DC24]/70 hover:bg-[#222830]",
+    "bg-[#141D29] text-[#F5F7FA] font-semibold border border-[#C6CFDA]/15 hover:border-[#398BFF]/70 hover:bg-[#1A2635]",
   ghost:
-    "bg-transparent text-[#C8D0DC] border border-transparent hover:text-[#F5F7F9] hover:bg-white/[0.06]",
+    "bg-transparent text-[#C6CFDA] border border-transparent hover:text-[#F5F7FA] hover:bg-white/[0.06]",
 };
 
 const SIZES = {
@@ -31,7 +31,7 @@ export function Button({
   ...props
 }) {
   const baseClasses = cn(
-    "inline-flex items-center justify-center gap-2 rounded-[2px] font-display font-semibold tracking-[0.01em] transition-all duration-200 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B2DC24] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0F1215] disabled:cursor-not-allowed disabled:opacity-60",
+    "inline-flex items-center justify-center gap-2 rounded-[2px] font-display tracking-[0.005em] transition-all duration-200 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7DB9FF] focus-visible:ring-offset-2 focus-visible:ring-offset-[#07090D] disabled:cursor-not-allowed disabled:opacity-60",
     VARIANTS[variant] || VARIANTS.primary,
     SIZES[size] || SIZES.md,
     className

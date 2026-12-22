@@ -42,7 +42,7 @@ export function ProductCatalogueClient() {
   return (
     <div>
       {/* Filter & Search Bar */}
-      <div className="flex flex-col gap-4 border border-white/[0.1] bg-[#15191E] p-4 sm:p-5 lg:flex-row lg:items-center lg:justify-between">
+      <div className="flex flex-col gap-4 border border-white/[0.1] bg-[#0D131D] p-4 sm:p-5 lg:flex-row lg:items-center lg:justify-between">
         <div
           className="flex flex-wrap gap-2"
           role="tablist"
@@ -60,8 +60,8 @@ export function ProductCatalogueClient() {
                 className={cn(
                   "px-4 py-2 font-display text-xs font-extrabold uppercase tracking-[0.12em] transition-all duration-200",
                   active
-                    ? "bg-[#B2DC24] text-[#0F1215]"
-                    : "border border-white/15 bg-[#0F1215] text-[#9AA3AE] hover:border-[#B2DC24]/50 hover:text-[#F5F7F9]"
+                    ? "bg-[#398BFF] text-[#F5F7FA]"
+                    : "border border-white/15 bg-[#07090D] text-[#A0AAB8] hover:border-[#398BFF]/50 hover:text-[#F5F7FA]"
                 )}
               >
                 {category}
@@ -72,7 +72,7 @@ export function ProductCatalogueClient() {
 
         <div className="relative w-full lg:w-80">
           <Search
-            className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#B2DC24]"
+            className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#398BFF]"
             aria-hidden="true"
           />
           <input
@@ -88,7 +88,7 @@ export function ProductCatalogueClient() {
               type="button"
               onClick={() => setSearchQuery("")}
               aria-label="Clear search"
-              className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-[#9AA3AE] hover:text-[#F5F7F9]"
+              className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-[#A0AAB8] hover:text-[#F5F7FA]"
             >
               <X className="h-3.5 w-3.5" aria-hidden="true" />
             </button>
@@ -97,10 +97,10 @@ export function ProductCatalogueClient() {
       </div>
 
       {/* Results count */}
-      <div className="mt-6 flex items-center justify-between text-xs uppercase tracking-[0.12em] text-[#9AA3AE]">
+      <div className="mt-6 flex items-center justify-between text-xs uppercase tracking-[0.12em] text-[#A0AAB8]">
         <p>
           Showing{" "}
-          <span className="font-bold text-[#B2DC24]">
+          <span className="font-bold text-[#398BFF]">
             {filteredProducts.length}
           </span>{" "}
           of {PRODUCTS.length} product categories
@@ -109,7 +109,7 @@ export function ProductCatalogueClient() {
           <button
             type="button"
             onClick={resetFilters}
-            className="text-[#B2DC24] hover:underline"
+            className="text-[#398BFF] hover:underline"
           >
             Reset filters
           </button>
@@ -129,18 +129,18 @@ export function ProductCatalogueClient() {
           ))}
         </div>
       ) : (
-        <div className="mt-8 border border-dashed border-white/20 bg-[#15191E] px-6 py-16 text-center">
-          <p className="display-title text-2xl text-[#F5F7F9]">
+        <div className="mt-8 border border-dashed border-white/20 bg-[#0D131D] px-6 py-16 text-center">
+          <p className="display-title text-2xl text-[#F5F7FA]">
             No matching products found
           </p>
-          <p className="mt-2 text-sm text-[#9AA3AE]">
+          <p className="mt-2 text-sm text-[#A0AAB8]">
             Try searching another model name (e.g., Splendor, Shine, Pulsar) or
             reset the category filter.
           </p>
           <button
             type="button"
             onClick={resetFilters}
-            className="mt-5 border border-[#B2DC24] bg-[#B2DC24] px-5 py-2 font-display text-xs font-extrabold uppercase tracking-[0.14em] text-[#0F1215]"
+            className="mt-5 border border-[#398BFF] bg-[#398BFF] px-5 py-2 font-display text-xs font-extrabold uppercase tracking-[0.14em] text-[#07090D]"
           >
             Show All Products
           </button>

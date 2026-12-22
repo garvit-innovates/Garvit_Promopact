@@ -6,14 +6,14 @@ import { ArrowRight, Eye } from "lucide-react";
 
 export function ProductCard({ product, onQuickView }) {
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden border border-white/[0.12] bg-[#15191E] transition-all duration-200 hover:-translate-y-1 hover:border-[#B2DC24]">
+    <article className="group relative flex h-full flex-col overflow-hidden border border-white/[0.12] bg-[#0D131D] transition-all duration-200 hover:-translate-y-1 hover:border-[#398BFF]">
       {/* Animated top accent edge */}
       <span
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 z-20 h-[3px] origin-left scale-x-0 bg-[#B2DC24] transition-transform duration-300 group-hover:scale-x-100"
+        className="pointer-events-none absolute inset-x-0 top-0 z-20 h-[3px] origin-left scale-x-0 bg-[#398BFF] transition-transform duration-300 group-hover:scale-x-100"
       />
 
-      <div className="relative block aspect-[4/3] w-full overflow-hidden border-b border-white/[0.08] bg-[#0F1215]">
+      <div className="relative block aspect-[4/3] w-full overflow-hidden border-b border-white/[0.08] bg-[#07090D]">
         <Link
           href={`/products/${product.slug}`}
           className="relative block h-full w-full"
@@ -26,7 +26,7 @@ export function ProductCard({ product, onQuickView }) {
             className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
           />
         </Link>
-        <span className="pointer-events-none absolute left-0 top-0 bg-[#0F1215]/92 px-3 py-1.5 font-display text-xs font-bold uppercase tracking-[0.14em] text-[#B2DC24]">
+        <span className="pointer-events-none absolute left-0 top-0 bg-[#07090D]/92 px-3 py-1.5 font-display text-xs font-bold uppercase tracking-[0.14em] text-[#398BFF]">
           {product.category}
         </span>
 
@@ -34,7 +34,7 @@ export function ProductCard({ product, onQuickView }) {
           <button
             type="button"
             onClick={() => onQuickView(product)}
-            className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 border border-white/25 bg-[#0F1215]/92 px-3 py-1.5 text-xs font-semibold text-[#F5F7F9] backdrop-blur-sm transition-colors hover:border-[#B2DC24] hover:bg-[#B2DC24] hover:text-[#0F1215]"
+            className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 border border-white/25 bg-[#07090D]/92 px-3 py-1.5 text-xs font-semibold text-[#F5F7FA] backdrop-blur-sm transition-colors hover:border-[#398BFF] hover:bg-[#398BFF] hover:text-[#F5F7FA]"
             aria-label={`Quick view ${product.name}`}
           >
             <Eye className="h-3.5 w-3.5" aria-hidden="true" />
@@ -44,11 +44,11 @@ export function ProductCard({ product, onQuickView }) {
       </div>
 
       <div className="flex flex-1 flex-col p-6">
-        <h3 className="font-display text-xl font-bold tracking-[-0.015em] text-[#F5F7F9] transition-colors group-hover:text-[#B2DC24]">
+        <h3 className="font-display text-xl font-bold tracking-[-0.015em] text-[#F5F7FA] transition-colors group-hover:text-[#398BFF]">
           <Link href={`/products/${product.slug}`}>{product.name}</Link>
         </h3>
 
-        <p className="mt-2.5 flex-1 text-xs leading-relaxed text-[#9AA3AE] sm:text-sm">
+        <p className="mt-2.5 flex-1 text-xs leading-relaxed text-[#A0AAB8] sm:text-sm">
           {product.tagline}
         </p>
 
@@ -56,7 +56,7 @@ export function ProductCard({ product, onQuickView }) {
           {product.compatibleModels.slice(0, 3).map((item) => (
             <span
               key={item.brand}
-              className="border border-white/[0.08] bg-[#0F1215] px-2 py-0.5 text-[10.5px] uppercase tracking-[0.06em] text-[#9AA3AE]"
+              className="border border-white/[0.08] bg-[#07090D] px-2 py-0.5 text-[10.5px] uppercase tracking-[0.06em] text-[#A0AAB8]"
             >
               {item.brand}
             </span>
@@ -66,7 +66,7 @@ export function ProductCard({ product, onQuickView }) {
         <div className="mt-6 flex items-center justify-between border-t border-white/[0.08] pt-4">
           <Link
             href={`/products/${product.slug}`}
-            className="inline-flex items-center gap-2 text-sm font-semibold text-[#B2DC24] transition-colors hover:text-[#F5F7F9]"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-[#398BFF] transition-colors hover:text-[#F5F7FA]"
           >
             <span>View Product</span>
             <ArrowRight
@@ -76,7 +76,7 @@ export function ProductCard({ product, onQuickView }) {
           </Link>
           <Link
             href={`/contact?product=${encodeURIComponent(product.name)}`}
-            className="text-xs font-medium text-[#C8CFD8] transition-colors hover:text-[#F5F7F9]"
+            className="text-xs font-medium text-[#C6CFDA] transition-colors hover:text-[#F5F7FA]"
           >
             Enquire
           </Link>

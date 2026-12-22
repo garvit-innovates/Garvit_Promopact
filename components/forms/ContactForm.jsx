@@ -103,14 +103,14 @@ export function ContactForm({ initialSubject = "", initialProduct = "" }) {
     <form
       onSubmit={handleSubmit(onSubmit)}
       noValidate
-      className="border border-white/[0.12] bg-[#15191E] p-6 sm:p-8 shadow-luxury"
+      className="border border-white/[0.12] bg-[#0D131D] p-6 sm:p-8 shadow-luxury"
     >
       <div className="mb-6">
-        <h2 className="display-title text-3xl text-[#F5F7F9]">
+        <h2 className="display-title text-3xl text-[#F5F7FA]">
           Send a Business Enquiry
         </h2>
-        <p className="mt-1.5 text-sm text-[#9AA3AE]">
-          Fields marked with <span className="text-[#B2DC24]">*</span> are
+        <p className="mt-1.5 text-sm text-[#A0AAB8]">
+          Fields marked with <span className="text-[#398BFF]">*</span> are
           required. Our Delhi team will respond promptly.
         </p>
       </div>
@@ -166,9 +166,9 @@ export function ContactForm({ initialSubject = "", initialProduct = "" }) {
         <div>
           <label
             htmlFor="contact-name"
-            className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-[#C8D0DC]"
+            className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-[#C6CFDA]"
           >
-            Full Name <span className="text-[#B2DC24]">*</span>
+            Full Name <span className="text-[#398BFF]">*</span>
           </label>
           <input
             id="contact-name"
@@ -187,9 +187,9 @@ export function ContactForm({ initialSubject = "", initialProduct = "" }) {
         <div>
           <label
             htmlFor="contact-email"
-            className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-[#C8D0DC]"
+            className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-[#C6CFDA]"
           >
-            Email Address <span className="text-[#B2DC24]">*</span>
+            Email Address <span className="text-[#398BFF]">*</span>
           </label>
           <input
             id="contact-email"
@@ -208,9 +208,9 @@ export function ContactForm({ initialSubject = "", initialProduct = "" }) {
         <div>
           <label
             htmlFor="contact-phone"
-            className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-[#C8D0DC]"
+            className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-[#C6CFDA]"
           >
-            Phone Number <span className="text-[#B2DC24]">*</span>
+            Phone Number <span className="text-[#398BFF]">*</span>
           </label>
           <input
             id="contact-phone"
@@ -229,9 +229,9 @@ export function ContactForm({ initialSubject = "", initialProduct = "" }) {
         <div>
           <label
             htmlFor="contact-company"
-            className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-[#C8D0DC]"
+            className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-[#C6CFDA]"
           >
-            Company Name <span className="text-[#B2DC24]">*</span>
+            Company Name <span className="text-[#398BFF]">*</span>
           </label>
           <input
             id="contact-company"
@@ -253,9 +253,9 @@ export function ContactForm({ initialSubject = "", initialProduct = "" }) {
       <div className="mt-5">
         <label
           htmlFor="contact-subject"
-          className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-[#C8D0DC]"
+          className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-[#C6CFDA]"
         >
-          Subject <span className="text-[#B2DC24]">*</span>
+          Subject <span className="text-[#398BFF]">*</span>
         </label>
         <input
           id="contact-subject"
@@ -273,9 +273,9 @@ export function ContactForm({ initialSubject = "", initialProduct = "" }) {
       <div className="mt-5">
         <label
           htmlFor="contact-message"
-          className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-[#C8D0DC]"
+          className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-[#C6CFDA]"
         >
-          Message <span className="text-[#B2DC24]">*</span>
+          Message <span className="text-[#398BFF]">*</span>
         </label>
         <textarea
           id="contact-message"
@@ -291,9 +291,9 @@ export function ContactForm({ initialSubject = "", initialProduct = "" }) {
       </div>
 
       <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-[11px] text-[#6E7782]">
+        <p className="text-[11px] text-[#6E7B8D]">
           By submitting, you agree to our{" "}
-          <Link href="/privacy-policy" className="text-[#B2DC24] hover:underline">
+          <Link href="/privacy-policy" className="text-[#398BFF] hover:underline">
             Privacy Policy
           </Link>
           .

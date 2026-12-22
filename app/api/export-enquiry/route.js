@@ -77,7 +77,7 @@ export async function POST(request) {
       {
         success: false,
         message:
-          "We could not process your export enquiry due to a server storage/dispatch error. Please contact us directly by phone or email.",
+          "We could not process your export enquiry due to a server storage/dispatch error. Please try submitting again shortly.",
       },
       { status: 500 }
     );

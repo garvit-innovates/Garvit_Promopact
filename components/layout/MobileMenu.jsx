@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
-import { X, ArrowRight, Globe2, Phone } from "lucide-react";
+import { X, ArrowRight, Globe2 } from "lucide-react";
 import { COMPANY_INFO } from "@/data/company";
 import { Logo } from "@/components/common/Logo";
 import { Button } from "@/components/common/Button";
@@ -44,7 +44,7 @@ export function MobileMenu({ isOpen, onClose, pathname }) {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.22 }}
             onClick={onClose}
-            className="absolute inset-0 bg-[#050709]/85 backdrop-blur-sm"
+            className="absolute inset-0 bg-[#04060A]/85 backdrop-blur-sm"
           />
 
           <motion.div
@@ -52,14 +52,14 @@ export function MobileMenu({ isOpen, onClose, pathname }) {
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
             transition={{ duration: 0.26, ease: [0.22, 1, 0.36, 1] }}
-            className="absolute right-0 top-0 flex h-full w-full max-w-sm flex-col border-l border-white/15 bg-[#0F1215] shadow-2xl"
+            className="absolute right-0 top-0 flex h-full w-full max-w-sm flex-col border-l border-[#C6CFDA]/15 bg-[#0D131D] shadow-2xl"
           >
-            <div className="flex items-center justify-between border-b border-white/[0.1] px-6 py-5">
+            <div className="flex items-center justify-between border-b border-[#C6CFDA]/10 px-6 py-5">
               <Logo showSubtitle={false} />
               <button
                 type="button"
                 onClick={onClose}
-                className="inline-flex h-9 w-9 items-center justify-center border border-white/15 bg-white/[0.04] text-[#F5F7F9] hover:border-[#B2DC24]"
+                className="inline-flex h-9 w-9 items-center justify-center border border-[#C6CFDA]/20 bg-[#141D29] text-[#F5F7FA] hover:border-[#7DB9FF]"
                 aria-label="Close navigation menu"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
@@ -78,12 +78,12 @@ export function MobileMenu({ isOpen, onClose, pathname }) {
                         className={cn(
                           "flex items-center justify-between border px-4 py-3 text-sm font-semibold transition-colors",
                           active
-                            ? "border-[#B2DC24] bg-[#B2DC24]/15 text-[#B2DC24]"
-                            : "border-transparent text-[#C8CFD8] hover:border-white/10 hover:bg-white/[0.04] hover:text-[#F5F7F9]"
+                            ? "border-[#398BFF]/60 bg-[#398BFF]/15 text-[#7DB9FF]"
+                            : "border-transparent text-[#C6CFDA] hover:border-[#C6CFDA]/10 hover:bg-[#141D29] hover:text-[#F5F7FA]"
                         )}
                       >
                         <span>{item.label}</span>
-                        {active && <span className="h-2 w-2 bg-[#B2DC24]" />}
+                        {active && <span className="h-2 w-2 bg-[#398BFF]" />}
                       </Link>
                     </li>
                   );
@@ -95,12 +95,12 @@ export function MobileMenu({ isOpen, onClose, pathname }) {
                     className={cn(
                       "flex items-center justify-between border px-4 py-3 text-sm font-semibold transition-colors",
                       isActive("/export-enquiry")
-                        ? "border-[#B2DC24] bg-[#B2DC24]/15 text-[#B2DC24]"
-                        : "border-transparent text-[#C8CFD8] hover:border-white/10 hover:bg-white/[0.04] hover:text-[#F5F7F9]"
+                        ? "border-[#398BFF]/60 bg-[#398BFF]/15 text-[#7DB9FF]"
+                        : "border-transparent text-[#C6CFDA] hover:border-[#C6CFDA]/10 hover:bg-[#141D29] hover:text-[#F5F7FA]"
                     )}
                   >
                     <span className="inline-flex items-center gap-2">
-                      <Globe2 className="h-4 w-4 text-[#B2DC24]" aria-hidden="true" />
+                      <Globe2 className="h-4 w-4 text-[#7DB9FF]" aria-hidden="true" />
                       Export Enquiry
                     </span>
                   </Link>
@@ -108,7 +108,7 @@ export function MobileMenu({ isOpen, onClose, pathname }) {
               </ul>
             </nav>
 
-            <div className="space-y-3 border-t border-white/[0.1] bg-[#0B0D10] px-6 py-5">
+            <div className="space-y-2.5 border-t border-[#C6CFDA]/10 bg-[#07090D] px-6 py-5">
               <Button
                 href="/contact"
                 variant="primary"
@@ -116,16 +116,19 @@ export function MobileMenu({ isOpen, onClose, pathname }) {
                 className="w-full"
                 onClick={onClose}
               >
-                <span>Get in Touch</span>
+                <span>Business Enquiry</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Button>
-              <a
-                href={`tel:${COMPANY_INFO.contact.phones[0].replace(/[^+\d]/g, "")}`}
-                className="flex items-center justify-center gap-2 py-1 text-xs text-[#9AA3AE] hover:text-[#F5F7F9]"
+              <Button
+                href="/export-enquiry"
+                variant="secondary"
+                size="sm"
+                className="w-full"
+                onClick={onClose}
               >
-                <Phone className="h-3.5 w-3.5 text-[#B2DC24]" aria-hidden="true" />
-                <span>{COMPANY_INFO.contact.phones[0]}</span>
-              </a>
+                <Globe2 className="h-3.5 w-3.5 text-[#7DB9FF]" aria-hidden="true" />
+                <span>Export Enquiry</span>
+              </Button>
             </div>
           </motion.div>
         </div>
