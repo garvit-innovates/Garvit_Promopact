@@ -7,10 +7,12 @@ import { ArrowRight } from "lucide-react";
 import { PRODUCTS, PRODUCT_CATEGORIES } from "@/data/products";
 import { Container } from "@/components/common/Container";
 import { ProductCard } from "@/components/products/ProductCard";
+import { ProductQuickViewModal } from "@/components/products/ProductQuickViewModal";
 import { cn } from "@/lib/utils";
 
 export function FeaturedProducts() {
   const [activeCategory, setActiveCategory] = useState("All");
+  const [quickViewProduct, setQuickViewProduct] = useState(null);
   const prefersReducedMotion = useReducedMotion();
 
   const visibleProducts =
@@ -83,15 +85,27 @@ export function FeaturedProducts() {
 
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {visibleProducts.map((product, index) => (
-            <ProductCard key={product.slug} product={product} index={index} />
+            <ProductCard
+              key={product.slug}
+              product={product}
+              index={index}
+              onQuickView={setQuickViewProduct}
+            />
           ))}
         </div>
 
         <p className="mt-8 text-xs text-[#6E7782]">
-          Product imagery shown is illustrative concept photography / blueprint
-          placeholders pending official Poonam Industries photos.
+          Click <strong className="text-[#9AA3AE]">Quick View</strong> on any
+          card to inspect highlights &amp; compatible models instantly. Visuals
+          are illustrative concept renders / placeholders pending official
+          photography.
         </p>
       </Container>
+
+      <ProductQuickViewModal
+        product={quickViewProduct}
+        onClose={() => setQuickViewProduct(null)}
+      />
     </section>
   );
 }

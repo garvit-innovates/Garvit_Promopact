@@ -205,12 +205,12 @@ No official high-resolution Poonam Industries photography was supplied in the wo
 - `manufacturing-qc.jpg` — AI-generated quality inspection bench visual (illustrative).
 - `product-visors.jpg` — AI-generated glossy black headlight visor concept render (illustrative).
 - `product-mudguards.jpg` — AI-generated metallic black front mudguard concept render (illustrative).
-- `product-side-panels.svg` — Custom blueprint SVG placeholder (replace with official photo).
-- `product-tail-panels.svg` — Custom blueprint SVG placeholder (replace with official photo).
-- `product-headlights.svg` — Custom blueprint SVG placeholder (replace with official photo).
-- `product-indicators.svg` — Custom blueprint SVG placeholder (replace with official photo).
+- `product-side-panels.jpg` — AI-generated glossy black side body panels concept render (illustrative).
+- `product-tail-panels.jpg` — AI-generated obsidian-black rear tail panel concept render (illustrative).
+- `product-headlights.jpg` — AI-generated motorcycle headlight assembly concept render (illustrative).
+- `product-indicators.jpg` — AI-generated amber-lens turn indicators concept render (illustrative).
 
-*(4 product photos could not be generated because the image-generation service returned HTTP 503 capacity errors; clean dark-theme SVG blueprint placeholders were created instead and are explicitly labelled.)*
+*(All 10 site visuals are cohesive dark-studio illustrative renders stored locally in `public/images/` for fast, zero-broken-link loading; replace with verified Poonam Industries photography when available.)*
 
 ---
 

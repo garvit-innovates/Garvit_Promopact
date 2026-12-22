@@ -112,10 +112,10 @@ export const PRODUCTS = [
     shortName: "Side Panels",
     category: "Body Panels",
     skuPlaceholder: "PI-SDP-[TBD]",
-    image: "/images/product-side-panels.svg",
+    image: "/images/product-side-panels.jpg",
     imageAlt:
-      "Schematic placeholder visual representing a pair of sculpted motorcycle side body panels",
-    imageNote: "Placeholder blueprint visual — official product photograph pending",
+      "Illustrative studio render of a matched pair of sculpted glossy black motorcycle side body panels",
+    imageNote: "Illustrative concept image — replace with official product photography",
     tagline:
       "Injection-molded side body cowls shaped for clean frame integration and high-gloss surface uniformity.",
     description:
@@ -152,10 +152,10 @@ export const PRODUCTS = [
     shortName: "Tail Panels",
     category: "Body Panels",
     skuPlaceholder: "PI-TLP-[TBD]",
-    image: "/images/product-tail-panels.svg",
+    image: "/images/product-tail-panels.jpg",
     imageAlt:
-      "Schematic placeholder visual representing a streamlined motorcycle rear tail cowl panel",
-    imageNote: "Placeholder blueprint visual — official product photograph pending",
+      "Illustrative studio render of a streamlined glossy obsidian-black motorcycle rear tail panel",
+    imageNote: "Illustrative concept image — replace with official product photography",
     tagline:
       "Streamlined rear cowl and tail panels delivering clean aesthetics and reliable structural enclosure.",
     description:
@@ -193,10 +193,10 @@ export const PRODUCTS = [
     shortName: "Headlights",
     category: "Lighting Systems",
     skuPlaceholder: "PI-HDL-[TBD]",
-    image: "/images/product-headlights.svg",
+    image: "/images/product-headlights.jpg",
     imageAlt:
-      "Schematic placeholder visual representing a two-wheeler headlight assembly unit",
-    imageNote: "Placeholder blueprint visual — official product photograph pending",
+      "Illustrative studio render of a precision two-wheeler headlight assembly unit",
+    imageNote: "Illustrative concept image — replace with official product photography",
     tagline:
       "Complete two-wheeler headlight units and housings inspected for clarity, structural strength, and fitment.",
     description:
@@ -234,10 +234,10 @@ export const PRODUCTS = [
     shortName: "Indicators",
     category: "Lighting Systems",
     skuPlaceholder: "PI-IND-[TBD]",
-    image: "/images/product-indicators.svg",
+    image: "/images/product-indicators.jpg",
     imageAlt:
-      "Schematic placeholder visual representing a pair of two-wheeler turn signal indicator lamps",
-    imageNote: "Placeholder blueprint visual — official product photograph pending",
+      "Illustrative studio render of a matched pair of amber-lens motorcycle turn signal indicator lamps",
+    imageNote: "Illustrative concept image — replace with official product photography",
     tagline:
       "Durable two-wheeler turn signal indicator lamps designed for everyday vibration and weather exposure.",
     description:

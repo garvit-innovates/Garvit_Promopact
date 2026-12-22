@@ -5,6 +5,7 @@ import { AboutPreview } from "@/components/home/AboutPreview";
 import { FeaturedProducts } from "@/components/home/FeaturedProducts";
 import { ManufacturingPreview } from "@/components/home/ManufacturingPreview";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
+import { MarqueeStrip } from "@/components/home/MarqueeStrip";
 import { BrandsPreview } from "@/components/home/BrandsPreview";
 import { EnquiryCTAs } from "@/components/home/EnquiryCTAs";
 
@@ -18,6 +19,7 @@ export function HomePage() {
       <FeaturedProducts />
       <ManufacturingPreview />
       <WhyChooseUs />
+      <MarqueeStrip />
       <BrandsPreview />
       <EnquiryCTAs />
     </>

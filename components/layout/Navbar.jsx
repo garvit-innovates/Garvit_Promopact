@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, ArrowRight } from "lucide-react";
+import { Menu, ArrowRight, Phone, Mail, Globe2 } from "lucide-react";
 import { COMPANY_INFO } from "@/data/company";
 import { Logo } from "@/components/common/Logo";
 import { Button } from "@/components/common/Button";
@@ -16,7 +16,7 @@ export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => setIsScrolled(window.scrollY > 18);
+    const handleScroll = () => setIsScrolled(window.scrollY > 24);
     handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
@@ -33,6 +33,44 @@ export function Navbar() {
 
   return (
     <>
+      {/* Enterprise Top Utility Bar */}
+      <div className="hidden border-b border-white/[0.08] bg-[#0B0D10] text-[11px] text-[#9AA3AE] md:block">
+        <div className="mx-auto flex h-9 w-full max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
+          <div className="flex items-center gap-4 uppercase tracking-[0.18em]">
+            <span className="inline-flex items-center gap-2 text-[#C8CFD8]">
+              <span className="h-1.5 w-1.5 bg-[#B2DC24]" aria-hidden="true" />
+              Est. 1988 · New Delhi, India
+            </span>
+            <span className="text-white/15">|</span>
+            <span>Two-Wheeler Plastic Painted Body Components</span>
+          </div>
+
+          <div className="flex items-center gap-5">
+            <a
+              href={`tel:${COMPANY_INFO.contact.phones[0].replace(/[^+\d]/g, "")}`}
+              className="inline-flex items-center gap-1.5 transition-colors hover:text-[#B2DC24]"
+            >
+              <Phone className="h-3 w-3 text-[#B2DC24]" aria-hidden="true" />
+              <span>{COMPANY_INFO.contact.phones[0]}</span>
+            </a>
+            <a
+              href={`mailto:${COMPANY_INFO.contact.email}`}
+              className="inline-flex items-center gap-1.5 transition-colors hover:text-[#B2DC24]"
+            >
+              <Mail className="h-3 w-3 text-[#B2DC24]" aria-hidden="true" />
+              <span>{COMPANY_INFO.contact.email}</span>
+            </a>
+            <Link
+              href="/export-enquiry"
+              className="inline-flex items-center gap-1 font-semibold uppercase tracking-[0.14em] text-[#B2DC24] transition-colors hover:text-[#F5F7F9]"
+            >
+              <Globe2 className="h-3 w-3" aria-hidden="true" />
+              <span>Export Desk</span>
+            </Link>
+          </div>
+        </div>
+      </div>
+
       <header
         className={cn(
           "sticky top-0 z-40 w-full transition-all duration-200",
@@ -74,12 +112,6 @@ export function Navbar() {
           </nav>
 
           <div className="hidden items-center gap-4 lg:flex">
-            <Link
-              href="/export-enquiry"
-              className="font-display text-sm font-bold uppercase tracking-[0.14em] text-[#C8D0DC] transition-colors hover:text-[#B2DC24]"
-            >
-              Export
-            </Link>
             <Button href="/contact" variant="primary" size="sm">
               <span>Get in Touch</span>
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />

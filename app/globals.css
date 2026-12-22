@@ -58,3 +58,16 @@
     scroll-behavior: auto;
   }
 }
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marqueeScroll 34s linear infinite;
+}
